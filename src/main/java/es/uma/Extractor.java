@@ -18,7 +18,7 @@ public class Extractor {
 
     private static final Pattern NEW_INSTANCE_PATTERN = Pattern.compile("!new\\s+(\\w+)\\('([^']+)'\\)");
     private static final Pattern INSTANCE_ATTRIBUTE_PATTERN = Pattern
-            .compile("!(\\w+)\\.(\\w+)\\s*:=\\s*(?:'([^']*)'|(\\S+))");
+            .compile("!(?:set\\s+)?(\\w+)\\.(\\w+)\\s*:=\\s*(?:'([^']*)'|(\\S+))");
     private static final Pattern CLASS_DECL_PATTERN = Pattern
             .compile("(?i)^(abstract\\s+)?class\\s+(\\w+)(?:\\s*<\\s*(\\w+))?.*$");
     private static final Pattern INTERFACE_DECL_PATTERN = Pattern
