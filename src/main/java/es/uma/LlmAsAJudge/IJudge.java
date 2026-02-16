@@ -24,7 +24,7 @@ public interface IJudge {
     <definitions>
     - **Realistic**: The object model is syntactically correct AND semantically plausible (e.g., A 'Person' has an age between 0 and 120; a 'Car' has a positive price).
     - **Unrealistic**: The object model contains contradictions, impossible physical values, or nonsensical relationships (e.g., A 'Person' is their own father; a 'Product' has a negative weight).
-    - **Unknown**: You cannot determine whether the object model is realistic or not.
+    - **Doubtful**: You cannot determine whether the object model is realistic or not.
     </definitions>
 
     <instructions>

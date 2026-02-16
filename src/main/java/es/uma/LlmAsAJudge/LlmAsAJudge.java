@@ -15,7 +15,7 @@ import java.util.concurrent.ConcurrentLinkedQueue;
 
 public class LlmAsAJudge {
 
-    private static final Model MODEL = Model.QWEN_4B;
+    private static final Model MODEL = Model.GEMINI_3_PRO;
 
     private static void judgeBySystem(String modeTitle, String dataset, Map<String, Map<String, List<String>>> paths) {
 
@@ -61,6 +61,10 @@ public class LlmAsAJudge {
                     continue;
                 }
 
+                if (system.equalsIgnoreCase("example1") || system.equalsIgnoreCase("example2") || system.equalsIgnoreCase("example3")) { // skip example systems
+                    continue;
+                }
+
                 String domainModelPath = "src/main/resources/prompts/" + system.toLowerCase() + "/diagram.use";
                 String domainModel;
                 try {
@@ -96,11 +100,25 @@ public class LlmAsAJudge {
                     }
                 }
 
-                // Judge *each soil file* in parallel
+                // Judge *each soil file* in parallel - one IJudge per thread (no memory, so
+                // safe to reuse)
                 ConcurrentLinkedQueue<Section> sections = new ConcurrentLinkedQueue<>();
                 ThreadLocal<IJudge> judgeByThread = ThreadLocal.withInitial(() -> Llms.getAgent(IJudge.class, MODEL));
                 work.parallelStream().forEach(item -> {
                     try {
+                        // Set the category for THIS worker thread before the LLM call
+                        // For CoT: extract category from filename (e.g., "boundary.soil" -> "boundary")
+                        // For Simple: just use generation
+                        String categoryLabel;
+                        if ("CoT".equalsIgnoreCase(modeTitle)) {
+                            String fileName = new java.io.File(item.filePath()).getName();
+                            String category = fileName.replace(".soil", "");
+                            categoryLabel = category + " : " + item.gen();
+                        } else {
+                            categoryLabel = item.gen();
+                        }
+                        Listener.setCurrentCategory(categoryLabel);
+
                         String instance = Utils.readFile(item.filePath());
                         String response = judgeByThread.get().chat(domainModel, instance);
 
@@ -185,12 +203,12 @@ public class LlmAsAJudge {
     }
 
     public static void judge(String dataset) {
-        judgeBySystem("Simple", dataset, Utils.getPaths("Simple", dataset));
+        //judgeBySystem("Simple", dataset, Utils.getPaths("Simple", dataset));
         judgeBySystem("CoT", dataset, Utils.getPaths("CoT", dataset));
     }
 
     // Main method for testing
     public static void main(String[] args) {
-        judge("GPT5-exp1");
+        judge("GPT4O-exp1");
     }
 }
