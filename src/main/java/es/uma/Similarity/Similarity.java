@@ -11,6 +11,10 @@ import es.uma.Utils;
 
 public class Similarity {
 
+    public static void main(String[] args) {
+        calculateSimilarities("GPT4O-exp1");
+    }
+
     private static Map<String, SimilarityMetrics> acrossMetricsMap = new HashMap<>(); // key: system name
 
     private static final String interpretationText = """
@@ -147,13 +151,13 @@ public class Similarity {
             acrossMetricsMap.get(system).aggregate(systemMetrics);
         }
 
-        // System.out.println("Calculating across ALL Systems...");
-        // SimilarityResult experimentsResult = experimentsMetrics.calculate();
+        System.out.println("Calculating across ALL Systems...");
+        SimilarityResult experimentsResult = experimentsMetrics.calculate();
 
-        // output.append("## ALL Experments\n\n");
-        // output.append("| ALL Systems | Numeric | StringEquals | StringLv |\n");
-        // output.append("|---|---|---|---|\n");
-        // output.append(experimentsResult.toMarkdownRow("ALL Systems"));
+        output.append("## ALL Experiments\n\n");
+        output.append("| ALL Experiments | Numeric | StringEquals | StringLv |\n");
+        output.append("|---|---|---|---|\n");
+        output.append(experimentsResult.toMarkdownRow("ALL Systems")).append("\n\n");
 
         return output.toString().trim();
     }
