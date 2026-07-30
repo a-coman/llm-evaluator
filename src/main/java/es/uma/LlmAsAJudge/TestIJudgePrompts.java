@@ -19,7 +19,7 @@ public class TestIJudgePrompts {
     private static final Model MODEL = Model.QWEN_4B;
 
     private static float[][] getResults(String responses) {
-        float[][] results = new float[4][4]; // rows: [0]=Realistic, [1]=Unrealistic, [2]=Unknown, [3]=SuccessRate;
+        float[][] results = new float[4][4]; // rows: [0]=Realistic, [1]=Unrealistic, [2]=Doubtful, [3]=SuccessRate;
                                              // cols: [0]=Real, [1]=Synthetic, [2]=Simple, 3=CoT
 
         // Column indices map: 0=Real, 1=Synthetic, 2=Simple, 3=CoT
@@ -39,7 +39,7 @@ public class TestIJudgePrompts {
             idToColumn.put(id, 3);
 
         Pattern headerPattern = Pattern.compile("(?m)^#\\s+([^\\r\\n]+)\\s*$");
-        Pattern responsePattern = Pattern.compile("(?im)^\\*\\*Response\\*\\*:\\s*(Realistic|Unrealistic|Unknown)\\b");
+        Pattern responsePattern = Pattern.compile("(?im)^\\*\\*Response\\*\\*:\\s*(Realistic|Unrealistic|Doubtful)\\b");
 
         Matcher headerMatcher = headerPattern.matcher(responses);
 
@@ -83,10 +83,10 @@ public class TestIJudgePrompts {
         }
 
         // Success rate:
-        // - Real column: Realistic / (Realistic + Unrealistic + Unknown)
-        // - Synthetic column: Unrealistic / (Realistic + Unrealistic + Unknown)
-        // - Simple column: Realistic / (Realistic + Unrealistic + Unknown)
-        // - CoT column: Realistic / (Realistic + Unrealistic + Unknown)
+        // - Real column: Realistic / (Realistic + Unrealistic + Doubtful)
+        // - Synthetic column: Unrealistic / (Realistic + Unrealistic + Doubtful)
+        // - Simple column: Realistic / (Realistic + Unrealistic + Doubtful)
+        // - CoT column: Realistic / (Realistic + Unrealistic + Doubtful)
         for (int c = 0; c < 4; c++) {
             float realistic = results[0][c];
             float unrealistic = results[1][c];
@@ -177,7 +177,7 @@ public class TestIJudgePrompts {
             // Create results table (guarded so we still save logs/errors if parsing fails)
             try {
                 String title = MODEL.name();
-                String[] rowsHeader = { "Realistic", "Unrealistic", "Unknown", "Success Rate" };
+                String[] rowsHeader = { "Realistic", "Unrealistic", "Doubtful", "Success Rate" };
                 String[] columnsHeader = { "Real", "Synthetic", "Simple", "CoT" };
                 float[][] tableData = getResults(Utils.readFile(OUTPUT_PATH + "responses-" + MODEL.name() + ".md"));
                 Table resultsTable = new Table(title, rowsHeader, columnsHeader, tableData);

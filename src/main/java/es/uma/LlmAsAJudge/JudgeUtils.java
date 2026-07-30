@@ -12,7 +12,7 @@ import java.util.regex.Pattern;
 
 public class JudgeUtils {
     private static final Pattern RESPONSE_PATTERN = Pattern
-            .compile("(?im)^\\*\\*Response\\*\\*:\\s*(Realistic|Unrealistic|Unknown)\\b");
+            .compile("(?im)^\\*\\*Response\\*\\*:\\s*(Realistic|Unrealistic|Doubtful)\\b");
 
     public record WorkItem(
             String system,
@@ -34,7 +34,7 @@ public class JudgeUtils {
             Map<String, LongAdder> unknownBySystem) {
 
         String[] rowsHeader = new String[systems.size() + 1];
-        String[] columnsHeader = { "Realistic", "Unrealistic", "Unknown", "Success Rate" };
+        String[] columnsHeader = { "Realistic", "Unrealistic", "Doubtful", "Success Rate" };
         float[][] tableData = new float[systems.size() + 1][4];
 
         float totalRealistic = 0.0f;
@@ -99,7 +99,7 @@ public class JudgeUtils {
         Matcher m = RESPONSE_PATTERN.matcher(response == null ? "" : response);
         if (!m.find()) {
             throw new IllegalArgumentException(
-                    "Missing '**Response**: Realistic|Unrealistic|Unknown' for " + context);
+                    "Missing '**Response**: Realistic|Unrealistic|Doubtful' for " + context);
         }
         return m.group(1);
     }

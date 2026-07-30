@@ -36,7 +36,7 @@ public interface IJudge {
         - Apply "Common Sense Knowledge" to the attribute values.
         - Check cardinality and relationship logic beyond simple OCL constraints.
         - Identify any outliers or logical fallacies.
-    4. **Determine Verdict**: Select one of the defined labels (Realistic/Unrealistic/Unknown).
+    4. **Determine Verdict**: Select one of the defined labels (Realistic/Unrealistic/Doubtful).
     </instructions>
 
     <constraints>
@@ -49,7 +49,7 @@ public interface IJudge {
     <output_format>
     Structure your response exactly as follows:
 
-    **Response**: [Realistic | Unrealistic | Unknown]
+    **Response**: [Realistic | Unrealistic | Doubtful]
     **Why**: [Concise explanation of your reasoning. If Unrealistic, specify the exact objects, values or relationships that break realism.]
     </output_format>
 
@@ -138,7 +138,7 @@ public interface IJudge {
     ```
     Output:
     ```
-    **Response**: Unknown
+    **Response**: Doubtful
     **Why**: The class 'Component' and attribute 'setting_val' are generic and lack specific real-world semantic context. Without knowing what specific physical or software system this represents, it is impossible to determine if '8080' is a realistic value or an outlier.
     ```
     </examples>
