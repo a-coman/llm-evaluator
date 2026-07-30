@@ -1,6 +1,7 @@
 package es.uma.LlmAsAJudge;
 
 public enum Model {
+    GEMINI_3_1_PRO("google/gemini-3.1-pro-preview", null, null),
     GEMINI_2_5_FLASH("google/gemini-2.5-flash", null, null),
     GPT_OSS("", null, null),
     CLAUDE_OPUS_4_5("", null, null),
