@@ -40,7 +40,7 @@ public class ShannonMetrics {
     public void addAttributesMap(Map<String, List<String>> attributesMap, String system) {
         if (attributesMap != null) {
             attributesMap.forEach((key, value) -> {
-                if (value != null && !value.isEmpty()) {
+                if (value != null) {
                     this.addAttribute(key, value, system);
                 }
             });
@@ -56,7 +56,7 @@ public class ShannonMetrics {
             for (String attribute : attributes.keySet()) {
                 List<String> values = attributes.get(attribute);
 
-                if (values == null || values.isEmpty()) {
+                if (values == null) {
                     continue;
                 }
 
@@ -92,14 +92,16 @@ public class ShannonMetrics {
 
                 tables.add(table);
 
-                float maxEntropy = (float) Math.log(groups.size()) / (float) Math.log(2);
+                float maxEntropy = groups.size() > 1 ? (float) Math.log(groups.size()) / (float) Math.log(2) : 0.0f;
                 float evenness = maxEntropy == 0 ? 0 : entropy / maxEntropy;
-                float maxEntropyAllGroups = (float) Math.log(classifier.getGroups().size()) / (float) Math.log(2); // Maximum
-                                                                                                                   // entropy
-                                                                                                                   // for
-                                                                                                                   // all
-                                                                                                                   // possible
-                                                                                                                   // groups
+                float maxEntropyAllGroups = classifier.getGroups().size() > 1
+                        ? (float) Math.log(classifier.getGroups().size()) / (float) Math.log(2)
+                        : 0.0f; // Maximum
+                                // entropy
+                                // for
+                                // all
+                                // possible
+                                // groups
                 float evennessAllGroups = maxEntropyAllGroups == 0 ? 0 : entropy / maxEntropyAllGroups;
 
                 float[][] data = new float[][] { { entropy }, { maxEntropy }, { evenness }, { maxEntropyAllGroups },
@@ -130,7 +132,7 @@ public class ShannonMetrics {
 
         other.systemAttributes.forEach((system, attributes) -> {
             attributes.forEach((attribute, values) -> {
-                if (values != null && !values.isEmpty()) {
+                if (values != null) {
                     this.addAttribute(attribute, values, system);
                 }
             });

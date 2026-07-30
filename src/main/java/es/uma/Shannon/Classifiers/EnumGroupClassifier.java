@@ -30,26 +30,36 @@ public class EnumGroupClassifier implements GroupClassifier {
     public List<String> getGroups() {
 
         String classDiagram = getClassDiagram(system);
-        
+
         // Get the class definition body from the class diagram
         String classDefinitionPattern = "class\\s+" + className + "([\\s\\S]*?)end";
-        String classBody = Utils.match(classDiagram, classDefinitionPattern).get(0); // Only one match for that class name
-        if (classBody == null || classBody.isEmpty()) {
-            throw new IllegalArgumentException("Class " + className + " not found in the class diagram of " + system + ".");
+        List<String> classMatches = Utils.match(classDiagram, classDefinitionPattern);
+        if (classMatches.isEmpty()) {
+            throw new IllegalArgumentException(
+                    "Class " + className + " not found in the class diagram of " + system + ".");
         }
+        String classBody = classMatches.get(0); // Only one match for that class name
 
         // Get the enum name from the attribute type from the class body
         String enumNamePattern = attributeName + "\\s*:\\s*([A-Za-z0-9_]+)";
-        String enumName = Utils.match(classBody, enumNamePattern).get(0); // Only one match for that attribute name
-        if (enumName == null || enumName.isEmpty()) {
-            throw new IllegalArgumentException("Attribute " + attributeName + " not found in class "+ className + " of " + system + ".");
+        List<String> enumNameMatches = Utils.match(classBody, enumNamePattern);
+        if (enumNameMatches.isEmpty()) {
+            throw new IllegalArgumentException(
+                    "Attribute " + attributeName + " not found in class " + className + " of " + system + ".");
         }
+        String enumName = enumNameMatches.get(0); // Only one match for that attribute name
 
         // Get the enum groups from the class diagram
         String enumGroupsPattern = "enum\\s+" + enumName + "\\s*\\{([^}]*)\\}";
-        String enumGroupsBody = Utils.match(classDiagram, enumGroupsPattern).get(0);
-        if (enumGroupsBody == null || enumGroupsBody.isEmpty()) {
-            throw new IllegalArgumentException("Enum " + enumName + " not found in the class diagram of " + system + ".");
+        List<String> enumGroupsMatches = Utils.match(classDiagram, enumGroupsPattern);
+        if (enumGroupsMatches.isEmpty()) {
+            throw new IllegalArgumentException(
+                    "Enum " + enumName + " not found in the class diagram of " + system + ".");
+        }
+        String enumGroupsBody = enumGroupsMatches.get(0);
+        if (enumGroupsBody.isEmpty()) {
+            throw new IllegalArgumentException(
+                    "Enum " + enumName + " has no values in the class diagram of " + system + ".");
         }
 
         // Extract the individual enum group names
@@ -61,12 +71,17 @@ public class EnumGroupClassifier implements GroupClassifier {
     @Override
     public String classify(String value) {
 
+        if (value == null) {
+            return null;
+        }
+
         value = value.replace("#", ""); // Remove # if present in the value
         if (groups.contains(value)) {
             return value;
         } else {
             return null; // Return null if the value does not match any group (e.g., invalid enum value)
-            //throw new IllegalArgumentException("Value " + value + " not found in enum " + attributeName + " of class " + className + " in " + system + ".");
+            // throw new IllegalArgumentException("Value " + value + " not found in enum " +
+            // attributeName + " of class " + className + " in " + system + ".");
         }
 
     }

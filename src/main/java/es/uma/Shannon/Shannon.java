@@ -2,12 +2,30 @@ package es.uma.Shannon;
 
 import java.util.List;
 import java.util.Map;
+import java.util.LinkedHashMap;
+import java.util.ArrayList;
 
 import es.uma.Extractor;
 import es.uma.Table;
 import es.uma.Utils;
 
 public class Shannon {
+    public static void main(String[] args) {
+        calculateShannon("GPT_4O");
+    }
+
+    private static Map<String, List<String>> normalizeAttributes(Map<String, List<String>> extractedAttributes,
+            List<String> expectedAttributes) {
+        Map<String, List<String>> normalized = new LinkedHashMap<>();
+
+        for (String attribute : expectedAttributes) {
+            List<String> values = extractedAttributes.get(attribute);
+            normalized.put(attribute, values != null ? new ArrayList<>(values) : new ArrayList<>());
+        }
+
+        return normalized;
+    }
+
     private static String calculateSimple(Map<String, Map<String, List<String>>> simplePaths) {
 
         StringBuilder output = new StringBuilder();
@@ -39,6 +57,7 @@ public class Shannon {
                 String instance = Utils.readFile(filePath);
                 Map<String, List<String>> attributes = Extractor.getInstanceAttributes(instance, attributeNames); // attributeName,
                                                                                                                   // listOfValues
+                attributes = normalizeAttributes(attributes, attributeNames);
 
                 systemTable.setColumnsNumberAttributes(gen, attributes);
 
@@ -97,6 +116,7 @@ public class Shannon {
                 for (String filePath : categoryFiles) {
                     String instance = Utils.readFile(filePath);
                     Map<String, List<String>> attributes = Extractor.getInstanceAttributes(instance, attributeNames);
+                    attributes = normalizeAttributes(attributes, attributeNames);
 
                     genMetrics.addAttributesMap(attributes, system);
                     systemMetrics.addAttributesMap(attributes, system);

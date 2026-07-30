@@ -12,7 +12,7 @@ import es.uma.Utils;
 public class Similarity {
 
     public static void main(String[] args) {
-        calculateSimilarities("GPT4O-exp1");
+        calculateSimilarities("GPT_4O");
     }
 
     private static Map<String, SimilarityMetrics> acrossMetricsMap = new HashMap<>(); // key: system name
@@ -90,6 +90,7 @@ public class Similarity {
         output.append(interpretationText).append("\n");
 
         for (String system : cotPaths.keySet()) {
+            acrossMetricsMap.putIfAbsent(system, new SimilarityMetrics());
             Map<String, List<String>> genMap = cotPaths.get(system);
             SimilarityMetrics systemMetrics = new SimilarityMetrics();
 
@@ -116,10 +117,6 @@ public class Similarity {
                     categoryMetrics.addStrings(stringAttributes);
                     genMetrics.addNumeric(numericAttributes);
                     genMetrics.addStrings(stringAttributes);
-                    systemMetrics.addNumeric(numericAttributes);
-                    systemMetrics.addStrings(stringAttributes);
-                    experimentsMetrics.addNumeric(numericAttributes);
-                    experimentsMetrics.addStrings(stringAttributes);
 
                     System.out.println("Calculating within " + system + "/" + gen + "/" + category + "...");
                     SimilarityResult categoryResult = categoryMetrics.calculate();
@@ -132,10 +129,7 @@ public class Similarity {
                 SimilarityResult genResult = genMetrics.calculate();
                 output.append(genResult.toMarkdownRow("ALL Categories")).append("\n\n");
 
-                systemMetrics.addNumeric(genMetrics.getNumericAttributes());
-                systemMetrics.addStrings(genMetrics.getStringAttributes());
-                experimentsMetrics.addNumeric(genMetrics.getNumericAttributes());
-                experimentsMetrics.addStrings(genMetrics.getStringAttributes());
+                systemMetrics.aggregate(genMetrics);
             }
 
             System.out.println("Calculating across " + system + "...");
@@ -145,8 +139,7 @@ public class Similarity {
             output.append("|---|---|---|---|\n");
             output.append(systemResult.toMarkdownRow("ALL Generations")).append("\n\n");
 
-            experimentsMetrics.addNumeric(systemMetrics.getNumericAttributes());
-            experimentsMetrics.addStrings(systemMetrics.getStringAttributes());
+            experimentsMetrics.aggregate(systemMetrics);
 
             acrossMetricsMap.get(system).aggregate(systemMetrics);
         }

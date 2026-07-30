@@ -13,7 +13,7 @@ public class Coverage {
     private static final String OUTPUT_PATH = "./src/main/java/es/uma/Coverage/";
 
     public static void main(String[] args) {
-        calculateCoverage("GPT4O-exp1");
+        calculateCoverage("GPT_5_2");
     }
 
     public static void calculateCoverage(String dataset) {

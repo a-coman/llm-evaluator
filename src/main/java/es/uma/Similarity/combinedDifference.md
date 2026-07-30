@@ -6,55 +6,43 @@
 *(If there is only one attribute, it also returns 1.0)*
 - **0.0** means the attributes are entirely **identical**.
 
-## Statemachine
+## pickupnet
 |  Across Systems | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| ALL Generations | 0.9340 | 0.9986 | 0.8432 |
-## Bank
+| ALL Generations | 0.9989 | 0.9999 | 0.9008 |
+## bank
 |  Across Systems | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| ALL Generations | 0.9846 | 0.9984 | 0.9253 |
-## PickupNet
+| ALL Generations | 0.9884 | 0.9992 | 0.9243 |
+## hotelmanagement
 |  Across Systems | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| ALL Generations | 0.9950 | 0.9993 | 0.8956 |
-## MyExpenses
+| ALL Generations | 0.9805 | 0.9979 | 0.8018 |
+## addressbook
 |  Across Systems | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| ALL Generations | 0.9727 | 0.9946 | 0.8919 |
-## VideoClub
+| ALL Generations | NaN | 0.9996 | 0.8990 |
+## myexpenses
 |  Across Systems | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| ALL Generations | 0.9580 | 0.9981 | 0.8391 |
-## Football
+| ALL Generations | 0.9801 | 0.9958 | 0.8849 |
+## restaurant
 |  Across Systems | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| ALL Generations | 0.9660 | 0.9990 | 0.8614 |
-## HotelManagement
+| ALL Generations | 0.9746 | 0.9992 | 0.8992 |
+## vehiclerental
 |  Across Systems | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| ALL Generations | 0.9755 | 0.9976 | 0.8582 |
-## VehicleRental
+| ALL Generations | 0.9963 | 1.0000 | 0.8872 |
+## statemachine
 |  Across Systems | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| ALL Generations | 0.9892 | 0.9988 | 0.8916 |
-## Example1
+| ALL Generations | 0.8944 | 0.9997 | 0.8475 |
+## football
 |  Across Systems | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| ALL Generations | 0.9778 | 1.0000 | 0.9364 |
-## Restaurant
+| ALL Generations | 0.9554 | 0.9995 | 0.8877 |
+## videoclub
 |  Across Systems | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| ALL Generations | 0.9788 | 0.9995 | 0.8842 |
-## AddressBook
-|  Across Systems | Numeric | StringEquals | StringLv |
-|---|---|---|---|
-| ALL Generations | NaN | 0.9993 | 0.9007 |
-## Example3
-|  Across Systems | Numeric | StringEquals | StringLv |
-|---|---|---|---|
-| ALL Generations | 1.0000 | 1.0000 | 0.6704 |
-## Example2
-|  Across Systems | Numeric | StringEquals | StringLv |
-|---|---|---|---|
-| ALL Generations | 1.0000 | 1.0000 | 0.9260 |
+| ALL Generations | 0.9603 | 0.9997 | 0.8369 |
