@@ -17,7 +17,7 @@ public enum Domain {
     RESTAURANT(List.of("Individual.seating", "Banquet.paymentMethod", "MenuItem.classification", "FoodItem.unit", "Allergen.type", "RegularCustomer.prefferedLanguage")),
     VEHICLERENTAL(List.of("Individual.driverLicenseState")),
     VIDEOCLUB(List.of("Movie.genre")),
-    FOOTBALL(List.of("MatchEvent.eventType", "Player.bestFoot", "Player.positionName"));
+    FOOTBALL(List.of("MatchEvent.eventType", "Player.bestFoot", "Position.positionName"));
 
     private final List<String> attributes;
 
