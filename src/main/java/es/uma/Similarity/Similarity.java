@@ -12,7 +12,7 @@ import es.uma.Utils;
 public class Similarity {
 
     public static void main(String[] args) {
-        calculateSimilarities("GPT_4O");
+        calculateSimilarities("GPT_5_2");
     }
 
     private static Map<String, SimilarityMetrics> acrossMetricsMap = new HashMap<>(); // key: system name
@@ -157,6 +157,7 @@ public class Similarity {
 
     private static String calculateCombined() {
         StringBuilder output = new StringBuilder();
+        SimilarityMetrics experimentsMetrics = new SimilarityMetrics();
 
         // Across systems
         output.append("# Across Systems\n");
@@ -167,7 +168,18 @@ public class Similarity {
             output.append("|  Across Systems | Numeric | StringEquals | StringLv |\n");
             output.append("|---|---|---|---|\n");
             output.append(systemMetrics.calculate().toMarkdownRow("ALL Generations")).append("\n");
+
+            experimentsMetrics.aggregate(systemMetrics);
         }
+
+        // Across all systems (Simple + CoT)
+        System.out.println("Calculating combined across ALL Systems...");
+        SimilarityResult experimentsResult = experimentsMetrics.calculate();
+
+        output.append("\n## ALL Experiments\n\n");
+        output.append("| ALL Experiments | Numeric | StringEquals | StringLv |\n");
+        output.append("|---|---|---|---|\n");
+        output.append(experimentsResult.toMarkdownRow("ALL Systems")).append("\n");
 
         return output.toString().trim();
     }
