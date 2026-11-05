@@ -4,6 +4,7 @@ import es.uma.Coverage.Coverage;
 import es.uma.Semantics.Semantics;
 import es.uma.Shannon.Shannon;
 import es.uma.Similarity.Similarity;
+import es.uma.LlmAsAJudge.LlmAsAJudge;
 
 public class Main {
     // Calculate all metrics main
@@ -13,5 +14,6 @@ public class Main {
         Shannon.calculateShannon("GPT_5_2");
         Coverage.calculateCoverage("GPT_5_2");
         Semantics.calculateSemantics("GPT_5_2");
+        LlmAsAJudge.judge("GPT_5_2");
     }
 }
