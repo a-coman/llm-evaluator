@@ -29,7 +29,7 @@ public class Table {
 
         @Override
         public String toString() {
-            return String.format("Top-diag -> Mean: %.2f, Std: %.2f, Min: %.2f, Max: %.2f", mean, std, min, max);
+            return String.format(java.util.Locale.US, "Top-diag -> Mean: %.2f, Std: %.2f, Min: %.2f, Max: %.2f", mean, std, min, max);
         }
     }
 
@@ -229,7 +229,7 @@ public class Table {
         for (int i = 0; i < rowsHeader.length; i++) {
             sb.append("| ").append("**").append(rowsHeader[i]).append("** | ");
             for (int j = 0; j < columnsHeader.length; j++) {
-                sb.append(String.format("%.4f", data[i][j])).append(" | ");
+                sb.append(String.format(java.util.Locale.US, "%.4f", data[i][j])).append(" | ");
             }
             sb.append("\n");
         }

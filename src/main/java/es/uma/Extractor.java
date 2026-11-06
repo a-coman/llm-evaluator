@@ -324,12 +324,12 @@ public class Extractor {
     // ==================== Main for Testing ====================
 
     public static void main(String[] args) {
-        String instancePath = "src/main/resources/dataset/Simple/AddressBook/21-03-2025--17-36-43/gen1/output.soil";
+        String instancePath = ProjectPaths.datasetTypeRoot("GPT_4O", "Simple") + "addressbook/09-03-2026--23-33-03/gen1/output.soil";
         String instance = Utils.readFile(instancePath);
 
         System.out.println(getInstanceAttributes(instance, Map.of("Relationship", List.of("type"))));
 
-        String modelPath = "src/main/resources/prompts/addressbook/diagram.use";
+        String modelPath = ProjectPaths.diagramPath("addressbook");
         String model = Utils.readFile(modelPath);
 
         System.out.println(getModelAttributes(model));

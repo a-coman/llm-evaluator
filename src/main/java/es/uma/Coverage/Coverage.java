@@ -4,13 +4,12 @@ import java.io.File;
 import java.util.List;
 import java.util.Map;
 
+import es.uma.ProjectPaths;
 import es.uma.Extractor;
 import es.uma.Utils;
 
 public class Coverage {
 
-    private static final String PROMPTS_PATH = "./src/main/resources/prompts/";
-    private static final String OUTPUT_PATH = "./src/main/java/es/uma/Coverage/";
 
     public static void main(String[] args) {
         calculateCoverage("GPT_5_2");
@@ -19,11 +18,11 @@ public class Coverage {
     public static void calculateCoverage(String dataset) {
         System.out.println("Calculating Simple Coverage...");
         String simpleOutput = calculate("Simple", dataset);
-        Utils.saveFile(simpleOutput, OUTPUT_PATH, "simpleCoverage.md", false);
+        Utils.saveFile(simpleOutput, ProjectPaths.datasetTypeRoot(dataset, "Simple"), "simpleCoverage.md", false);
 
         System.out.println("Calculating CoT Coverage...");
         String cotOutput = calculate("CoT", dataset);
-        Utils.saveFile(cotOutput, OUTPUT_PATH, "cotCoverage.md", false);
+        Utils.saveFile(cotOutput, ProjectPaths.datasetTypeRoot(dataset, "CoT"), "cotCoverage.md", false);
 
         System.out.println("Coverage metrics calculated and saved.");
     }
@@ -125,7 +124,7 @@ public class Coverage {
         final List<String> relationships;
 
         SystemModel(String system) {
-            this.content = Utils.readFile(PROMPTS_PATH + system.toLowerCase() + "/diagram.use");
+            this.content = Utils.readFile(ProjectPaths.diagramPath(system));
             this.attributes = Extractor.getModelAttributes(content);
             this.relationships = Extractor.getModelRelationships(content);
         }

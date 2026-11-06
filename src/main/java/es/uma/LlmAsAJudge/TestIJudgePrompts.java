@@ -10,6 +10,7 @@ import java.util.concurrent.ConcurrentLinkedQueue;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
+import es.uma.ProjectPaths;
 import es.uma.Table;
 import es.uma.Utils;
 import es.uma.LlmAsAJudge.JudgeUtils.Section;
@@ -117,7 +118,6 @@ public class TestIJudgePrompts {
         final String OUTPUT_PATH = "src/main/java/es/uma/LlmAsAJudge/PromptTestInstances/Outputs/" + Utils.getTime()
                 + "/";
         final String INSTANCES_PATH = "src/main/java/es/uma/LlmAsAJudge/PromptTestInstances/Instances/";
-        final String PROMPTS_PATH = "src/main/resources/prompts/";
 
         ConcurrentLinkedQueue<String> errors = new ConcurrentLinkedQueue<>();
 
@@ -146,7 +146,7 @@ public class TestIJudgePrompts {
                         return;
                     }
 
-                    String domainModelPath = PROMPTS_PATH + domainName + "/diagram.use";
+                    String domainModelPath = ProjectPaths.diagramPath(domainName);
                     String domainModel = Utils.readFile(domainModelPath);
                     String objectModelWithComments = Utils.readFile(soilFile.getPath());
                     String objectModel = Utils.removeComments(objectModelWithComments);

@@ -5,6 +5,7 @@ import java.util.Map;
 import java.util.LinkedHashMap;
 import java.util.ArrayList;
 
+import es.uma.ProjectPaths;
 import es.uma.Extractor;
 import es.uma.Table;
 import es.uma.Utils;
@@ -162,10 +163,10 @@ public class Shannon {
         Map<String, Map<String, List<String>>> cotPaths = Utils.getPaths("CoT", dataset);
 
         String simpleOutput = calculateSimple(simplePaths);
-        Utils.saveFile(simpleOutput, "./src/main/java/es/uma/Shannon/", "simpleShannon.md", false);
+        Utils.saveFile(simpleOutput, ProjectPaths.datasetTypeRoot(dataset, "Simple"), "simpleShannon.md", false);
 
         String cotOutput = calculateCoT(cotPaths);
-        Utils.saveFile(cotOutput, "./src/main/java/es/uma/Shannon/", "cotShannon.md", false);
+        Utils.saveFile(cotOutput, ProjectPaths.datasetTypeRoot(dataset, "CoT"), "cotShannon.md", false);
         System.out.println("Shannon metrics calculated and saved.");
     }
 

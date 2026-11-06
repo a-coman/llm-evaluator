@@ -5,6 +5,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
+import es.uma.ProjectPaths;
 import es.uma.Utils;
 
 // TODO: LinkedHashmaps should be used to guarantee order on metrics output
@@ -192,13 +193,13 @@ public class Similarity {
         System.out.println("CoTPaths:\n" + cotPaths + "\n\n");
 
         String simpleoutput = calculateSimpleSimilarities(simplePaths);
-        Utils.saveFile(simpleoutput, "./src/main/java/es/uma/Similarity/", "simpleDifference.md", false);
+        Utils.saveFile(simpleoutput, ProjectPaths.datasetTypeRoot(dataset, "Simple"), "simpleDifference.md", false);
 
         String cotoutput = calculateCoTSimilarities(cotPaths);
-        Utils.saveFile(cotoutput, "./src/main/java/es/uma/Similarity/", "cotDifference.md", false);
+        Utils.saveFile(cotoutput, ProjectPaths.datasetTypeRoot(dataset, "CoT"), "cotDifference.md", false);
 
         String combinedOutput = calculateCombined();
-        Utils.saveFile(combinedOutput, "./src/main/java/es/uma/Similarity/", "combinedDifference.md", false);
+        Utils.saveFile(combinedOutput, ProjectPaths.datasetRoot(dataset), "combinedDifference.md", false);
         System.out.println("Similarity metrics calculated and saved.");
     }
 }

@@ -50,14 +50,32 @@ public class Utils {
         saveFile(file, path, filename, true);
     }
 
-    public static List<String> match(String text, String pattern) {
-        List<String> matches = new ArrayList<>();
+    // Match by pattern (Returns the first captured group)
+    public static ArrayList<String> match(String text, String pattern) {
+        ArrayList<String> matches = new ArrayList<>();
         Pattern r = Pattern.compile(pattern);
         Matcher m = r.matcher(text);
         while (m.find()) {
             matches.add(m.group(1).trim());
         }
         return matches;
+    }
+
+    // Split by pattern (Returns entire line matched)
+    public static ArrayList<String> split(String text, String pattern) {
+        ArrayList<String> list = new ArrayList<>();
+        Pattern p = Pattern.compile(pattern);
+        Matcher m = p.matcher(text);
+        while (m.find()) {
+            list.add(m.group().trim());
+        }
+        return list;
+    }
+
+    public static boolean validMatch(String text, String pattern) {
+        Pattern p = Pattern.compile(pattern);
+        Matcher m = p.matcher(text);
+        return m.matches();
     }
 
     public static List<Double> getNumericAttributes(String instance) {
@@ -127,7 +145,7 @@ public class Utils {
     public static Map<String, Map<String, List<String>>> getPaths(String type, String dataset) {
         Map<String, Map<String, List<String>>> simplePaths = new HashMap<>();
         Map<String, Map<String, List<String>>> cotPaths = new HashMap<>();
-        String datasetRoot = "./src/main/resources/dataset/"+ dataset +"/";
+        String datasetRoot = ProjectPaths.datasetRoot(dataset);
         File rootDir = new File(datasetRoot);
 
         File[] categoryDirs = rootDir.listFiles();

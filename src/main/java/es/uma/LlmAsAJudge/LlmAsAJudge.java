@@ -1,5 +1,6 @@
 package es.uma.LlmAsAJudge;
 
+import es.uma.ProjectPaths;
 import es.uma.Table;
 import es.uma.Utils;
 import es.uma.LlmAsAJudge.JudgeUtils.Section;
@@ -65,7 +66,7 @@ public class LlmAsAJudge {
     }
 
     private static Set<String> readErroredInstancePaths(String dataset, String modeTitle) {
-        String errorsPath = "src/main/resources/dataset/" + dataset + "/" + modeTitle + "/judge-errors.md";
+        String errorsPath = ProjectPaths.datasetTypeRoot(dataset, modeTitle) + "judge-errors.md";
         String errorsMarkdown = Utils.readFile(errorsPath);
         Set<String> filePaths = new HashSet<>();
         Matcher matcher = ERROR_PATH_PATTERN.matcher(errorsMarkdown);
@@ -134,7 +135,7 @@ public class LlmAsAJudge {
                     continue;
                 }
 
-                String domainModelPath = "src/main/resources/prompts/" + system.toLowerCase() + "/diagram.use";
+                String domainModelPath = ProjectPaths.diagramPath(system);
                 String domainModel;
                 try {
                     domainModel = Utils.readFile(domainModelPath);

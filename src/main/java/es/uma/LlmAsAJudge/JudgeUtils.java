@@ -1,5 +1,6 @@
 package es.uma.LlmAsAJudge;
 
+import es.uma.ProjectPaths;
 import es.uma.Table;
 
 import java.io.File;
@@ -92,7 +93,7 @@ public class JudgeUtils {
         if (derivedOutDirOrNull != null) {
             return derivedOutDirOrNull;
         }
-        return "src/main/java/es/uma/LlmAsAJudge/" + dataset + "/" + modeTitle + "/" + modelName + "/";
+        return ProjectPaths.datasetTypeRoot(dataset, modeTitle) + modelName + "/";
     }
 
     public static String extractResponseLabelOrThrow(String response, String context) {

@@ -24,7 +24,7 @@ public class SimilarityResult {
     }
 
     public String toMarkdownRow(String label) {
-        return String.format("| %s | %.4f | %.4f | %.4f |", 
+        return String.format(java.util.Locale.US, "| %s | %.4f | %.4f | %.4f |", 
             label, numericSimilarity, stringEqualsSimilarity, stringLvSimilarity);
     }
 }

@@ -4,6 +4,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
+import es.uma.ProjectPaths;
 import es.uma.Extractor;
 import es.uma.Table;
 import es.uma.Utils;
@@ -19,7 +20,7 @@ public class Semantics {
             - **0.0** means the attributes are entirely **identical**.
             """;
 
-    private static String calculateSimple(Map<String, Map<String, List<String>>> simplePaths) {
+    private static String calculateSimple(Map<String, Map<String, List<String>>> simplePaths, String outputPath) {
 
         StringBuilder summary = new StringBuilder();
         String[] summaryHeader = new String[] { "Weighted Mean", "Weighted STD" };
@@ -120,7 +121,7 @@ public class Semantics {
         summary.append(withinSummary.toMarkdown()).append("\n\n");
         summary.append("## Across Instances\n\n");
         summary.append(acrossSummary.toMarkdown()).append("\n\n");
-        Utils.saveFile(summary.toString().trim(), "./src/main/java/es/uma/Semantics/", "simpleSummary.md", false);
+        Utils.saveFile(summary.toString().trim(), outputPath, "simpleSummary.md", false);
         return output.toString().trim();
     }
 
@@ -133,12 +134,12 @@ public class Semantics {
 
         Map<String, Map<String, List<String>>> simplePaths = Utils.getPaths("Simple", dataset);
 
-        String simpleOutput = calculateSimple(simplePaths);
-        Utils.saveFile(simpleOutput, "./src/main/java/es/uma/Semantics/", "simpleSemantics.md", false);
+        String simpleOutput = calculateSimple(simplePaths, ProjectPaths.datasetTypeRoot(dataset, "Simple"));
+        Utils.saveFile(simpleOutput, ProjectPaths.datasetTypeRoot(dataset, "Simple"), "simpleSemantics.md", false);
 
         Map<String, Map<String, List<String>>> cotPaths = Utils.getPaths("CoT", dataset);
         String cotOutput = calculateCoT(cotPaths);
-        Utils.saveFile(cotOutput, "./src/main/java/es/uma/Semantics/", "cotSemantics.md", false);
+        Utils.saveFile(cotOutput, ProjectPaths.datasetTypeRoot(dataset, "CoT"), "cotSemantics.md", false);
         System.out.println("Semantics metrics calculated and saved.");
     }
 

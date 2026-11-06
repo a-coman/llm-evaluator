@@ -2,6 +2,7 @@ package es.uma.Shannon.Classifiers;
 
 import java.util.List;
 
+import es.uma.ProjectPaths;
 import es.uma.Utils;
 import es.uma.Shannon.GroupClassifier;
 
@@ -22,7 +23,7 @@ public class EnumGroupClassifier implements GroupClassifier {
 
     private String getClassDiagram(String system) {
         system = system.toLowerCase(); // TODO: ensure system names are always lowercase
-        String filePath = "src/main/resources/prompts/" + system + "/diagram.use";
+        String filePath = ProjectPaths.diagramPath(system);
         return Utils.readFile(filePath);
     }
 
