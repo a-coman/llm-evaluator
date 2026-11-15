@@ -31,6 +31,7 @@ public class GeneralRealismAnalysis {
     private static final String HUMAN_EVAL_FILE = GeneralBatchRunner.DATA_DIR + "human_eval.xlsx";
     private static final String OUTPUT_FILE_DIR = GeneralBatchRunner.DATA_DIR;
     private static final String OUTPUT_FILE_NAME = "general-realism-analysis.md";
+    private static final String EXPERTS_OUTPUT_FILE_NAME = "experts-vs-ocl.md";
 
     private static final int STATEMENT_TRUNCATE = 200;
     private static final int COMMENT_TRUNCATE = 120;
@@ -76,6 +77,21 @@ public class GeneralRealismAnalysis {
 
         String invCode() {
             return invariantDetected() ? "U" : "R";
+        }
+
+        /**
+         * Expert verdict: a judge-unrealistic instance is unrealistic when the experts
+         * confirm at least one reported problem (Yes or Partial); a judge-realistic
+         * instance is unrealistic when the experts reject a statement of its explanation.
+         */
+        boolean expertUnrealistic() {
+            return judge == JudgeLabel.UNREALISTIC
+                    ? human.hasConfirmedProblem()
+                    : human.hasRejectedRealisticStatement();
+        }
+
+        String expertCode() {
+            return expertUnrealistic() ? "U" : "R";
         }
 
         String humanAuditDisplay() {
@@ -143,6 +159,10 @@ public class GeneralRealismAnalysis {
         String report = buildReport(results, labels);
         Utils.saveFile(report, OUTPUT_FILE_DIR, OUTPUT_FILE_NAME, false);
         System.out.println("Done. Wrote " + OUTPUT_FILE_DIR + OUTPUT_FILE_NAME);
+
+        String expertsReport = buildExpertsReport(results);
+        Utils.saveFile(expertsReport, OUTPUT_FILE_DIR, EXPERTS_OUTPUT_FILE_NAME, false);
+        System.out.println("Done. Wrote " + OUTPUT_FILE_DIR + EXPERTS_OUTPUT_FILE_NAME);
     }
 
     static Alignment computeAlignment(JudgeLabel judge, boolean invFail, ProblemExists humanProblem) {
@@ -311,7 +331,7 @@ public class GeneralRealismAnalysis {
         sb.append("- `human` — problem exists Yes → `U`, No → `R`, Partial → `Partial`; ");
         sb.append("Specific traceable Yes → `R`, No → `NotTraceable`; ");
         sb.append("Generic valid Yes → `R`, No → `NotJustified`, Unknown → `Unknown`.\n");
-        sb.append("- `human_comments` — column D when problem exists is No or Partial.\n");
+        sb.append("- `human_comments` — column E when problem exists is No or Partial.\n");
         sb.append("- `inv_detail` — failed invariant names when `inv` is `U`.\n\n");
         sb.append("**Reading disagreements:**\n");
         sb.append("- **R + invariant failure** → judge too lenient (`JUDGE_LENIENT`).\n");
@@ -490,6 +510,87 @@ public class GeneralRealismAnalysis {
                 for (String failure : r.invariantFailures()) {
                     sb.append("  - `").append(failure.trim().replace("\n", " ")).append("`\n");
                 }
+            }
+        }
+        sb.append("\n");
+    }
+
+    private static String buildExpertsReport(List<InstanceResult> results) {
+        List<InstanceResult> uFail = new ArrayList<>();
+        List<InstanceResult> uPass = new ArrayList<>();
+        List<InstanceResult> rFail = new ArrayList<>();
+        List<InstanceResult> rPass = new ArrayList<>();
+        int uFromJudgeU = 0;
+        int uFromJudgeR = 0;
+
+        for (InstanceResult r : results) {
+            if (r.expertUnrealistic()) {
+                if (r.judge() == JudgeLabel.UNREALISTIC) {
+                    uFromJudgeU++;
+                } else {
+                    uFromJudgeR++;
+                }
+                (r.invariantDetected() ? uFail : uPass).add(r);
+            } else {
+                (r.invariantDetected() ? rFail : rPass).add(r);
+            }
+        }
+
+        int expertU = uFail.size() + uPass.size();
+        int expertR = rFail.size() + rPass.size();
+        int invariantFailures = uFail.size() + rFail.size();
+        int agreement = uFail.size() + rPass.size();
+
+        StringBuilder sb = new StringBuilder();
+        sb.append("# Experts vs. OCL invariants\n\n");
+        sb.append("Compares the expert labels from [`human_eval.xlsx`](human_eval.xlsx) with the invariant checks of ");
+        sb.append("[`General`](../../java/es/uma/Checks/General.java) on the `models-with-ocl` diagrams.\n\n");
+        sb.append("**Expert label.** A judge-unrealistic instance is unrealistic when the experts confirm at least ");
+        sb.append("one reported problem (Yes or Partial). A judge-realistic instance is unrealistic when the experts ");
+        sb.append("reject a statement of its explanation (specific statement not traceable, or generic statement ");
+        sb.append("judged No or Unknown). All other instances are realistic.\n\n");
+
+        sb.append("## Summary\n\n");
+        sb.append("| Metric | Value |\n|---|---|\n");
+        sb.append("| Audited instances | ").append(results.size()).append(" |\n");
+        sb.append("| Experts: unrealistic | ").append(expertU).append(" (").append(uFromJudgeU)
+                .append(" judge-U with a confirmed problem + ").append(uFromJudgeR)
+                .append(" judge-R with a rejected statement) |\n");
+        sb.append("| Experts: realistic | ").append(expertR).append(" |\n");
+        sb.append("| Instances with invariant failures | ").append(invariantFailures).append(" |\n");
+        sb.append("| Agreement (experts match invariants) | ").append(agreement).append("/")
+                .append(results.size()).append(" (")
+                .append(formatPct(results.isEmpty() ? 0 : 100.0 * agreement / results.size())).append(") |\n\n");
+
+        sb.append("## Cross-table (experts × invariants)\n\n");
+        sb.append("|  | Invariant failures | No invariant failures |\n");
+        sb.append("|---|---|---|\n");
+        sb.append("| **Experts: Unrealistic** | ").append(uFail.size()).append(" | ").append(uPass.size())
+                .append(" |\n");
+        sb.append("| **Experts: Realistic** | ").append(rFail.size()).append(" | ").append(rPass.size())
+                .append(" |\n\n");
+
+        appendExpertSection(sb, "Experts unrealistic, invariants pass", uPass);
+        appendExpertSection(sb, "Experts realistic, invariants fail", rFail);
+        return sb.toString();
+    }
+
+    private static void appendExpertSection(StringBuilder sb, String title, List<InstanceResult> list) {
+        sb.append("## ").append(title).append(" (").append(list.size()).append(")\n\n");
+        if (list.isEmpty()) {
+            sb.append("_None._\n\n");
+            return;
+        }
+        for (InstanceResult r : list) {
+            sb.append("- **").append(r.label()).append("** — experts: ").append(r.expertCode())
+                    .append(", judge: ").append(r.judgeCode())
+                    .append(", invariants: ").append(r.invariantsErrors()).append("\n");
+            if (!r.human().problemExplanation().isEmpty()) {
+                sb.append("  - _Human note:_ ").append(r.human().problemExplanation().trim().replace("\n", " "))
+                        .append("\n");
+            }
+            for (String failure : r.invariantFailures()) {
+                sb.append("  - `").append(failure.trim().replace("\n", " ")).append("`\n");
             }
         }
         sb.append("\n");

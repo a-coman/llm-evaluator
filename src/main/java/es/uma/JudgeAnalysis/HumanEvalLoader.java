@@ -22,10 +22,25 @@ import org.w3c.dom.NodeList;
 /**
  * Loads human evaluation data from human_eval.xlsx (OOXML) without external
  * dependencies.
+ *
+ * <p>Expected layout (one row per judge statement, instance id only on the first row):
+ * A instance_id, B judge statement, C cited location exists, D problem exists
+ * (Yes / No / Partial), E explanation, K Generic / Specific, L specific statement
+ * traceable (Yes / No), N generic statement valid (Yes / No / Unknown). The sheet
+ * ends with summary rows (numeric counts), which are not parsed.
  */
 public final class HumanEvalLoader {
 
     private static final Pattern CELL_COL = Pattern.compile("^([A-Z]+)");
+    private static final Pattern NUMERIC = Pattern.compile("^[0-9]+(\\.[0-9]+)?([Ee]-?[0-9]+)?$");
+
+    private static final String COL_ID = "A";
+    private static final String COL_STATEMENT = "B";
+    private static final String COL_PROBLEM = "D";
+    private static final String COL_COMMENT = "E";
+    private static final String COL_KIND = "K";
+    private static final String COL_TRACEABLE = "L";
+    private static final String COL_VALID = "N";
 
     public enum ProblemExists {
         YES,
@@ -69,6 +84,28 @@ public final class HumanEvalLoader {
                 }
             }
             return false;
+        }
+
+        /** Generic statement the experts did not accept (No or Unknown). */
+        public boolean hasUnacceptedGeneric() {
+            for (HumanStatementRow r : statementRows) {
+                if ("Generic".equalsIgnoreCase(r.kind())
+                        && ("No".equalsIgnoreCase(r.valid()) || "Unknown".equalsIgnoreCase(r.valid()))) {
+                    return true;
+                }
+            }
+            return false;
+        }
+
+        /** At least one judge-reported problem confirmed by the experts (Yes or Partial). */
+        public boolean hasConfirmedProblem() {
+            return statementRows.stream().anyMatch(
+                    r -> r.rowProblem() == ProblemExists.YES || r.rowProblem() == ProblemExists.PARTIAL);
+        }
+
+        /** At least one statement of a realistic explanation the experts reject. */
+        public boolean hasRejectedRealisticStatement() {
+            return hasUntraceableSpecific() || hasUnacceptedGeneric();
         }
 
         public String auditSummary() {
@@ -240,28 +277,33 @@ public final class HumanEvalLoader {
             throw new RuntimeException("Human eval sheet is empty");
         }
 
-        Map<String, String> header = rows.get(0);
-        if (!header.getOrDefault("A", "").equals("instance_id")) {
-            throw new RuntimeException(
-                    "Unexpected human eval header in column A: " + header.getOrDefault("A", "(missing)"));
+        int headerIndex = -1;
+        for (int i = 0; i < rows.size(); i++) {
+            if (rows.get(i).getOrDefault(COL_ID, "").trim().equals("instance_id")) {
+                headerIndex = i;
+                break;
+            }
+        }
+        if (headerIndex < 0) {
+            throw new RuntimeException("Human eval header 'instance_id' not found in column A");
         }
 
         Map<String, HumanEvalRecord> records = new LinkedHashMap<>();
         String currentId = null;
-        ProblemExists instanceProblem = ProblemExists.NA;
         StringBuilder explanation = new StringBuilder();
         List<HumanStatementRow> statementRows = new ArrayList<>();
 
-        for (int i = 1; i < rows.size(); i++) {
+        for (int i = headerIndex + 1; i < rows.size(); i++) {
             Map<String, String> cells = rows.get(i);
-            String instanceId = cells.getOrDefault("A", "").trim();
+            if (isSummaryRow(cells)) {
+                break;
+            }
+            String instanceId = cells.getOrDefault(COL_ID, "").trim();
             if (!instanceId.isEmpty()) {
                 if (currentId != null) {
-                    records.put(currentId,
-                            buildRecord(currentId, instanceProblem, explanation.toString(), statementRows));
+                    records.put(currentId, buildRecord(currentId, explanation.toString(), statementRows));
                 }
                 currentId = instanceId;
-                instanceProblem = parseProblem(cells.getOrDefault("C", ""));
                 explanation = new StringBuilder();
                 statementRows = new ArrayList<>();
                 appendExplanation(explanation, cells);
@@ -273,14 +315,23 @@ public final class HumanEvalLoader {
         }
 
         if (currentId != null) {
-            records.put(currentId, buildRecord(currentId, instanceProblem, explanation.toString(), statementRows));
+            records.put(currentId, buildRecord(currentId, explanation.toString(), statementRows));
         }
 
         return records;
     }
 
+    /** The sheet ends with count/ratio rows below the last instance. */
+    private static boolean isSummaryRow(Map<String, String> cells) {
+        if (!cells.getOrDefault(COL_ID, "").trim().isEmpty()) {
+            return false;
+        }
+        String problem = cells.getOrDefault(COL_PROBLEM, "").trim();
+        return NUMERIC.matcher(problem).matches();
+    }
+
     private static void appendExplanation(StringBuilder explanation, Map<String, String> cells) {
-        String explainPart = cells.getOrDefault("D", "").trim();
+        String explainPart = cells.getOrDefault(COL_COMMENT, "").trim();
         if (explainPart.isEmpty()) {
             return;
         }
@@ -291,12 +342,12 @@ public final class HumanEvalLoader {
     }
 
     private static void addStatementRow(List<HumanStatementRow> statementRows, Map<String, String> cells) {
-        String statement = cells.getOrDefault("B", "").trim();
-        ProblemExists rowProblem = parseProblem(cells.getOrDefault("C", ""));
-        String rowComment = cells.getOrDefault("D", "").trim();
-        String kind = cells.getOrDefault("E", "").trim();
-        String traceable = cells.getOrDefault("F", "").trim();
-        String valid = cells.getOrDefault("G", "").trim();
+        String statement = cells.getOrDefault(COL_STATEMENT, "").trim();
+        ProblemExists rowProblem = parseProblem(cells.getOrDefault(COL_PROBLEM, ""));
+        String rowComment = cells.getOrDefault(COL_COMMENT, "").trim();
+        String kind = cells.getOrDefault(COL_KIND, "").trim();
+        String traceable = cells.getOrDefault(COL_TRACEABLE, "").trim();
+        String valid = cells.getOrDefault(COL_VALID, "").trim();
 
         HumanStatementRow row = new HumanStatementRow(statement, rowProblem, rowComment, kind, traceable, valid);
         if (!row.hasContent()) {
@@ -307,10 +358,35 @@ public final class HumanEvalLoader {
 
     private static HumanEvalRecord buildRecord(
             String id,
-            ProblemExists problem,
             String explanation,
             List<HumanStatementRow> statementRows) {
-        return new HumanEvalRecord(id, problem, explanation.trim(), List.copyOf(statementRows));
+        return new HumanEvalRecord(id, aggregateProblem(statementRows), explanation.trim(),
+                List.copyOf(statementRows));
+    }
+
+    /**
+     * Instance-level answer from the per-problem answers: Yes if any problem is
+     * confirmed, otherwise Partial if any is partially confirmed, otherwise No if
+     * all are rejected (NA for realistic instances, which have no problems).
+     */
+    private static ProblemExists aggregateProblem(List<HumanStatementRow> statementRows) {
+        boolean partial = false;
+        boolean no = false;
+        for (HumanStatementRow r : statementRows) {
+            switch (r.rowProblem()) {
+                case YES -> {
+                    return ProblemExists.YES;
+                }
+                case PARTIAL -> partial = true;
+                case NO -> no = true;
+                default -> {
+                }
+            }
+        }
+        if (partial) {
+            return ProblemExists.PARTIAL;
+        }
+        return no ? ProblemExists.NO : ProblemExists.NA;
     }
 
     private static ProblemExists parseProblem(String value) {

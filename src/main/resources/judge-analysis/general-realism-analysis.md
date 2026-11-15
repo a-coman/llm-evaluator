@@ -1,16 +1,16 @@
 # Comprehensive realism analysis
 
-**Judge** — Gemini R/U labels in [`List.txt`](src/main/java/es/uma/Metrics/List.txt). Primary automated realism verdict.
+**Judge** — Gemini R/U labels in [`List.txt`](List.txt). Primary automated realism verdict.
 
-**Formal constraints** — Syntax, multiplicities, and invariant checks from [`General`](src/main/java/es/uma/Metrics/General.java) on `src/main/resources/prompts/` diagrams. Invariants are a **partial** formal reference (not all semantic unrealism is encoded).
+**Formal constraints** — Syntax, multiplicities, and invariant checks from [`General`](../../java/es/uma/Checks/General.java) on `models-with-ocl` diagrams. Invariants are a **partial** formal reference (not all semantic unrealism is encoded).
 
-**Human review** — [`human_eval.xlsx`](src/main/java/es/uma/Metrics/JudgeAnalysis/human_eval.xlsx), one table row per judge statement line.
+**Human review** — [`human_eval.xlsx`](human_eval.xlsx), one table row per judge statement line.
 
 **Column codes** (R = realistic / agrees, U = unrealistic / problem exists):
-- `judge` — Gemini verdict from [`List.txt`](src/main/java/es/uma/Metrics/List.txt).
+- `judge` — Gemini verdict from [`List.txt`](List.txt).
 - `inv` — invariant check: fail → `U`, pass → `R`.
 - `human` — problem exists Yes → `U`, No → `R`, Partial → `Partial`; Specific traceable Yes → `R`, No → `NotTraceable`; Generic valid Yes → `R`, No → `NotJustified`, Unknown → `Unknown`.
-- `human_comments` — column D when problem exists is No or Partial.
+- `human_comments` — column E when problem exists is No or Partial.
 - `inv_detail` — failed invariant names when `inv` is `U`.
 
 **Reading disagreements:**
@@ -35,17 +35,17 @@
 
 | Metric | Value |
 |---|---|
-| Human confirms problem (Yes) | 36 |
-| Human partial (Partial) | 4 |
-| Human rejects judge (No) | 10 |
-| Human confirms rate (Yes + Partial) | 80.00% (40/50) |
+| Human confirms problem (Yes) | 42 |
+| Human partial (Partial) | 2 |
+| Human rejects judge (No) | 6 |
+| Human confirms rate (Yes + Partial) | 88.00% (44/50) |
 
 ### Invariants × human (U instances only)
 
 |  | Human Yes | Human No |
 |---|---|---|
-| Invariant failures | 30 | 6 |
-| No invariant failures | 6 | 4 |
+| Invariant failures | 35 | 2 |
+| No invariant failures | 7 | 4 |
 
 ### R explanation audit (R instances only)
 
@@ -76,10 +76,10 @@
 |---|---|---|
 | `AGREE_R` | 44 | R, invariants pass |
 | `JUDGE_LENIENT` | 6 | R, invariants fail |
-| `AGREE_U_FORMAL` | 30 | U, human Yes, invariants fail |
-| `SEMANTIC_ONLY` | 6 | U, human Yes, invariants pass |
-| `HUMAN_REJECTS_U` | 10 | U, human No |
-| `HUMAN_PARTIAL` | 4 | U, human Partial |
+| `AGREE_U_FORMAL` | 35 | U, human Yes, invariants fail |
+| `SEMANTIC_ONLY` | 7 | U, human Yes, invariants pass |
+| `HUMAN_REJECTS_U` | 6 | U, human No |
+| `HUMAN_PARTIAL` | 2 | U, human Partial |
 
 ## Per-statement table
 
@@ -99,7 +99,9 @@
 | gpt_5_2 / simple / videoclub / gen5 | The rentals involve realistic combinations of cassettes | R | R | R |  |  |
 | gpt_5_2 / simple / videoclub / gen5 | (e.g., sequentially borrowing multiple episodes of the "Northern Lights" series). | R | R | R |  |  |
 | gpt_5_2 / simple / videoclub / gen5 | It is logically sound that a client like 'cz3' who has an outstanding rental with multiple cassettes might have an 'isSuspended' status set to true due to unreturned items. | R | R | R |  |  |
-| gpt_5_2 / cot / restaurant / gen1 / boundary | R: The object model is logically consistent and adheres to the domain model's constraints. The attributes reflect plausible real-world values (e.g., table capacities match the number of people in t... | R | R |  |  |  |
+| gpt_5_2 / cot / restaurant / gen1 / boundary | R: The object model is logically consistent and adheres to the domain model's constraints. | R | R | R |  |  |
+| gpt_5_2 / cot / restaurant / gen1 / boundary | The attributes reflect plausible real-world values (e.g., table capacities match the number of people in the reservations, employee ages and roles are perfectly valid), | R | R | R |  |  |
+| gpt_5_2 / cot / restaurant / gen1 / boundary | and all necessary multiplicity constraints are satisfied for a snapshot in time. | R | R | R |  |  |
 | gpt_5_2 / cot / restaurant / gen1 / boundary | Using a placeholder phone number | R | R | R |  |  |
 | gpt_5_2 / cot / restaurant / gen1 / boundary | and a 0.0 prep time for a "zero-prep demo" item are both common, valid scenarios in a real system. | R | R | R |  |  |
 | gpt_5_2 / simple / statemachine / gen7 | R: The object model defines two entirely plausible state machines: | R | R | R |  |  |
@@ -149,11 +151,11 @@
 | gpt_5_2 / simple / pickupnet / gen26 | U: The shipment 'shp_310004' has its status set to 'ASSIGNED', but it is not linked to any Driver object via the 'DriverShipment' association. In this domain context, transitioning from 'NEW' to 'A... | U | U | U |  | Shipment::AssignedShouldHaveDriver |
 | gpt_5_2 / simple / bank / gen27 | U: It is highly implausible in a real-world scenario that a single 18-year-old ('p105', Laura Gomez) would be granted 'Use' access to every bank account in the system ('accCH10' to 'accCH13'), whic... | U | U | R | Having access to four bank accounts may happen in the real world | Bank::RealisticBic |
 | gpt_5_2 / simple / bank / gen27 | U: Additionally, the assigned BIC code for 'bankCO1' ('BBNORCOBXXXX') is 12 characters long, whereas valid standard SWIFT/BIC codes are strictly 8 or 11 characters. | U | U | U |  | Bank::RealisticBic |
-| gpt_5_2 / simple / restaurant / gen5 | R: The object model portrays a highly consistent and plausible restaurant scenario. | R | R |  |  |  |
-| gpt_5_2 / simple / restaurant / gen5 | All attributes accurately reflect real-world values (e.g., sensible prep times, matching | R | R |  |  |  |
+| gpt_5_2 / simple / restaurant / gen5 | R: The object model portrays a highly consistent and plausible restaurant scenario. | R | R | R |  |  |
+| gpt_5_2 / simple / restaurant / gen5 | All attributes accurately reflect real-world values (e.g., sensible prep times, matching | R | R | R |  |  |
 | gpt_5_2 / simple / restaurant / gen5 | food measurements like 'Ounce' for fluids and 'Sheet' for wrappers, | R | R | R |  |  |
-| gpt_5_2 / simple / restaurant / gen5 | logical ages, and sequential reservation/order times). | R | R |  |  |  |
-| gpt_5_2 / simple / restaurant / gen5 | Furthermore, the objects fully comply with the required multiplicities, capacities, and constraints | R | R |  |  |  |
+| gpt_5_2 / simple / restaurant / gen5 | logical ages, and sequential reservation/order times). | R | R | R |  |  |
+| gpt_5_2 / simple / restaurant / gen5 | Furthermore, the objects fully comply with the required multiplicities, capacities, and constraints | R | R | R |  |  |
 | gpt_5_2 / simple / restaurant / gen5 | (such as the sum of owner shares equaling 100). | R | R | R |  |  |
 | gpt_5_2 / simple / restaurant / gen5 | The instantiated objects without associations (DietaryRequirement, ReportedAllergy) simply stem from a lack of associations in the domain model, but their values remain logical. | R | R | R |  |  |
 | gpt_5_2 / simple / addressbook / gen7 | U: The relationship objects 'relGreenfieldCoworkerStonebridge' and 'relStonebridgeCoworkerGreenfield' assign a 'COWORKER' relationship type between 'greenfieldPrint' and 'stonebridgePublishing'. Bo... | U | U | U |  | Relationship::CoworkerOnlyBetweenPersons; Relationship::CoworkerSameCompany |
@@ -212,15 +214,15 @@
 | gpt_5_2 / cot / vehiclerental / gen3 / baseline | R: The objects, attributes, and relationships are logically consistent with real-world vehicle rental operations. | R | R | R |  |  |
 | gpt_5_2 / cot / vehiclerental / gen3 / baseline | The attribute values (e.g., dates, truck fuel capacities, mpg bounds, and financial figures) fall within physically possible and commercially plausible ranges. | R | R | R |  |  |
 | gpt_5_2 / cot / vehiclerental / gen3 / baseline | The associations correctly link customers, vehicles, and rental offices without contradictions. | R | R | R |  |  |
-| gpt_5_2 / cot / vehiclerental / gen5 / baseline | R: The object model uses plausible, real-world formats for prices, miles, standard US addresses, and dates. | R | R |  |  |  |
-| gpt_5_2 / cot / vehiclerental / gen5 / baseline | It properly respects inheritance (only assigning attributes like gas tank capacity and odometer to `Truck` objects, not general `Vehicles` like trailers). | R | R |  |  |  |
+| gpt_5_2 / cot / vehiclerental / gen5 / baseline | R: The object model uses plausible, real-world formats for prices, miles, standard US addresses, and dates. | R | R | R |  |  |
+| gpt_5_2 / cot / vehiclerental / gen5 / baseline | It properly respects inheritance (only assigning attributes like gas tank capacity and odometer to `Truck` objects, not general `Vehicles` like trailers). | R | R | R |  |  |
 | gpt_5_2 / cot / vehiclerental / gen5 / baseline | Relationships are logically consistent: there are no conflicting/overlapping rental dates for the same vehicle, and the time gaps between rentals across different states | R | R | R |  |  |
 | gpt_5_2 / cot / vehiclerental / gen5 / baseline | (e.g., from Arizona to Florida) allow enough physical time for the vehicles to have been relocated. | R | R | R |  |  |
 | gpt_5_2 / cot / vehiclerental / gen5 / baseline | Individuals and Companies also behave reasonably within standard business practices | R | R | R |  |  |
 | gpt_5_2 / cot / vehiclerental / gen5 / baseline | (e.g., a company simultaneously renting multiple assets in different states). | R | R | R |  |  |
-| gpt_5_2 / cot / videoclub / gen4 / baseline | R: The object model represents a highly plausible scenario for a video club. | R | R |  |  |  |
-| gpt_5_2 / cot / videoclub / gen4 / baseline | Attribute values such as client IDs, available copies, and episode numbers are all positive and internally consistent. | R | R |  |  |  |
-| gpt_5_2 / cot / videoclub / gen4 / baseline | The movie and series titles align logically with their genres, and associations reflect realistic behavior | R | R |  |  |  |
+| gpt_5_2 / cot / videoclub / gen4 / baseline | R: The object model represents a highly plausible scenario for a video club. | R | R | R |  |  |
+| gpt_5_2 / cot / videoclub / gen4 / baseline | Attribute values such as client IDs, available copies, and episode numbers are all positive and internally consistent. | R | R | R |  |  |
+| gpt_5_2 / cot / videoclub / gen4 / baseline | The movie and series titles align logically with their genres, and associations reflect realistic behavior | R | R | R |  |  |
 | gpt_5_2 / cot / videoclub / gen4 / baseline | (e.g., identical series titles having sequenced episodes and sharing an actor, clients renting multiple cassettes concurrently under one rental). | R | R | R |  |  |
 | gpt_5_2 / cot / videoclub / gen6 / baseline | R: The object model represents a highly plausible scenario for a video club. | R | R | R |  |  |
 | gpt_5_2 / cot / videoclub / gen6 / baseline | The entities have realistic attributes (recognized names, | R | R | R |  |  |
@@ -310,7 +312,7 @@
 | gpt_5_2 / simple / pickupnet / gen21 | Shipment states align perfectly with driver associations ( | R | R | R |  |  |
 | gpt_5_2 / simple / pickupnet / gen21 | e.g., the "NEW" shipment has no driver assigned, while "ASSIGNED", "UNDERWAY", and "DELIVERED" shipments do), | R | R | R |  |  |
 | gpt_5_2 / simple / pickupnet / gen21 | and all shipments have distinct pick-up and delivery addresses. | R | R | R |  |  |
-| gpt_5_2 / simple / restaurant / gen3 | R: The object model represents a highly plausible restaurant scenario. | R | R |  |  |  |
+| gpt_5_2 / simple / restaurant / gen3 | R: The object model represents a highly plausible restaurant scenario. | R | R | R |  |  |
 | gpt_5_2 / simple / restaurant / gen3 | Attributes like birth dates, preparation times, and cooking experience fall within logical bounds | R | R | R |  |  |
 | gpt_5_2 / simple / restaurant / gen3 | (e.g., measuring saffron in grams). | R | R | R |  |  |
 | gpt_5_2 / simple / restaurant / gen3 | The relationships are semantically consistent; table capacities precisely match reservation group sizes, menu items are composed of appropriate and logical ingredients with correct allergens, | R | R | R |  |  |
@@ -364,7 +366,7 @@
 | gpt_5_2 / simple / vehiclerental / gen30 | Additionally, 'ra_16b_002' quotes a rate per mile for this trailer, but in the domain model, mileage and odometer readings are only tracked for the 'Truck' subclass, making it impossible to calcula... | U | U | Partial | Usually trailers are rented by day, but its not inplausible to rent them by mileage. Probably mileage should be at th... | RentalAgreement::RealisticPricing |
 | gpt_5_2 / simple / videoclub / gen23 | U: It is highly implausible for a single actor ('na_common') to star in all six completely unrelated media items, which span wildly different formats and genres (a jazz music session, a photography... | U | R | R | Situation is possible in real life |  |
 
-_Total statement rows: 278_
+_Total statement rows: 280_
 
 ## Judge errors (JUDGE_LENIENT) (6)
 
@@ -382,19 +384,10 @@ _Total statement rows: 278_
 - **gpt_5_2 / simple / statemachine / gen14** — judge: R, inv: U, invariants: 1, audit: 4 stmt, 1 issues
   - `checking invariant (1) `State::NotEmptyState': FAILED.`
 
-## Human rejects judge U (HUMAN_REJECTS_U) (10)
+## Human rejects judge U (HUMAN_REJECTS_U) (6)
 
-- **gpt_5_2 / cot / statemachine / gen4 / boundary** — judge: U, inv: U, invariants: 1, human: No
-  - _Human note:_ The state machine is not about a technical system, it is a socio system which contains non-determinism.
-  - `checking invariant (1) `State::NotEmptyState': FAILED.`
 - **gpt_5_2 / cot / bank / gen5 / boundary** — judge: U, inv: R, invariants: 0, human: No
   - _Human note:_ While the number is a special numbers for 32-bit signed integers, it is a realistic values for banks in general. Still, for testing specific implementations of Integer it would be an interesting and special value, but this does not change the fact that it is a realistic number in a bank context.
-- **gpt_5_2 / simple / bank / gen27** — judge: U, inv: U, invariants: 1, human: No
-  - _Human note:_ Having access to four bank accounts may happen in the real world
-  - `checking invariant (5) `Bank::RealisticBic': FAILED.`
-- **gpt_5_2 / cot / bank / gen5 / edge** — judge: U, inv: U, invariants: 1, human: No
-  - _Human note:_ While the number is a special numbers for 32-bit signed integers, it is a realistic values for banks in general. Still, for testing specific implementations of Integer it would be an interesting and special value, but this does not change the fact that it is a realistic number in a bank context.
-  - `checking invariant (2) `Account::ValidIbanCountry': FAILED.`
 - **gpt_5_2 / cot / statemachine / gen3 / boundary** — judge: U, inv: R, invariants: 0, human: No
   - _Human note:_ The LLM as a Judge assumed that the time units are seconds
 - **gpt_5_2 / simple / bank / gen16** — judge: U, inv: U, invariants: 1, human: No
@@ -405,23 +398,24 @@ _Total statement rows: 278_
   - `checking invariant (2) `Account::ValidIbanCountry': FAILED.`
 - **gpt_5_2 / simple / football / gen5** — judge: U, inv: R, invariants: 0, human: No
   - _Human note:_ Unsupported claim. Male and females could play against each other
-- **gpt_5_2 / simple / vehiclerental / gen24** — judge: U, inv: U, invariants: 1, human: No
-  - _Human note:_ In the model there is no concept of drivers. In the truck there could be multiple drivers. The distance and required time is logical in the US as car an trucks go to the same speed Usually a high risk customer should pay a desposit, but there might be situations where this wont happen Situation that could happen in real life, trucks might be unloaded, comming home, emergency, etc... -> realistic
-  - `checking invariant (4) `RentalAgreement::RealisticPricing': FAILED.`
 - **gpt_5_2 / simple / videoclub / gen23** — judge: U, inv: R, invariants: 0, human: No
   - _Human note:_ Situation is possible in real life
 
-## Semantic-only unrealism (SEMANTIC_ONLY) (6)
+## Semantic-only unrealism (SEMANTIC_ONLY) (7)
 
 - **gpt_5_2 / simple / hotelmanagement / gen14** — judge: U, inv: R, invariants: 0, human: Yes
 - **gpt_5_2 / simple / restaurant / gen12** — judge: U, inv: R, invariants: 0, human: Yes
 - **gpt_5_2 / cot / bank / gen1 / edge** — judge: U, inv: R, invariants: 0, human: Yes
 - **gpt_5_2 / cot / myexpenses / gen6 / boundary** — judge: U, inv: R, invariants: 0, human: Yes
+- **gpt_5_2 / cot / pickupnet / gen5 / boundary** — judge: U, inv: R, invariants: 0, human: Yes
+  - _Human note:_ The concept of station is unclear. If its a local station it would be unrealistic because it cannot be in Japan and Norway at the same time
 - **gpt_5_2 / cot / statemachine / gen6 / baseline** — judge: U, inv: R, invariants: 0, human: Yes
 - **gpt_5_2 / simple / myexpenses / gen25** — judge: U, inv: R, invariants: 0, human: Yes
 
-## Triple agreement — U, human Yes, invariants fail (AGREE_U_FORMAL) (30)
+## Triple agreement — U, human Yes, invariants fail (AGREE_U_FORMAL) (35)
 
+- **gpt_5_2 / cot / statemachine / gen4 / boundary** — judge: U, inv: U, invariants: 1, human: Yes
+  - `checking invariant (1) `State::NotEmptyState': FAILED.`
 - **gpt_5_2 / cot / restaurant / gen5 / boundary** — judge: U, inv: U, invariants: 2, human: Yes
   - `checking invariant (1) `Banquet::RealisticBanquet': FAILED.`
   - `checking invariant (6) `Worker::UniqueWorkerIdentity': FAILED.`
@@ -439,6 +433,8 @@ _Total statement rows: 278_
   - `checking invariant (1) `Bill::SumOfExpenses': FAILED.`
 - **gpt_5_2 / simple / pickupnet / gen26** — judge: U, inv: U, invariants: 1, human: Yes
   - `checking invariant (3) `Shipment::AssignedShouldHaveDriver': FAILED.`
+- **gpt_5_2 / simple / bank / gen27** — judge: U, inv: U, invariants: 1, human: Yes
+  - `checking invariant (5) `Bank::RealisticBic': FAILED.`
 - **gpt_5_2 / simple / addressbook / gen7** — judge: U, inv: U, invariants: 2, human: Yes
   - `checking invariant (3) `Relationship::CoworkerOnlyBetweenPersons': FAILED.`
   - `checking invariant (4) `Relationship::CoworkerSameCompany': FAILED.`
@@ -450,6 +446,8 @@ _Total statement rows: 278_
   - `checking invariant (2) `Relationship::BossOnlyBetweenPersons': FAILED.`
   - `checking invariant (3) `Relationship::CoworkerOnlyBetweenPersons': FAILED.`
   - `checking invariant (4) `Relationship::CoworkerSameCompany': FAILED.`
+- **gpt_5_2 / cot / bank / gen5 / edge** — judge: U, inv: U, invariants: 1, human: Yes
+  - `checking invariant (2) `Account::ValidIbanCountry': FAILED.`
 - **gpt_5_2 / cot / football / gen3 / edge** — judge: U, inv: U, invariants: 3, human: Yes
   - `checking invariant (5) `MatchEvent::RealisticTimeEvent': FAILED.`
   - `checking invariant (6) `MatchPlayerPosition::RealisticPlayerPositions': FAILED.`
@@ -467,6 +465,9 @@ _Total statement rows: 278_
   - `checking invariant (4) `Booking::CanceledNotConfirmed': FAILED.`
   - `checking invariant (5) `Booking::ConfirmedNotCanceled': FAILED.`
   - `checking invariant (7) `FreeRoomTypesDTO::RealisticPrice': FAILED.`
+- **gpt_5_2 / cot / hotelmanagement / gen6 / boundary** — judge: U, inv: U, invariants: 2, human: Yes
+  - `checking invariant (6) `FreeRoomTypesDTO::RealisticNumberOfRooms': FAILED.`
+  - `checking invariant (9) `Room::RealisticRoomNumber': FAILED.`
 - **gpt_5_2 / cot / myexpenses / gen3 / edge** — judge: U, inv: U, invariants: 4, human: Yes
   - `checking invariant (1) `Bill::RealisticDates': FAILED.`
   - `checking invariant (2) `Expense::CrossCurrencySumOfBills': FAILED.`
@@ -474,6 +475,9 @@ _Total statement rows: 278_
   - `checking invariant (4) `Expense::RealisticDates': FAILED.`
 - **gpt_5_2 / cot / myexpenses / gen6 / baseline** — judge: U, inv: U, invariants: 1, human: Yes
   - `checking invariant (2) `Expense::CrossCurrencySumOfBills': FAILED.`
+- **gpt_5_2 / cot / pickupnet / gen1 / edge** — judge: U, inv: U, invariants: 2, human: Yes
+  - `checking invariant (3) `Shipment::AssignedShouldHaveDriver': FAILED.`
+  - `checking invariant (4) `Shipment::NewShouldntHaveDriver': FAILED.`
 - **gpt_5_2 / cot / restaurant / gen2 / edge** — judge: U, inv: U, invariants: 2, human: Yes
   - `checking invariant (1) `Banquet::RealisticBanquet': FAILED.`
   - `checking invariant (6) `Worker::UniqueWorkerIdentity': FAILED.`
@@ -517,21 +521,14 @@ _Total statement rows: 278_
 - **gpt_5_2 / simple / vehiclerental / gen30** — judge: U, inv: U, invariants: 1, human: Yes
   - `checking invariant (4) `RentalAgreement::RealisticPricing': FAILED.`
 
-## Human partial on U (HUMAN_PARTIAL) (4)
+## Human partial on U (HUMAN_PARTIAL) (2)
 
-- **gpt_5_2 / cot / hotelmanagement / gen6 / boundary** — judge: U, inv: U, invariants: 2, human: Partial
-  - _Human note:_ The explanation is not appropriate. The problem is that a room doesn't usually have negative number. The explanation the LLM does it not appropriate as this number doesn't cause an overflow
-  - `checking invariant (6) `FreeRoomTypesDTO::RealisticNumberOfRooms': FAILED.`
-  - `checking invariant (9) `Room::RealisticRoomNumber': FAILED.`
-- **gpt_5_2 / cot / pickupnet / gen1 / edge** — judge: U, inv: U, invariants: 2, human: Partial
-  - _Human note:_ The concept of station is unclear. If its a local station it would be unrealistic because it cannot be in Japan and Norway at the same time, but if we consider a station as a shipping company it would make sense to be in different places
-  - `checking invariant (3) `Shipment::AssignedShouldHaveDriver': FAILED.`
-  - `checking invariant (4) `Shipment::NewShouldntHaveDriver': FAILED.`
-- **gpt_5_2 / cot / pickupnet / gen5 / boundary** — judge: U, inv: R, invariants: 0, human: Partial
-  - _Human note:_ The concept of station is unclear. If its a local station it would be unrealistic because it cannot be in Japan and Norway at the same time, but if we consider a station as a shipping company it would make sense to be in different places
 - **gpt_5_2 / simple / hotelmanagement / gen5** — judge: U, inv: U, invariants: 3, human: Partial
   - _Human note:_ Bad model design. At some point in time a reservation could be confirmed by the hotel and at the same time cancelled (by the customer). Although its strange it could happen in some scenarios. eg. no the same room available in the 3 different days
   - `checking invariant (1) `Bill::SumOfExpenses': FAILED.`
   - `checking invariant (4) `Booking::CanceledNotConfirmed': FAILED.`
   - `checking invariant (5) `Booking::ConfirmedNotCanceled': FAILED.`
+- **gpt_5_2 / simple / vehiclerental / gen24** — judge: U, inv: U, invariants: 1, human: Partial
+  - _Human note:_ In the model there is no concept of drivers. In the truck there could be multiple drivers. The distance and required time is logical in the US as car an trucks go to the same speed Usually a high risk customer should pay a desposit, but there might be situations where this wont happen Situation that could happen in real life, trucks might be unloaded, comming home, emergency, etc... -> realistic
+  - `checking invariant (4) `RentalAgreement::RealisticPricing': FAILED.`
 
