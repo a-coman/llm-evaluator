@@ -13,7 +13,7 @@ import es.uma.Utils;
 public class Similarity {
 
     public static void main(String[] args) {
-        calculateSimilarities("GPT_5_2");
+        calculateSimilarities(args.length > 0 ? args[0] : "GPT_5_2");
     }
 
     private static Map<String, SimilarityMetrics> acrossMetricsMap = new HashMap<>(); // key: system name

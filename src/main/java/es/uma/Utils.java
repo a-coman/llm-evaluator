@@ -79,7 +79,7 @@ public class Utils {
     }
 
     public static List<Double> getNumericAttributes(String instance) {
-        String pattern = "!(?:\\s*set)?\\s*\\w+(?:\\.\\w+)*\\s*:=\\s*(\\d+(?:\\.\\d+)?)";
+        String pattern = "!(?:\\s*set)?\\s*\\w+(?:\\.\\w+)*\\s*:=\\s*(-?\\d+(?:\\.\\d+)?)";
         List<String> matches = match(instance, pattern);
         return matches.stream().map(Double::parseDouble).collect(Collectors.toList());
     }
