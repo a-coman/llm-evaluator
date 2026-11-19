@@ -157,7 +157,7 @@ public class MetricsRunner {
     }
 
     // gen<N> folders sorted by N
-    static List<File> genDirs(File experimentDir) {
+    public static List<File> genDirs(File experimentDir) {
         File[] dirs = experimentDir.listFiles(f -> f.isDirectory() && f.getName().matches("gen\\d+"));
         if (dirs == null) {
             return new ArrayList<>();
