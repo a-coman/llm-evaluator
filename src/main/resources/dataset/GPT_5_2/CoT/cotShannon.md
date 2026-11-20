@@ -19,8 +19,10 @@
 | **Entropy** | 0.9183 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9183 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.4591 | 
+| **Max Evenness (all groups)** | 0.7925 | 
 
 
 #### edge
@@ -38,8 +40,10 @@
 | **Entropy** | 1.9219 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9610 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9610 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### boundary
@@ -57,8 +61,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### baseline
@@ -76,8 +82,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.5000 | 
+| **Max Evenness (all groups)** | 0.5000 | 
 
 
 #### complex
@@ -95,8 +103,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### ALL Categories
@@ -114,8 +124,10 @@
 | **Entropy** | 1.9593 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9796 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9796 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen2
@@ -135,8 +147,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.7925 | 
+| **Max Evenness (all groups)** | 0.7925 | 
 
 
 #### edge
@@ -154,8 +168,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.7925 | 
+| **Max Evenness (all groups)** | 0.7925 | 
 
 
 #### boundary
@@ -173,8 +189,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.5000 | 
+| **Max Evenness (all groups)** | 0.5000 | 
 
 
 #### baseline
@@ -192,8 +210,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.7925 | 
+| **Max Evenness (all groups)** | 0.7925 | 
 
 
 #### complex
@@ -211,8 +231,10 @@
 | **Entropy** | 1.9710 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9855 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9855 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### ALL Categories
@@ -230,8 +252,10 @@
 | **Entropy** | 1.9814 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9907 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9907 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen3
@@ -251,8 +275,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.5000 | 
+| **Max Evenness (all groups)** | 0.5000 | 
 
 
 #### edge
@@ -270,8 +296,10 @@
 | **Entropy** | 1.9219 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9610 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9610 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### boundary
@@ -289,8 +317,10 @@
 | **Entropy** | 1.9056 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9528 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9528 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### baseline
@@ -308,8 +338,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.7925 | 
+| **Max Evenness (all groups)** | 0.7925 | 
 
 
 #### complex
@@ -327,8 +359,10 @@
 | **Entropy** | 1.9710 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9855 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9855 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### ALL Categories
@@ -346,8 +380,10 @@
 | **Entropy** | 1.9788 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9894 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9894 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen4
@@ -367,8 +403,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.5000 | 
+| **Max Evenness (all groups)** | 0.5000 | 
 
 
 #### edge
@@ -386,8 +424,10 @@
 | **Entropy** | 1.9183 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9591 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9591 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### boundary
@@ -405,8 +445,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### baseline
@@ -424,8 +466,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.7925 | 
+| **Max Evenness (all groups)** | 0.7925 | 
 
 
 #### complex
@@ -443,8 +487,10 @@
 | **Entropy** | 1.9591 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9796 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9796 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### ALL Categories
@@ -462,8 +508,10 @@
 | **Entropy** | 1.9726 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9863 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9863 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen5
@@ -483,8 +531,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.5000 | 
+| **Max Evenness (all groups)** | 0.5000 | 
 
 
 #### edge
@@ -502,8 +552,10 @@
 | **Entropy** | 1.9183 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9591 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9591 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### boundary
@@ -521,8 +573,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### baseline
@@ -540,8 +594,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### complex
@@ -559,8 +615,10 @@
 | **Entropy** | 1.9219 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9610 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9610 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### ALL Categories
@@ -578,8 +636,10 @@
 | **Entropy** | 1.9785 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9892 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9892 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen6
@@ -599,8 +659,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.5000 | 
+| **Max Evenness (all groups)** | 0.5000 | 
 
 
 #### edge
@@ -618,8 +680,10 @@
 | **Entropy** | 1.9219 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9610 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9610 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### boundary
@@ -637,8 +701,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### baseline
@@ -656,8 +722,10 @@
 | **Entropy** | 1.7925 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.8962 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.8962 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### complex
@@ -675,8 +743,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### ALL Categories
@@ -694,8 +764,10 @@
 | **Entropy** | 1.9690 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9845 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9845 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### ALL Gen
@@ -713,8 +785,10 @@
 | **Entropy** | 1.9952 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9976 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9976 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ## addressbook
@@ -735,8 +809,10 @@
 | **Entropy** | 1.5000 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9464 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9464 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Relationship.type | Nº |
@@ -752,8 +828,10 @@
 | **Entropy** | 1.7925 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.8962 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.8962 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### edge
@@ -770,8 +848,10 @@
 | **Entropy** | 1.5219 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9602 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9602 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Relationship.type | Nº |
@@ -787,8 +867,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### boundary
@@ -805,8 +887,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | Relationship.type | Nº |
@@ -822,8 +906,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### baseline
@@ -840,8 +926,10 @@
 | **Entropy** | 1.5219 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9602 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9602 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Relationship.type | Nº |
@@ -857,8 +945,10 @@
 | **Entropy** | 1.8424 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9212 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9212 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### complex
@@ -875,8 +965,10 @@
 | **Entropy** | 1.4955 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9436 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9436 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Relationship.type | Nº |
@@ -892,8 +984,10 @@
 | **Entropy** | 1.6488 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.8244 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.8244 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### ALL Categories
@@ -910,8 +1004,10 @@
 | **Entropy** | 1.5462 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9755 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9755 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Relationship.type | Nº |
@@ -927,8 +1023,10 @@
 | **Entropy** | 1.8242 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9121 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9121 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen2
@@ -947,8 +1045,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Relationship.type | Nº |
@@ -964,8 +1064,10 @@
 | **Entropy** | 0.9183 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9183 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.4591 | 
+| **Max Evenness (all groups)** | 0.7925 | 
 
 
 #### edge
@@ -982,8 +1084,10 @@
 | **Entropy** | 1.3710 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.8650 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.8650 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Relationship.type | Nº |
@@ -999,8 +1103,10 @@
 | **Entropy** | 1.9502 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9751 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9751 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### boundary
@@ -1017,8 +1123,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | Relationship.type | Nº |
@@ -1034,8 +1142,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### baseline
@@ -1052,8 +1162,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Relationship.type | Nº |
@@ -1069,8 +1181,10 @@
 | **Entropy** | 1.9502 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9751 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9751 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### complex
@@ -1087,8 +1201,10 @@
 | **Entropy** | 1.4926 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9417 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9417 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Relationship.type | Nº |
@@ -1104,8 +1220,10 @@
 | **Entropy** | 1.2672 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.6336 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.6336 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### ALL Categories
@@ -1122,8 +1240,10 @@
 | **Entropy** | 1.5601 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9843 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9843 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Relationship.type | Nº |
@@ -1139,8 +1259,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.7925 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.7925 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen3
@@ -1159,8 +1281,10 @@
 | **Entropy** | 1.5000 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9464 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9464 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Relationship.type | Nº |
@@ -1176,8 +1300,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.7925 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### edge
@@ -1194,8 +1320,10 @@
 | **Entropy** | 1.5613 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9851 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9851 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Relationship.type | Nº |
@@ -1211,8 +1339,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### boundary
@@ -1229,8 +1359,10 @@
 | **Entropy** | 1.5726 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9922 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9922 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Relationship.type | Nº |
@@ -1246,8 +1378,10 @@
 | **Entropy** | 1.8231 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9115 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9115 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### baseline
@@ -1264,8 +1398,10 @@
 | **Entropy** | 1.5567 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9821 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9821 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Relationship.type | Nº |
@@ -1281,8 +1417,10 @@
 | **Entropy** | 1.8676 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9338 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9338 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### complex
@@ -1299,8 +1437,10 @@
 | **Entropy** | 1.5613 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9851 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9851 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Relationship.type | Nº |
@@ -1316,8 +1456,10 @@
 | **Entropy** | 1.1174 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.5587 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.5587 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### ALL Categories
@@ -1334,8 +1476,10 @@
 | **Entropy** | 1.5721 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9919 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9919 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Relationship.type | Nº |
@@ -1351,8 +1495,10 @@
 | **Entropy** | 1.6620 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.8310 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.8310 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen4
@@ -1371,8 +1517,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Relationship.type | Nº |
@@ -1388,8 +1536,10 @@
 | **Entropy** | 1.5000 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9464 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.7500 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### edge
@@ -1406,8 +1556,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | Relationship.type | Nº |
@@ -1423,8 +1575,10 @@
 | **Entropy** | 1.9808 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9904 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9904 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### boundary
@@ -1441,8 +1595,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | Relationship.type | Nº |
@@ -1458,8 +1614,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### baseline
@@ -1476,8 +1634,10 @@
 | **Entropy** | 1.5567 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9821 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9821 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Relationship.type | Nº |
@@ -1493,8 +1653,10 @@
 | **Entropy** | 1.8955 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9477 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9477 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### complex
@@ -1511,8 +1673,10 @@
 | **Entropy** | 1.5466 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9758 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9758 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Relationship.type | Nº |
@@ -1528,8 +1692,10 @@
 | **Entropy** | 1.0159 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.5080 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.5080 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### ALL Categories
@@ -1546,8 +1712,10 @@
 | **Entropy** | 1.5632 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9863 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9863 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Relationship.type | Nº |
@@ -1563,8 +1731,10 @@
 | **Entropy** | 1.5760 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.7880 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.7880 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen5
@@ -1583,8 +1753,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Relationship.type | Nº |
@@ -1600,8 +1772,10 @@
 | **Entropy** | 0.9183 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9183 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.4591 | 
+| **Max Evenness (all groups)** | 0.7925 | 
 
 
 #### edge
@@ -1618,8 +1792,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Relationship.type | Nº |
@@ -1635,8 +1811,10 @@
 | **Entropy** | 1.9749 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9875 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9875 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### boundary
@@ -1653,8 +1831,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | Relationship.type | Nº |
@@ -1670,8 +1850,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.5000 | 
+| **Max Evenness (all groups)** | 0.5000 | 
 
 
 #### baseline
@@ -1688,8 +1870,10 @@
 | **Entropy** | 1.5000 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9464 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9464 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Relationship.type | Nº |
@@ -1705,8 +1889,10 @@
 | **Entropy** | 1.9501 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9750 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9750 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### complex
@@ -1723,8 +1909,10 @@
 | **Entropy** | 1.4772 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9320 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9320 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Relationship.type | Nº |
@@ -1740,8 +1928,10 @@
 | **Entropy** | 1.0982 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.5491 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.5491 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### ALL Categories
@@ -1758,8 +1948,10 @@
 | **Entropy** | 1.5346 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9682 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9682 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Relationship.type | Nº |
@@ -1775,8 +1967,10 @@
 | **Entropy** | 1.6800 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.8400 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.8400 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen6
@@ -1795,8 +1989,10 @@
 | **Entropy** | 1.3710 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.8650 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.8650 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Relationship.type | Nº |
@@ -1812,8 +2008,10 @@
 | **Entropy** | 1.6645 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.8322 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.8322 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### edge
@@ -1830,8 +2028,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | Relationship.type | Nº |
@@ -1847,8 +2047,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### boundary
@@ -1865,8 +2067,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | Relationship.type | Nº |
@@ -1882,8 +2086,10 @@
 | **Entropy** | 1.8366 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9183 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9183 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### baseline
@@ -1900,8 +2106,10 @@
 | **Entropy** | 1.4056 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.8869 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.8869 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Relationship.type | Nº |
@@ -1917,8 +2125,10 @@
 | **Entropy** | 1.7718 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.8859 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.8859 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### complex
@@ -1935,8 +2145,10 @@
 | **Entropy** | 1.5262 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9629 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9629 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Relationship.type | Nº |
@@ -1952,8 +2164,10 @@
 | **Entropy** | 1.2772 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.6386 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.6386 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### ALL Categories
@@ -1970,8 +2184,10 @@
 | **Entropy** | 1.5262 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9629 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9629 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Relationship.type | Nº |
@@ -1987,8 +2203,10 @@
 | **Entropy** | 1.5937 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.7968 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.7968 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### ALL Gen
@@ -2005,8 +2223,10 @@
 | **Entropy** | 1.5595 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9839 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9839 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Relationship.type | Nº |
@@ -2022,8 +2242,10 @@
 | **Entropy** | 1.6634 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.8317 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.8317 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ## myexpenses
@@ -2044,8 +2266,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.6309 | 
+| **Max Evenness (all groups)** | 0.6309 | 
 
 
 | Bill.status | Nº |
@@ -2063,8 +2287,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.3869 | 
+| **Max Evenness (all groups)** | 0.3869 | 
 
 
 #### edge
@@ -2081,8 +2307,10 @@
 | **Entropy** | 1.5000 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9464 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9464 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -2100,8 +2328,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.7737 | 
+| **Max Evenness (all groups)** | 0.7737 | 
 
 
 #### boundary
@@ -2118,8 +2348,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | Bill.status | Nº |
@@ -2137,8 +2369,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### baseline
@@ -2155,8 +2389,10 @@
 | **Entropy** | 0.9183 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9183 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.5794 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -2174,8 +2410,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.6131 | 
+| **Max Evenness (all groups)** | 0.6131 | 
 
 
 #### complex
@@ -2192,8 +2430,10 @@
 | **Entropy** | 1.3486 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.8509 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.8509 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -2211,8 +2451,10 @@
 | **Entropy** | 1.9717 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.8492 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.7628 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### ALL Categories
@@ -2229,8 +2471,10 @@
 | **Entropy** | 1.3690 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.8637 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.8637 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -2248,8 +2492,10 @@
 | **Entropy** | 2.0087 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.8651 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.7771 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen2
@@ -2268,8 +2514,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -2287,8 +2535,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.6131 | 
+| **Max Evenness (all groups)** | 0.6131 | 
 
 
 #### edge
@@ -2305,8 +2555,10 @@
 | **Entropy** | 1.5219 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9602 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9602 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -2324,8 +2576,10 @@
 | **Entropy** | 2.3219 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.8982 | 
+| **Max Evenness (all groups)** | 0.8982 | 
 
 
 #### boundary
@@ -2342,8 +2596,10 @@
 | **Entropy** | 1.5219 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9602 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9602 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -2361,8 +2617,10 @@
 | **Entropy** | 1.9219 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9610 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.7435 | 
+| **Max Evenness (all groups)** | 0.8982 | 
 
 
 #### baseline
@@ -2379,8 +2637,10 @@
 | **Entropy** | 1.4591 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9206 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9206 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -2398,8 +2658,10 @@
 | **Entropy** | 2.2516 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.9697 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.8710 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### complex
@@ -2416,8 +2678,10 @@
 | **Entropy** | 1.2718 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.8024 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.8024 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -2435,8 +2699,10 @@
 | **Entropy** | 2.0778 | 
 | **Max Entropy (active groups)** | 2.5850 | 
 | **Evenness (active groups)** | 0.8038 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.8038 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### ALL Categories
@@ -2453,8 +2719,10 @@
 | **Entropy** | 1.4461 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9124 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9124 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -2472,8 +2740,10 @@
 | **Entropy** | 2.3885 | 
 | **Max Entropy (active groups)** | 2.5850 | 
 | **Evenness (active groups)** | 0.9240 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.9240 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen3
@@ -2492,8 +2762,10 @@
 | **Entropy** | 1.5000 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9464 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9464 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -2511,8 +2783,10 @@
 | **Entropy** | 1.5000 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9464 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.5803 | 
+| **Max Evenness (all groups)** | 0.7737 | 
 
 
 #### edge
@@ -2529,8 +2803,10 @@
 | **Entropy** | 1.5305 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9656 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9656 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -2548,8 +2824,10 @@
 | **Entropy** | 2.2810 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.9824 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.8824 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### boundary
@@ -2566,8 +2844,10 @@
 | **Entropy** | 1.5219 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9602 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9602 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -2585,8 +2865,10 @@
 | **Entropy** | 2.3219 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.8982 | 
+| **Max Evenness (all groups)** | 0.8982 | 
 
 
 #### baseline
@@ -2603,8 +2885,10 @@
 | **Entropy** | 1.4488 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9141 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9141 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -2622,8 +2906,10 @@
 | **Entropy** | 2.5216 | 
 | **Max Entropy (active groups)** | 2.5850 | 
 | **Evenness (active groups)** | 0.9755 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.9755 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### complex
@@ -2640,8 +2926,10 @@
 | **Entropy** | 1.4316 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9032 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9032 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -2659,8 +2947,10 @@
 | **Entropy** | 2.2988 | 
 | **Max Entropy (active groups)** | 2.5850 | 
 | **Evenness (active groups)** | 0.8893 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.8893 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### ALL Categories
@@ -2677,8 +2967,10 @@
 | **Entropy** | 1.4972 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9446 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9446 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -2696,8 +2988,10 @@
 | **Entropy** | 2.4822 | 
 | **Max Entropy (active groups)** | 2.5850 | 
 | **Evenness (active groups)** | 0.9603 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.9603 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen4
@@ -2716,8 +3010,10 @@
 | **Entropy** | 0.9183 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9183 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.5794 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -2735,8 +3031,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.6131 | 
+| **Max Evenness (all groups)** | 0.6131 | 
 
 
 #### edge
@@ -2753,8 +3051,10 @@
 | **Entropy** | 1.5305 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9656 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9656 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -2772,8 +3072,10 @@
 | **Entropy** | 2.4194 | 
 | **Max Entropy (active groups)** | 2.5850 | 
 | **Evenness (active groups)** | 0.9359 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.9359 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### boundary
@@ -2790,8 +3092,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | Bill.status | Nº |
@@ -2809,8 +3113,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### baseline
@@ -2827,8 +3133,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.6309 | 
+| **Max Evenness (all groups)** | 0.6309 | 
 
 
 | Bill.status | Nº |
@@ -2846,8 +3154,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.3869 | 
+| **Max Evenness (all groups)** | 0.3869 | 
 
 
 #### complex
@@ -2864,8 +3174,10 @@
 | **Entropy** | 1.3793 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.8702 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.8702 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -2883,8 +3195,10 @@
 | **Entropy** | 2.2989 | 
 | **Max Entropy (active groups)** | 2.5850 | 
 | **Evenness (active groups)** | 0.8893 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.8893 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### ALL Categories
@@ -2901,8 +3215,10 @@
 | **Entropy** | 1.5052 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9497 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9497 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -2920,8 +3236,10 @@
 | **Entropy** | 2.4225 | 
 | **Max Entropy (active groups)** | 2.5850 | 
 | **Evenness (active groups)** | 0.9371 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.9371 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen5
@@ -2940,8 +3258,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.6309 | 
+| **Max Evenness (all groups)** | 0.6309 | 
 
 
 | Bill.status | Nº |
@@ -2959,8 +3279,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.3869 | 
+| **Max Evenness (all groups)** | 0.3869 | 
 
 
 #### edge
@@ -2977,8 +3299,10 @@
 | **Entropy** | 1.5000 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9464 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9464 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -2996,8 +3320,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.7737 | 
+| **Max Evenness (all groups)** | 0.7737 | 
 
 
 #### boundary
@@ -3014,8 +3340,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -3033,8 +3361,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.6131 | 
+| **Max Evenness (all groups)** | 0.6131 | 
 
 
 #### baseline
@@ -3051,8 +3381,10 @@
 | **Entropy** | 1.4591 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9206 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9206 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -3070,8 +3402,10 @@
 | **Entropy** | 2.2516 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.9697 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.8710 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### complex
@@ -3088,8 +3422,10 @@
 | **Entropy** | 1.4958 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9438 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9438 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -3107,8 +3443,10 @@
 | **Entropy** | 2.1163 | 
 | **Max Entropy (active groups)** | 2.5850 | 
 | **Evenness (active groups)** | 0.8187 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.8187 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### ALL Categories
@@ -3125,8 +3463,10 @@
 | **Entropy** | 1.5087 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9519 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9519 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -3144,8 +3484,10 @@
 | **Entropy** | 2.1868 | 
 | **Max Entropy (active groups)** | 2.5850 | 
 | **Evenness (active groups)** | 0.8460 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.8460 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen6
@@ -3164,8 +3506,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | Bill.status | Nº |
@@ -3183,8 +3527,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### edge
@@ -3201,8 +3547,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -3220,8 +3568,10 @@
 | **Entropy** | 2.5850 | 
 | **Max Entropy (active groups)** | 2.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### boundary
@@ -3238,8 +3588,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -3257,8 +3609,10 @@
 | **Entropy** | 2.5850 | 
 | **Max Entropy (active groups)** | 2.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### baseline
@@ -3275,8 +3629,10 @@
 | **Entropy** | 1.5219 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9602 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9602 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -3294,8 +3650,10 @@
 | **Entropy** | 2.3219 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.8982 | 
+| **Max Evenness (all groups)** | 0.8982 | 
 
 
 #### complex
@@ -3312,8 +3670,10 @@
 | **Entropy** | 1.5052 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9497 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9497 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -3331,8 +3691,10 @@
 | **Entropy** | 2.1085 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.9081 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.8157 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### ALL Categories
@@ -3349,8 +3711,10 @@
 | **Entropy** | 1.5557 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9816 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9816 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -3368,8 +3732,10 @@
 | **Entropy** | 2.4744 | 
 | **Max Entropy (active groups)** | 2.5850 | 
 | **Evenness (active groups)** | 0.9572 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.9572 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### ALL Gen
@@ -3386,8 +3752,10 @@
 | **Entropy** | 1.4965 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9442 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9442 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Bill.status | Nº |
@@ -3405,8 +3773,10 @@
 | **Entropy** | 2.4135 | 
 | **Max Entropy (active groups)** | 2.5850 | 
 | **Evenness (active groups)** | 0.9337 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.5850 | 
 | **Evenness (all groups)** | 0.9337 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ## restaurant
@@ -3426,8 +3796,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -3441,8 +3813,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -3458,8 +3832,10 @@
 | **Entropy** | 1.9219 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9610 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9610 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | FoodItem.unit | Nº |
@@ -3476,8 +3852,10 @@
 | **Entropy** | 1.5000 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9464 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.6460 | 
+| **Max Evenness (all groups)** | 0.8614 | 
 
 
 | Allergen.type | Nº |
@@ -3493,8 +3871,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -3510,8 +3890,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### edge
@@ -3527,8 +3909,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -3542,8 +3926,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -3559,8 +3945,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.7925 | 
+| **Max Evenness (all groups)** | 0.7925 | 
 
 
 | FoodItem.unit | Nº |
@@ -3577,8 +3965,10 @@
 | **Entropy** | 2.3219 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Allergen.type | Nº |
@@ -3594,8 +3984,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -3611,8 +4003,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.5000 | 
+| **Max Evenness (all groups)** | 0.5000 | 
 
 
 #### boundary
@@ -3628,8 +4022,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -3643,8 +4039,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -3660,8 +4058,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | FoodItem.unit | Nº |
@@ -3678,8 +4078,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | Allergen.type | Nº |
@@ -3695,8 +4097,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -3712,8 +4116,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### baseline
@@ -3729,8 +4135,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -3744,8 +4152,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -3761,8 +4171,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.7925 | 
+| **Max Evenness (all groups)** | 0.7925 | 
 
 
 | FoodItem.unit | Nº |
@@ -3779,8 +4191,10 @@
 | **Entropy** | 1.5219 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9602 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.6555 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Allergen.type | Nº |
@@ -3796,8 +4210,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -3813,8 +4229,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### complex
@@ -3830,8 +4248,10 @@
 | **Entropy** | 0.9183 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9183 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.9183 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -3845,8 +4265,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -3862,8 +4284,10 @@
 | **Entropy** | 1.9183 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9591 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9591 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | FoodItem.unit | Nº |
@@ -3880,8 +4304,10 @@
 | **Entropy** | 2.1219 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.9139 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.9139 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Allergen.type | Nº |
@@ -3897,8 +4323,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -3914,8 +4342,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.5000 | 
+| **Max Evenness (all groups)** | 0.5000 | 
 
 
 #### ALL Categories
@@ -3931,8 +4361,10 @@
 | **Entropy** | 0.5917 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.5917 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.5917 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -3946,8 +4378,10 @@
 | **Entropy** | 0.9710 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9710 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.9710 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -3963,8 +4397,10 @@
 | **Entropy** | 1.9547 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9773 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9773 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | FoodItem.unit | Nº |
@@ -3981,8 +4417,10 @@
 | **Entropy** | 2.0922 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.9011 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.9011 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Allergen.type | Nº |
@@ -3998,8 +4436,10 @@
 | **Entropy** | 1.9928 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9964 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9964 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -4015,8 +4455,10 @@
 | **Entropy** | 0.9852 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9852 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.4926 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen2
@@ -4034,8 +4476,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -4049,8 +4493,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -4066,8 +4512,10 @@
 | **Entropy** | 0.9183 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9183 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.4591 | 
+| **Max Evenness (all groups)** | 0.7925 | 
 
 
 | FoodItem.unit | Nº |
@@ -4084,8 +4532,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.8614 | 
+| **Max Evenness (all groups)** | 0.8614 | 
 
 
 | Allergen.type | Nº |
@@ -4101,8 +4551,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.7925 | 
+| **Max Evenness (all groups)** | 0.7925 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -4118,8 +4570,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### edge
@@ -4135,8 +4589,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -4150,8 +4606,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -4167,8 +4625,10 @@
 | **Entropy** | 1.9219 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9610 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9610 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | FoodItem.unit | Nº |
@@ -4185,8 +4645,10 @@
 | **Entropy** | 2.1281 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.9165 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.9165 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Allergen.type | Nº |
@@ -4202,8 +4664,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -4219,8 +4683,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.5000 | 
+| **Max Evenness (all groups)** | 0.5000 | 
 
 
 #### boundary
@@ -4236,8 +4702,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -4251,8 +4719,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -4268,8 +4738,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.7925 | 
+| **Max Evenness (all groups)** | 0.7925 | 
 
 
 | FoodItem.unit | Nº |
@@ -4286,8 +4758,10 @@
 | **Entropy** | 1.9219 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9610 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.8277 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Allergen.type | Nº |
@@ -4303,8 +4777,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -4320,8 +4796,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### baseline
@@ -4337,8 +4815,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -4352,8 +4832,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -4369,8 +4851,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | FoodItem.unit | Nº |
@@ -4387,8 +4871,10 @@
 | **Entropy** | 2.3219 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Allergen.type | Nº |
@@ -4404,8 +4890,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -4421,8 +4909,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.5000 | 
+| **Max Evenness (all groups)** | 0.5000 | 
 
 
 #### complex
@@ -4438,8 +4928,10 @@
 | **Entropy** | 0.9183 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9183 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.9183 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -4453,8 +4945,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -4470,8 +4964,10 @@
 | **Entropy** | 1.9219 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9610 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9610 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | FoodItem.unit | Nº |
@@ -4488,8 +4984,10 @@
 | **Entropy** | 1.7500 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.8750 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.7537 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Allergen.type | Nº |
@@ -4505,8 +5003,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -4522,8 +5022,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.7925 | 
+| **Max Evenness (all groups)** | 0.7925 | 
 
 
 #### ALL Categories
@@ -4539,8 +5041,10 @@
 | **Entropy** | 0.8631 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.8631 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.8631 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -4554,8 +5058,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -4571,8 +5077,10 @@
 | **Entropy** | 1.9261 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9631 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9631 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | FoodItem.unit | Nº |
@@ -4589,8 +5097,10 @@
 | **Entropy** | 2.1987 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.9469 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.9469 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Allergen.type | Nº |
@@ -4606,8 +5116,10 @@
 | **Entropy** | 1.9938 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9969 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9969 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -4623,8 +5135,10 @@
 | **Entropy** | 1.8366 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9183 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9183 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen3
@@ -4642,8 +5156,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -4657,8 +5173,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -4674,8 +5192,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.7925 | 
+| **Max Evenness (all groups)** | 0.7925 | 
 
 
 | FoodItem.unit | Nº |
@@ -4692,8 +5212,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.6826 | 
+| **Max Evenness (all groups)** | 0.6826 | 
 
 
 | Allergen.type | Nº |
@@ -4709,8 +5231,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.7925 | 
+| **Max Evenness (all groups)** | 0.7925 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -4726,8 +5250,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### edge
@@ -4743,8 +5269,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -4758,8 +5286,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -4775,8 +5305,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | FoodItem.unit | Nº |
@@ -4793,8 +5325,10 @@
 | **Entropy** | 1.9056 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9528 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.8207 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Allergen.type | Nº |
@@ -4810,8 +5344,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -4827,8 +5363,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.5000 | 
+| **Max Evenness (all groups)** | 0.5000 | 
 
 
 #### boundary
@@ -4844,8 +5382,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -4859,8 +5399,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -4876,8 +5418,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.7925 | 
+| **Max Evenness (all groups)** | 0.7925 | 
 
 
 | FoodItem.unit | Nº |
@@ -4894,8 +5438,10 @@
 | **Entropy** | 1.5219 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9602 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.6555 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Allergen.type | Nº |
@@ -4911,8 +5457,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -4928,8 +5476,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### baseline
@@ -4945,8 +5495,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -4960,8 +5512,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -4977,8 +5531,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | FoodItem.unit | Nº |
@@ -4995,8 +5551,10 @@
 | **Entropy** | 1.9219 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9610 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.8277 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Allergen.type | Nº |
@@ -5012,8 +5570,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -5029,8 +5589,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### complex
@@ -5046,8 +5608,10 @@
 | **Entropy** | 0.9183 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9183 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.9183 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -5061,8 +5625,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -5078,8 +5644,10 @@
 | **Entropy** | 1.9219 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9610 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9610 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | FoodItem.unit | Nº |
@@ -5096,8 +5664,10 @@
 | **Entropy** | 1.7527 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.8764 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.7549 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Allergen.type | Nº |
@@ -5113,8 +5683,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -5130,8 +5702,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.7925 | 
+| **Max Evenness (all groups)** | 0.7925 | 
 
 
 #### ALL Categories
@@ -5147,8 +5721,10 @@
 | **Entropy** | 0.8113 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.8113 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.8113 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -5162,8 +5738,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -5179,8 +5757,10 @@
 | **Entropy** | 1.9938 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9969 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9969 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | FoodItem.unit | Nº |
@@ -5197,8 +5777,10 @@
 | **Entropy** | 2.0295 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.8740 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.8740 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Allergen.type | Nº |
@@ -5214,8 +5796,10 @@
 | **Entropy** | 1.9938 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9969 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9969 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -5231,8 +5815,10 @@
 | **Entropy** | 1.7500 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.8750 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.8750 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen4
@@ -5250,8 +5836,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -5265,8 +5853,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -5282,8 +5872,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | FoodItem.unit | Nº |
@@ -5300,8 +5892,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.4307 | 
+| **Max Evenness (all groups)** | 0.4307 | 
 
 
 | Allergen.type | Nº |
@@ -5317,8 +5911,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.5000 | 
+| **Max Evenness (all groups)** | 0.5000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -5334,8 +5930,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### edge
@@ -5351,8 +5949,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -5366,8 +5966,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -5383,8 +5985,10 @@
 | **Entropy** | 1.9219 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9610 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9610 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | FoodItem.unit | Nº |
@@ -5401,8 +6005,10 @@
 | **Entropy** | 1.4591 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9206 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.6284 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Allergen.type | Nº |
@@ -5418,8 +6024,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -5435,8 +6043,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.5000 | 
+| **Max Evenness (all groups)** | 0.5000 | 
 
 
 #### boundary
@@ -5452,8 +6062,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -5467,8 +6079,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -5484,8 +6098,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.7925 | 
+| **Max Evenness (all groups)** | 0.7925 | 
 
 
 | FoodItem.unit | Nº |
@@ -5502,8 +6118,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.8614 | 
+| **Max Evenness (all groups)** | 0.8614 | 
 
 
 | Allergen.type | Nº |
@@ -5519,8 +6137,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -5536,8 +6156,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### baseline
@@ -5553,8 +6175,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -5568,8 +6192,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -5585,8 +6211,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | FoodItem.unit | Nº |
@@ -5603,8 +6231,10 @@
 | **Entropy** | 1.9219 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9610 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.8277 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Allergen.type | Nº |
@@ -5620,8 +6250,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -5637,8 +6269,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.5000 | 
+| **Max Evenness (all groups)** | 0.5000 | 
 
 
 #### complex
@@ -5654,8 +6288,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -5669,8 +6305,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -5686,8 +6324,10 @@
 | **Entropy** | 1.9219 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9610 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9610 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | FoodItem.unit | Nº |
@@ -5704,8 +6344,10 @@
 | **Entropy** | 2.1972 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.9463 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.9463 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Allergen.type | Nº |
@@ -5721,8 +6363,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -5738,8 +6382,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.5000 | 
+| **Max Evenness (all groups)** | 0.5000 | 
 
 
 #### ALL Categories
@@ -5755,8 +6401,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -5770,8 +6418,10 @@
 | **Entropy** | 0.9183 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9183 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.9183 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -5787,8 +6437,10 @@
 | **Entropy** | 1.9251 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9626 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9626 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | FoodItem.unit | Nº |
@@ -5805,8 +6457,10 @@
 | **Entropy** | 2.1457 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.9241 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.9241 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Allergen.type | Nº |
@@ -5822,8 +6476,10 @@
 | **Entropy** | 1.9656 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9828 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9828 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -5839,8 +6495,10 @@
 | **Entropy** | 1.5000 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9464 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.7500 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen5
@@ -5858,8 +6516,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -5873,8 +6533,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -5890,8 +6552,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.7925 | 
+| **Max Evenness (all groups)** | 0.7925 | 
 
 
 | FoodItem.unit | Nº |
@@ -5908,8 +6572,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.6826 | 
+| **Max Evenness (all groups)** | 0.6826 | 
 
 
 | Allergen.type | Nº |
@@ -5925,8 +6591,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.7925 | 
+| **Max Evenness (all groups)** | 0.7925 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -5942,8 +6610,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### edge
@@ -5959,8 +6629,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -5974,8 +6646,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -5991,8 +6665,10 @@
 | **Entropy** | 1.9219 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9610 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9610 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | FoodItem.unit | Nº |
@@ -6009,8 +6685,10 @@
 | **Entropy** | 1.4488 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9141 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.6240 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Allergen.type | Nº |
@@ -6026,8 +6704,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.5000 | 
+| **Max Evenness (all groups)** | 0.5000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -6043,8 +6723,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.5000 | 
+| **Max Evenness (all groups)** | 0.5000 | 
 
 
 #### boundary
@@ -6060,8 +6742,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -6075,8 +6759,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -6092,8 +6778,10 @@
 | **Entropy** | 1.5000 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9464 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.7500 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | FoodItem.unit | Nº |
@@ -6110,8 +6798,10 @@
 | **Entropy** | 1.9219 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9610 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.8277 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Allergen.type | Nº |
@@ -6127,8 +6817,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.5000 | 
+| **Max Evenness (all groups)** | 0.5000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -6144,8 +6836,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.5000 | 
+| **Max Evenness (all groups)** | 0.5000 | 
 
 
 #### baseline
@@ -6161,8 +6855,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -6176,8 +6872,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -6193,8 +6891,10 @@
 | **Entropy** | 1.9219 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9610 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9610 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | FoodItem.unit | Nº |
@@ -6211,8 +6911,10 @@
 | **Entropy** | 1.9183 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9591 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.8262 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Allergen.type | Nº |
@@ -6228,8 +6930,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -6245,8 +6949,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.5000 | 
+| **Max Evenness (all groups)** | 0.5000 | 
 
 
 #### complex
@@ -6262,8 +6968,10 @@
 | **Entropy** | 0.9183 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9183 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.9183 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -6277,8 +6985,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -6294,8 +7004,10 @@
 | **Entropy** | 1.9219 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9610 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9610 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | FoodItem.unit | Nº |
@@ -6312,8 +7024,10 @@
 | **Entropy** | 1.9056 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9528 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.8207 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Allergen.type | Nº |
@@ -6329,8 +7043,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -6346,8 +7062,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.7925 | 
+| **Max Evenness (all groups)** | 0.7925 | 
 
 
 #### ALL Categories
@@ -6363,8 +7081,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -6378,8 +7098,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -6395,8 +7117,10 @@
 | **Entropy** | 1.9197 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9598 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9598 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | FoodItem.unit | Nº |
@@ -6413,8 +7137,10 @@
 | **Entropy** | 2.0931 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.9015 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.9015 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Allergen.type | Nº |
@@ -6430,8 +7156,10 @@
 | **Entropy** | 1.9899 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9949 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9949 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -6447,8 +7175,10 @@
 | **Entropy** | 1.9219 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9610 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9610 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen6
@@ -6466,8 +7196,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -6481,8 +7213,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -6498,8 +7232,10 @@
 | **Entropy** | 1.5000 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9464 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.7500 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | FoodItem.unit | Nº |
@@ -6516,8 +7252,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.4307 | 
+| **Max Evenness (all groups)** | 0.8614 | 
 
 
 | Allergen.type | Nº |
@@ -6533,8 +7271,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -6550,8 +7290,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### edge
@@ -6567,8 +7309,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -6582,8 +7326,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -6599,8 +7345,10 @@
 | **Entropy** | 1.9219 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9610 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9610 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | FoodItem.unit | Nº |
@@ -6617,8 +7365,10 @@
 | **Entropy** | 0.9710 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9710 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.4182 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Allergen.type | Nº |
@@ -6634,8 +7384,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -6651,8 +7403,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.5000 | 
+| **Max Evenness (all groups)** | 0.5000 | 
 
 
 #### boundary
@@ -6668,8 +7422,10 @@
 | **Entropy** | 0.9183 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9183 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.9183 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -6683,8 +7439,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -6700,8 +7458,10 @@
 | **Entropy** | 0.9183 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9183 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.4591 | 
+| **Max Evenness (all groups)** | 0.7925 | 
 
 
 | FoodItem.unit | Nº |
@@ -6718,8 +7478,10 @@
 | **Entropy** | 1.5219 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9602 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.6555 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Allergen.type | Nº |
@@ -6735,8 +7497,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.5000 | 
+| **Max Evenness (all groups)** | 0.5000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -6752,8 +7516,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.5000 | 
+| **Max Evenness (all groups)** | 0.5000 | 
 
 
 #### baseline
@@ -6769,8 +7535,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -6784,8 +7552,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -6801,8 +7571,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | FoodItem.unit | Nº |
@@ -6819,8 +7591,10 @@
 | **Entropy** | 1.5219 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9602 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.6555 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Allergen.type | Nº |
@@ -6836,8 +7610,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -6853,8 +7629,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.5000 | 
+| **Max Evenness (all groups)** | 0.5000 | 
 
 
 #### complex
@@ -6870,8 +7648,10 @@
 | **Entropy** | 0.9183 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9183 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.9183 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -6885,8 +7665,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -6902,8 +7684,10 @@
 | **Entropy** | 1.9183 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9591 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9591 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | FoodItem.unit | Nº |
@@ -6920,8 +7704,10 @@
 | **Entropy** | 1.4855 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9372 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.6398 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Allergen.type | Nº |
@@ -6937,8 +7723,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -6954,8 +7742,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.7925 | 
+| **Max Evenness (all groups)** | 0.7925 | 
 
 
 #### ALL Categories
@@ -6971,8 +7761,10 @@
 | **Entropy** | 0.9457 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9457 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.9457 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -6986,8 +7778,10 @@
 | **Entropy** | 0.6500 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.6500 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.6500 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -7003,8 +7797,10 @@
 | **Entropy** | 1.9457 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9728 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9728 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | FoodItem.unit | Nº |
@@ -7021,8 +7817,10 @@
 | **Entropy** | 1.5147 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9557 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.6524 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Allergen.type | Nº |
@@ -7038,8 +7836,10 @@
 | **Entropy** | 1.9911 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9955 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9955 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -7055,8 +7855,10 @@
 | **Entropy** | 1.8464 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9232 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9232 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### ALL Gen
@@ -7072,8 +7874,10 @@
 | **Entropy** | 0.9774 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9774 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.9774 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Banquet.paymentMethod | Nº |
@@ -7087,8 +7891,10 @@
 | **Entropy** | 0.9710 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9710 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.9710 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | MenuItem.classification | Nº |
@@ -7104,8 +7910,10 @@
 | **Entropy** | 1.9820 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9910 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9910 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | FoodItem.unit | Nº |
@@ -7122,8 +7930,10 @@
 | **Entropy** | 2.1136 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.9103 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.9103 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Allergen.type | Nº |
@@ -7139,8 +7949,10 @@
 | **Entropy** | 1.9942 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9971 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9971 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | RegularCustomer.prefferedLanguage | Nº |
@@ -7156,8 +7968,10 @@
 | **Entropy** | 1.9667 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9834 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9834 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ## vehiclerental
@@ -7183,8 +7997,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### edge
@@ -7206,8 +8022,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### boundary
@@ -7229,8 +8047,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### baseline
@@ -7252,8 +8072,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### complex
@@ -7275,8 +8097,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.3333 | 
+| **Max Evenness (all groups)** | 0.3333 | 
 
 
 #### ALL Categories
@@ -7298,8 +8122,10 @@
 | **Entropy** | 1.9183 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9591 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.6394 | 
+| **Max Evenness (all groups)** | 0.8617 | 
 
 
 ### gen2
@@ -7323,8 +8149,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### edge
@@ -7346,8 +8174,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### boundary
@@ -7369,8 +8199,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### baseline
@@ -7392,8 +8224,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### complex
@@ -7415,8 +8249,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.5283 | 
+| **Max Evenness (all groups)** | 0.5283 | 
 
 
 #### ALL Categories
@@ -7438,8 +8274,10 @@
 | **Entropy** | 2.2359 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.9630 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.7453 | 
+| **Max Evenness (all groups)** | 0.9358 | 
 
 
 ### gen3
@@ -7463,8 +8301,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### edge
@@ -7486,8 +8326,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### boundary
@@ -7509,8 +8351,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.3333 | 
+| **Max Evenness (all groups)** | 0.3333 | 
 
 
 #### baseline
@@ -7532,8 +8376,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### complex
@@ -7555,8 +8401,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.6667 | 
+| **Max Evenness (all groups)** | 0.6667 | 
 
 
 #### ALL Categories
@@ -7578,8 +8426,10 @@
 | **Entropy** | 2.2500 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.9690 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.7500 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen4
@@ -7603,8 +8453,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### edge
@@ -7626,8 +8478,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.3333 | 
+| **Max Evenness (all groups)** | 0.3333 | 
 
 
 #### boundary
@@ -7649,8 +8503,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### baseline
@@ -7672,8 +8528,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.3333 | 
+| **Max Evenness (all groups)** | 0.3333 | 
 
 
 #### complex
@@ -7695,8 +8553,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.3333 | 
+| **Max Evenness (all groups)** | 0.3333 | 
 
 
 #### ALL Categories
@@ -7718,8 +8578,10 @@
 | **Entropy** | 1.9056 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9528 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.6352 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen5
@@ -7743,8 +8605,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### edge
@@ -7766,8 +8630,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.6667 | 
+| **Max Evenness (all groups)** | 0.6667 | 
 
 
 #### boundary
@@ -7789,8 +8655,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### baseline
@@ -7812,8 +8680,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.3333 | 
+| **Max Evenness (all groups)** | 0.3333 | 
 
 
 #### complex
@@ -7835,8 +8705,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.5283 | 
+| **Max Evenness (all groups)** | 0.5283 | 
 
 
 #### ALL Categories
@@ -7858,8 +8730,10 @@
 | **Entropy** | 2.4464 | 
 | **Max Entropy (active groups)** | 2.5850 | 
 | **Evenness (active groups)** | 0.9464 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.8155 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen6
@@ -7883,8 +8757,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### edge
@@ -7906,8 +8782,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### boundary
@@ -7929,8 +8807,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.5283 | 
+| **Max Evenness (all groups)** | 0.5283 | 
 
 
 #### baseline
@@ -7952,8 +8832,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### complex
@@ -7975,8 +8857,10 @@
 | **Entropy** | 0.9183 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9183 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.3061 | 
+| **Max Evenness (all groups)** | 0.5283 | 
 
 
 #### ALL Categories
@@ -7998,8 +8882,10 @@
 | **Entropy** | 1.8366 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9183 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.6122 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### ALL Gen
@@ -8021,8 +8907,10 @@
 | **Entropy** | 2.8721 | 
 | **Max Entropy (active groups)** | 3.0000 | 
 | **Evenness (active groups)** | 0.9574 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 3.0000 | 
 | **Evenness (all groups)** | 0.9574 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ## football
@@ -8045,8 +8933,10 @@
 | **Entropy** | 1.8811 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.8101 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.8101 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -8061,8 +8951,10 @@
 | **Entropy** | 1.5305 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9656 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9656 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -8078,8 +8970,10 @@
 | **Entropy** | 1.9363 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9681 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9681 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### edge
@@ -8098,8 +8992,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -8114,8 +9010,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.6309 | 
+| **Max Evenness (all groups)** | 0.6309 | 
 
 
 | Position.positionName | Nº |
@@ -8131,8 +9029,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### boundary
@@ -8151,8 +9051,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -8167,8 +9069,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.6309 | 
+| **Max Evenness (all groups)** | 0.6309 | 
 
 
 | Position.positionName | Nº |
@@ -8184,8 +9088,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### baseline
@@ -8204,8 +9110,10 @@
 | **Entropy** | 2.1281 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.9165 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.9165 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -8220,8 +9128,10 @@
 | **Entropy** | 1.4855 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9372 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9372 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -8237,8 +9147,10 @@
 | **Entropy** | 1.8710 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9355 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9355 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### complex
@@ -8257,8 +9169,10 @@
 | **Entropy** | 1.9056 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.8207 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.8207 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -8273,8 +9187,10 @@
 | **Entropy** | 1.4675 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9259 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9259 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -8290,8 +9206,10 @@
 | **Entropy** | 1.9491 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9745 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9745 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### ALL Categories
@@ -8310,8 +9228,10 @@
 | **Entropy** | 1.9591 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.8438 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.8438 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -8326,8 +9246,10 @@
 | **Entropy** | 1.4992 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9459 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9459 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -8343,8 +9265,10 @@
 | **Entropy** | 1.9539 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9769 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9769 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen2
@@ -8365,8 +9289,10 @@
 | **Entropy** | 1.1488 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.7248 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.4948 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -8381,8 +9307,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -8398,8 +9326,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### edge
@@ -8418,8 +9348,10 @@
 | **Entropy** | 1.5684 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.6755 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.6755 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -8434,8 +9366,10 @@
 | **Entropy** | 1.5000 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9464 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9464 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -8451,8 +9385,10 @@
 | **Entropy** | 1.9593 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9796 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9796 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### boundary
@@ -8471,8 +9407,10 @@
 | **Entropy** | 1.8380 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.7916 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.7916 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -8487,8 +9425,10 @@
 | **Entropy** | 1.4855 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9372 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9372 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -8504,8 +9444,10 @@
 | **Entropy** | 1.8842 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9421 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9421 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### baseline
@@ -8524,8 +9466,10 @@
 | **Entropy** | 1.9219 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9610 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.8277 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -8540,8 +9484,10 @@
 | **Entropy** | 1.4591 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9206 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9206 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -8557,8 +9503,10 @@
 | **Entropy** | 1.8911 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9455 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9455 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### complex
@@ -8577,8 +9525,10 @@
 | **Entropy** | 2.1972 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.9463 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.9463 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -8593,8 +9543,10 @@
 | **Entropy** | 1.5000 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9464 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9464 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -8610,8 +9562,10 @@
 | **Entropy** | 1.9347 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9674 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9674 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### ALL Categories
@@ -8630,8 +9584,10 @@
 | **Entropy** | 1.9071 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.8213 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.8213 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -8646,8 +9602,10 @@
 | **Entropy** | 1.5129 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9546 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9546 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -8663,8 +9621,10 @@
 | **Entropy** | 1.9456 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9728 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9728 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen3
@@ -8685,8 +9645,10 @@
 | **Entropy** | 1.2516 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.7897 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.5390 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -8701,8 +9663,10 @@
 | **Entropy** | 1.4591 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9206 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9206 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -8718,8 +9682,10 @@
 | **Entropy** | 1.9056 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9528 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9528 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### edge
@@ -8738,8 +9704,10 @@
 | **Entropy** | 2.3219 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -8754,8 +9722,10 @@
 | **Entropy** | 1.5546 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9808 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9808 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -8771,8 +9741,10 @@
 | **Entropy** | 1.8727 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9363 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9363 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### boundary
@@ -8791,8 +9763,10 @@
 | **Entropy** | 2.0458 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.8811 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.8811 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -8807,8 +9781,10 @@
 | **Entropy** | 1.5567 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9821 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9821 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -8824,8 +9800,10 @@
 | **Entropy** | 1.9878 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9939 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9939 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### baseline
@@ -8844,8 +9822,10 @@
 | **Entropy** | 2.0458 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.8811 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.8811 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -8860,8 +9840,10 @@
 | **Entropy** | 1.4355 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9057 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9057 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -8877,8 +9859,10 @@
 | **Entropy** | 1.9386 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9693 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9693 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### complex
@@ -8897,8 +9881,10 @@
 | **Entropy** | 2.0095 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.8655 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.8655 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -8913,8 +9899,10 @@
 | **Entropy** | 1.5466 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9758 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9758 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -8930,8 +9918,10 @@
 | **Entropy** | 1.9491 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9745 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9745 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### ALL Categories
@@ -8950,8 +9940,10 @@
 | **Entropy** | 2.0450 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.8807 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.8807 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -8966,8 +9958,10 @@
 | **Entropy** | 1.5214 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9599 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9599 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -8983,8 +9977,10 @@
 | **Entropy** | 1.9552 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9776 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9776 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen4
@@ -9005,8 +10001,10 @@
 | **Entropy** | 2.2516 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.9697 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.9697 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -9021,8 +10019,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -9038,8 +10038,10 @@
 | **Entropy** | 1.9056 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9528 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9528 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### edge
@@ -9058,8 +10060,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -9074,8 +10078,10 @@
 | **Entropy** | 1.5000 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9464 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9464 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -9091,8 +10097,10 @@
 | **Entropy** | 1.9502 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9751 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9751 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### boundary
@@ -9111,8 +10119,10 @@
 | **Entropy** | 1.9502 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9751 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.8399 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -9127,8 +10137,10 @@
 | **Entropy** | 1.5000 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9464 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9464 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -9144,8 +10156,10 @@
 | **Entropy** | 1.8424 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9212 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9212 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### baseline
@@ -9164,8 +10178,10 @@
 | **Entropy** | 1.6729 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.7205 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.7205 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -9180,8 +10196,10 @@
 | **Entropy** | 1.4060 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.8871 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.8871 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -9197,8 +10215,10 @@
 | **Entropy** | 1.8628 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9314 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9314 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### complex
@@ -9217,8 +10237,10 @@
 | **Entropy** | 1.9751 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.8506 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.8506 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -9233,8 +10255,10 @@
 | **Entropy** | 1.4955 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9436 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9436 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -9250,8 +10274,10 @@
 | **Entropy** | 1.9329 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9665 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9665 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### ALL Categories
@@ -9270,8 +10296,10 @@
 | **Entropy** | 2.1055 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.9068 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.9068 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -9286,8 +10314,10 @@
 | **Entropy** | 1.5052 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9497 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9497 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -9303,8 +10333,10 @@
 | **Entropy** | 1.9211 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9605 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9605 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen5
@@ -9325,8 +10357,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.8614 | 
+| **Max Evenness (all groups)** | 0.8614 | 
 
 
 | Player.bestFoot | Nº |
@@ -9341,8 +10375,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -9358,8 +10394,10 @@
 | **Entropy** | 1.9056 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9528 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9528 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### edge
@@ -9378,8 +10416,10 @@
 | **Entropy** | 2.0458 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.8811 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.8811 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -9394,8 +10434,10 @@
 | **Entropy** | 1.5305 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9656 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9656 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -9411,8 +10453,10 @@
 | **Entropy** | 1.9656 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9828 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9828 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### boundary
@@ -9431,8 +10475,10 @@
 | **Entropy** | 2.2500 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.9690 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.9690 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -9447,8 +10493,10 @@
 | **Entropy** | 1.5219 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9602 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9602 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -9464,8 +10512,10 @@
 | **Entropy** | 1.8776 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9388 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9388 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### baseline
@@ -9484,8 +10534,10 @@
 | **Entropy** | 2.0000 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.8614 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.8614 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -9500,8 +10552,10 @@
 | **Entropy** | 1.5058 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9501 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9501 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -9517,8 +10571,10 @@
 | **Entropy** | 1.8479 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9239 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9239 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### complex
@@ -9537,8 +10593,10 @@
 | **Entropy** | 1.8676 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.8043 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.8043 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -9553,8 +10611,10 @@
 | **Entropy** | 1.5440 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9741 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9741 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -9570,8 +10630,10 @@
 | **Entropy** | 1.9067 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9534 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9534 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### ALL Categories
@@ -9590,8 +10652,10 @@
 | **Entropy** | 2.1566 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.9288 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.9288 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -9606,8 +10670,10 @@
 | **Entropy** | 1.5462 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9755 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9755 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -9623,8 +10689,10 @@
 | **Entropy** | 1.9289 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9644 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9644 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen6
@@ -9645,8 +10713,10 @@
 | **Entropy** | 1.3710 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.8650 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.5904 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -9661,8 +10731,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -9678,8 +10750,10 @@
 | **Entropy** | 1.9363 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9681 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9681 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### edge
@@ -9698,8 +10772,10 @@
 | **Entropy** | 1.7496 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.7535 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.7535 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -9714,8 +10790,10 @@
 | **Entropy** | 1.4855 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9372 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9372 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -9731,8 +10809,10 @@
 | **Entropy** | 1.9899 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9949 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9949 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### boundary
@@ -9751,8 +10831,10 @@
 | **Entropy** | 2.0822 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.8968 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.8968 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -9767,8 +10849,10 @@
 | **Entropy** | 1.5850 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -9784,8 +10868,10 @@
 | **Entropy** | 1.8250 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9125 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9125 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### baseline
@@ -9804,8 +10890,10 @@
 | **Entropy** | 2.1746 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.9365 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.9365 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -9820,8 +10908,10 @@
 | **Entropy** | 1.4566 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9190 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9190 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -9837,8 +10927,10 @@
 | **Entropy** | 1.8875 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9438 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9438 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### complex
@@ -9857,8 +10949,10 @@
 | **Entropy** | 2.1972 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.9463 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.9463 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -9873,8 +10967,10 @@
 | **Entropy** | 1.5285 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9644 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9644 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -9890,8 +10986,10 @@
 | **Entropy** | 1.9287 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9644 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9644 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### ALL Categories
@@ -9910,8 +11008,10 @@
 | **Entropy** | 2.0718 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.8923 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.8923 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -9926,8 +11026,10 @@
 | **Entropy** | 1.5372 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9699 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9699 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -9943,8 +11045,10 @@
 | **Entropy** | 1.9425 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9713 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9713 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### ALL Gen
@@ -9963,8 +11067,10 @@
 | **Entropy** | 2.0509 | 
 | **Max Entropy (active groups)** | 2.3219 | 
 | **Evenness (active groups)** | 0.8833 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.3219 | 
 | **Evenness (all groups)** | 0.8833 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Player.bestFoot | Nº |
@@ -9979,8 +11085,10 @@
 | **Entropy** | 1.5259 | 
 | **Max Entropy (active groups)** | 1.5850 | 
 | **Evenness (active groups)** | 0.9627 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.5850 | 
 | **Evenness (all groups)** | 0.9627 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 | Position.positionName | Nº |
@@ -9996,8 +11104,10 @@
 | **Entropy** | 1.9429 | 
 | **Max Entropy (active groups)** | 2.0000 | 
 | **Evenness (active groups)** | 0.9714 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 2.0000 | 
 | **Evenness (all groups)** | 0.9714 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ## videoclub
@@ -10017,8 +11127,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### edge
@@ -10034,8 +11146,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### boundary
@@ -10051,8 +11165,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### baseline
@@ -10068,8 +11184,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### complex
@@ -10085,8 +11203,10 @@
 | **Entropy** | 0.9183 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9183 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.9183 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### ALL Categories
@@ -10102,8 +11222,10 @@
 | **Entropy** | 0.9911 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9911 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.9911 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen2
@@ -10121,8 +11243,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### edge
@@ -10138,8 +11262,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### boundary
@@ -10155,8 +11281,10 @@
 | **Entropy** | 0.9710 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9710 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.9710 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### baseline
@@ -10172,8 +11300,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### complex
@@ -10189,8 +11319,10 @@
 | **Entropy** | 0.9183 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9183 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.9183 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### ALL Categories
@@ -10206,8 +11338,10 @@
 | **Entropy** | 0.9968 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9968 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.9968 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen3
@@ -10225,8 +11359,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### edge
@@ -10242,8 +11378,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### boundary
@@ -10259,8 +11397,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### baseline
@@ -10276,8 +11416,10 @@
 | **Entropy** | 0.9183 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9183 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.9183 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### complex
@@ -10293,8 +11435,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### ALL Categories
@@ -10310,8 +11454,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen4
@@ -10329,8 +11475,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### edge
@@ -10346,8 +11494,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### boundary
@@ -10363,8 +11513,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### baseline
@@ -10380,8 +11532,10 @@
 | **Entropy** | 0.9183 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9183 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.9183 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### complex
@@ -10397,8 +11551,10 @@
 | **Entropy** | 0.9183 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9183 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.9183 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### ALL Categories
@@ -10414,8 +11570,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen5
@@ -10433,8 +11591,10 @@
 | **Entropy** | 1.0000 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 1.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 1.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### edge
@@ -10450,8 +11610,10 @@
 | **Entropy** | 0.9852 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9852 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.9852 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### boundary
@@ -10467,8 +11629,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### baseline
@@ -10484,8 +11648,10 @@
 | **Entropy** | 0.9183 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9183 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.9183 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### complex
@@ -10501,8 +11667,10 @@
 | **Entropy** | 0.9710 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9710 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.9710 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### ALL Categories
@@ -10518,8 +11686,10 @@
 | **Entropy** | 0.9774 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9774 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.9774 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### gen6
@@ -10537,8 +11707,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### edge
@@ -10554,8 +11726,10 @@
 | **Entropy** | 0.0000 | 
 | **Max Entropy (active groups)** | 0.0000 | 
 | **Evenness (active groups)** | 0.0000 | 
+| **Max Evenness (active groups)** | 0.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.0000 | 
+| **Max Evenness (all groups)** | 0.0000 | 
 
 
 #### boundary
@@ -10571,8 +11745,10 @@
 | **Entropy** | 0.9710 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9710 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.9710 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### baseline
@@ -10588,8 +11764,10 @@
 | **Entropy** | 0.9183 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9183 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.9183 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### complex
@@ -10605,8 +11783,10 @@
 | **Entropy** | 0.9183 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9183 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.9183 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 #### ALL Categories
@@ -10622,8 +11802,10 @@
 | **Entropy** | 0.9957 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9957 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.9957 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 
 ### ALL Gen
@@ -10639,7 +11821,9 @@
 | **Entropy** | 0.9985 | 
 | **Max Entropy (active groups)** | 1.0000 | 
 | **Evenness (active groups)** | 0.9985 | 
+| **Max Evenness (active groups)** | 1.0000 | 
 | **Max Entropy (all groups)** | 1.0000 | 
 | **Evenness (all groups)** | 0.9985 | 
+| **Max Evenness (all groups)** | 1.0000 | 
 
 

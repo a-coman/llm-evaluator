@@ -104,10 +104,21 @@ public class ShannonMetrics {
                                 // groups
                 float evennessAllGroups = maxEntropyAllGroups == 0 ? 0 : entropy / maxEntropyAllGroups;
 
-                float[][] data = new float[][] { { entropy }, { maxEntropy }, { evenness }, { maxEntropyAllGroups },
-                        { evennessAllGroups } };
+                // Highest all-groups evenness reachable with totalValues values: at most
+                // min(totalValues, #groups) groups can occur, each one equally often
+                int reachableGroups = Math.min(totalValues, allGroups.size());
+                float maxEvennessAllGroups = maxEntropyAllGroups == 0 || reachableGroups < 2 ? 0
+                        : (float) (Math.log(reachableGroups) / Math.log(2)) / maxEntropyAllGroups;
+
+                // Active-groups evenness can only be non-zero with at least two reachable groups
+                float maxEvennessActiveGroups = reachableGroups < 2 ? 0 : 1;
+
+                float[][] data = new float[][] { { entropy }, { maxEntropy }, { evenness },
+                        { maxEvennessActiveGroups }, { maxEntropyAllGroups }, { evennessAllGroups },
+                        { maxEvennessAllGroups } };
                 String[] entropyRows = new String[] { "Entropy", "Max Entropy (active groups)",
-                        "Evenness (active groups)", "Max Entropy (all groups)", "Evenness (all groups)" };
+                        "Evenness (active groups)", "Max Evenness (active groups)", "Max Entropy (all groups)",
+                        "Evenness (all groups)", "Max Evenness (all groups)" };
                 String[] entropyColumns = new String[] { "Value" };
                 Table entropyTable = new Table("Entropy", entropyRows, entropyColumns, data);
 
