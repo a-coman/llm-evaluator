@@ -2,30 +2,16 @@ package es.uma.Shannon;
 
 import java.util.List;
 import java.util.Map;
-import java.util.LinkedHashMap;
-import java.util.ArrayList;
 
 import es.uma.ProjectPaths;
-import es.uma.Extractor;
 import es.uma.Table;
 import es.uma.Utils;
 
 public class Shannon {
     public static void main(String[] args) {
-        calculateShannon("GPT_4O");
+        calculateShannon(args.length > 0 ? args[0] : "GPT_5_2");
     }
 
-    private static Map<String, List<String>> normalizeAttributes(Map<String, List<String>> extractedAttributes,
-            List<String> expectedAttributes) {
-        Map<String, List<String>> normalized = new LinkedHashMap<>();
-
-        for (String attribute : expectedAttributes) {
-            List<String> values = extractedAttributes.get(attribute);
-            normalized.put(attribute, values != null ? new ArrayList<>(values) : new ArrayList<>());
-        }
-
-        return normalized;
-    }
 
     private static String calculateSimple(Map<String, Map<String, List<String>>> simplePaths) {
 
@@ -35,15 +21,13 @@ public class Shannon {
 
         for (String system : simplePaths.keySet()) {
 
-            Domain domain = null;
-            try {
-                domain = Domain.valueOf(system.toUpperCase());
-            } catch (IllegalArgumentException e) {
-                System.out.println("Unknown system: " + system);
+            // Every enumeration- and Boolean-typed attribute of the domain model
+            CategoricalAttributes categorical = CategoricalAttributes.forSystem(system);
+            List<String> attributeNames = categorical.keys();
+            if (attributeNames.isEmpty()) {
+                System.out.println("No enumeration or Boolean attributes in " + system);
                 continue;
             }
-
-            List<String> attributeNames = (domain != null) ? domain.getAttributes() : List.of();
 
             output.append("## " + system + "\n\n");
             Map<String, List<String>> genMap = simplePaths.get(system);
@@ -56,9 +40,7 @@ public class Shannon {
             for (String gen : genMap.keySet()) {
                 String filePath = genMap.get(gen).get(0); // Single output.soil
                 String instance = Utils.readFile(filePath);
-                Map<String, List<String>> attributes = Extractor.getInstanceAttributes(instance, attributeNames); // attributeName,
-                                                                                                                  // listOfValues
-                attributes = normalizeAttributes(attributes, attributeNames);
+                Map<String, List<String>> attributes = categorical.extract(instance);
 
                 systemTable.setColumnsNumberAttributes(gen, attributes);
 
@@ -93,15 +75,13 @@ public class Shannon {
         output.append("# CoT\n\n");
 
         for (String system : cotPaths.keySet()) {
-            Domain domain = null;
-            try {
-                domain = Domain.valueOf(system.toUpperCase());
-            } catch (IllegalArgumentException e) {
-                System.out.println("Unknown system: " + system);
+            // Every enumeration- and Boolean-typed attribute of the domain model
+            CategoricalAttributes categorical = CategoricalAttributes.forSystem(system);
+            List<String> attributeNames = categorical.keys();
+            if (attributeNames.isEmpty()) {
+                System.out.println("No enumeration or Boolean attributes in " + system);
                 continue;
             }
-
-            List<String> attributeNames = (domain != null) ? domain.getAttributes() : List.of();
 
             output.append("## " + system + "\n\n");
             Map<String, List<String>> genMap = cotPaths.get(system);
@@ -116,8 +96,7 @@ public class Shannon {
 
                 for (String filePath : categoryFiles) {
                     String instance = Utils.readFile(filePath);
-                    Map<String, List<String>> attributes = Extractor.getInstanceAttributes(instance, attributeNames);
-                    attributes = normalizeAttributes(attributes, attributeNames);
+                    Map<String, List<String>> attributes = categorical.extract(instance);
 
                     genMetrics.addAttributesMap(attributes, system);
                     systemMetrics.addAttributesMap(attributes, system);

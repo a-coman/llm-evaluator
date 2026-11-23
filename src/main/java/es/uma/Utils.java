@@ -84,8 +84,10 @@ public class Utils {
         return matches.stream().map(Double::parseDouble).collect(Collectors.toList());
     }
 
+    // String values, including those of custom data types built from a string
+    // e.g. Date('2026-02-10') -> 2026-02-10, whose constructor call is stripped
     public static List<String> getStringAttributes(String instance) {
-        String pattern = "!(?:\\s*set)?\\s*\\w+(?:\\.\\w+)*\\s*:=\\s*'([^']*)'";
+        String pattern = "!(?:\\s*set)?\\s*\\w+(?:\\.\\w+)*\\s*:=\\s*(?:[A-Z]\\w*\\(\\s*)?'([^']*)'";
         return match(instance, pattern);
     }
 

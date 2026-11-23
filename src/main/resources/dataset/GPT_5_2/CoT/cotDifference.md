@@ -191,241 +191,241 @@
 
 | gen1 | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| complex | NaN | 0.9987 | 0.9056 |
-| edge | NaN | 1.0000 | 0.9306 |
-| invalid | NaN | 0.9814 | 0.8814 |
-| baseline | NaN | 0.9959 | 0.8949 |
+| complex | NaN | 0.9990 | 0.9100 |
+| edge | NaN | 1.0000 | 0.9361 |
+| invalid | NaN | 0.9834 | 0.8877 |
+| baseline | NaN | 0.9966 | 0.9010 |
 | boundary | NaN | 0.4000 | 0.4000 |
-| ALL Categories | NaN | 0.9978 | 0.9099 |
+| ALL Categories | NaN | 0.9980 | 0.9138 |
 
 | gen2 | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| complex | NaN | 0.9971 | 0.9012 |
-| edge | NaN | 0.9819 | 0.9322 |
-| invalid | NaN | 0.9899 | 0.9006 |
-| baseline | NaN | 0.9969 | 0.8966 |
+| complex | NaN | 0.9977 | 0.9061 |
+| edge | NaN | 0.9841 | 0.9356 |
+| invalid | NaN | 0.9915 | 0.9095 |
+| baseline | NaN | 0.9974 | 0.9052 |
 | boundary | NaN | NaN | NaN |
-| ALL Categories | NaN | 0.9973 | 0.9132 |
+| ALL Categories | NaN | 0.9977 | 0.9176 |
 
 | gen3 | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| complex | NaN | 0.9983 | 0.9018 |
-| edge | NaN | 0.9898 | 0.9302 |
-| invalid | NaN | 0.9880 | 0.8781 |
-| baseline | NaN | 0.9967 | 0.8987 |
-| boundary | NaN | 0.9963 | 0.9113 |
-| ALL Categories | NaN | 0.9987 | 0.9093 |
+| complex | NaN | 0.9977 | 0.9064 |
+| edge | NaN | 0.9924 | 0.9378 |
+| invalid | NaN | 0.9902 | 0.8907 |
+| baseline | NaN | 0.9972 | 0.9059 |
+| boundary | NaN | 0.9970 | 0.9193 |
+| ALL Categories | NaN | 0.9988 | 0.9157 |
 
 | gen4 | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| complex | NaN | 0.9985 | 0.8986 |
+| complex | NaN | 0.9988 | 0.9053 |
 | edge | NaN | 1.0000 | 0.9371 |
-| invalid | NaN | 0.9922 | 0.8867 |
-| baseline | NaN | 0.9962 | 0.8967 |
-| boundary | NaN | 0.8000 | 0.7762 |
-| ALL Categories | NaN | 0.9982 | 0.9070 |
+| invalid | NaN | 0.9932 | 0.8952 |
+| baseline | NaN | 0.9969 | 0.9052 |
+| boundary | NaN | 0.8250 | 0.7997 |
+| ALL Categories | NaN | 0.9984 | 0.9126 |
 
 | gen5 | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| complex | NaN | 0.9982 | 0.9033 |
-| edge | NaN | 0.9976 | 0.9127 |
-| invalid | NaN | 0.9916 | 0.8813 |
-| baseline | NaN | 0.9930 | 0.8893 |
+| complex | NaN | 0.9985 | 0.9097 |
+| edge | NaN | 0.9965 | 0.9195 |
+| invalid | NaN | 0.9929 | 0.8929 |
+| baseline | NaN | 0.9943 | 0.8975 |
 | boundary | NaN | 1.0000 | 0.8930 |
-| ALL Categories | NaN | 0.9985 | 0.9041 |
+| ALL Categories | NaN | 0.9987 | 0.9104 |
 
 | gen6 | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| complex | NaN | 0.9983 | 0.9065 |
+| complex | NaN | 0.9983 | 0.9123 |
 | edge | NaN | NaN | NaN |
-| invalid | NaN | 0.9947 | 0.8789 |
-| baseline | NaN | 0.9976 | 0.8901 |
+| invalid | NaN | 0.9956 | 0.8875 |
+| baseline | NaN | 0.9978 | 0.8977 |
 | boundary | NaN | 0.9655 | 0.8815 |
-| ALL Categories | NaN | 0.9984 | 0.9021 |
+| ALL Categories | NaN | 0.9986 | 0.9078 |
 
 | ALL Generations | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| ALL Generations | NaN | 0.9989 | 0.9088 |
+| ALL Generations | NaN | 0.9990 | 0.9141 |
 
 ## myexpenses
 
 | gen1 | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| complex | 1.0000 | 1.0000 | 0.8881 |
-| edge | 0.9000 | 1.0000 | 0.9194 |
-| invalid | 1.0000 | 1.0000 | 0.9322 |
-| baseline | 1.0000 | 1.0000 | 0.9445 |
-| boundary | 1.0000 | NaN | NaN |
-| ALL Categories | 0.9943 | 0.9857 | 0.8963 |
+| complex | 1.0000 | 0.9923 | 0.8366 |
+| edge | 0.9000 | 0.9020 | 0.8658 |
+| invalid | 1.0000 | 1.0000 | 0.9037 |
+| baseline | 1.0000 | 0.9545 | 0.8404 |
+| boundary | 1.0000 | 0.0000 | 0.0000 |
+| ALL Categories | 0.9943 | 0.9822 | 0.8508 |
 
 | gen2 | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| complex | 1.0000 | 1.0000 | 0.8828 |
-| edge | 0.0000 | 0.9872 | 0.8610 |
-| invalid | 1.0000 | 1.0000 | 0.8710 |
-| baseline | 1.0000 | 1.0000 | 0.9173 |
-| boundary | 0.8000 | 1.0000 | 0.9128 |
-| ALL Categories | 0.9444 | 0.9935 | 0.8860 |
+| complex | 1.0000 | 0.9871 | 0.8320 |
+| edge | 0.0000 | 0.9827 | 0.8547 |
+| invalid | 1.0000 | 0.9744 | 0.8249 |
+| baseline | 1.0000 | 0.9714 | 0.8464 |
+| boundary | 0.8000 | 0.9571 | 0.8776 |
+| ALL Categories | 0.9444 | 0.9931 | 0.8499 |
 
 | gen3 | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| complex | 1.0000 | 1.0000 | 0.8810 |
-| edge | 0.9545 | 1.0000 | 0.9027 |
-| invalid | 0.8000 | 0.9556 | 0.8190 |
-| baseline | 1.0000 | 1.0000 | 0.9029 |
-| boundary | 0.6667 | 1.0000 | 0.8926 |
-| ALL Categories | 0.9843 | 0.9949 | 0.8838 |
+| complex | 1.0000 | 0.9878 | 0.8321 |
+| edge | 0.9545 | 0.9916 | 0.8874 |
+| invalid | 0.8000 | 0.9281 | 0.7746 |
+| baseline | 1.0000 | 0.9789 | 0.8093 |
+| boundary | 0.6667 | 0.9474 | 0.8252 |
+| ALL Categories | 0.9843 | 0.9939 | 0.8452 |
 
 | gen4 | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| complex | 1.0000 | 1.0000 | 0.8690 |
-| edge | 0.9455 | 1.0000 | 0.9106 |
-| invalid | 1.0000 | 1.0000 | 0.8998 |
-| baseline | 1.0000 | 0.9000 | 0.8287 |
-| boundary | 0.0000 | 1.0000 | 0.8276 |
-| ALL Categories | 0.9861 | 0.9986 | 0.8818 |
+| complex | 1.0000 | 0.9921 | 0.8052 |
+| edge | 0.9455 | 0.9423 | 0.8667 |
+| invalid | 1.0000 | 1.0000 | 0.8668 |
+| baseline | 1.0000 | 0.9722 | 0.8151 |
+| boundary | 0.0000 | 0.9750 | 0.8594 |
+| ALL Categories | 0.9861 | 0.9927 | 0.8541 |
 
 | gen5 | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| complex | 0.9957 | 1.0000 | 0.8739 |
-| edge | 0.9333 | 1.0000 | 0.9090 |
-| invalid | 1.0000 | 1.0000 | 0.8854 |
-| baseline | 1.0000 | 1.0000 | 0.9158 |
-| boundary | 1.0000 | 1.0000 | 0.9248 |
-| ALL Categories | 0.9905 | 0.9989 | 0.9005 |
+| complex | 0.9957 | 0.9944 | 0.8210 |
+| edge | 0.9333 | 0.9921 | 0.9122 |
+| invalid | 1.0000 | 0.9848 | 0.8625 |
+| baseline | 1.0000 | 0.9881 | 0.8201 |
+| boundary | 1.0000 | 0.9281 | 0.8779 |
+| ALL Categories | 0.9905 | 0.9964 | 0.8667 |
 
 | gen6 | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| complex | 0.9952 | 1.0000 | 0.8648 |
-| edge | 0.8889 | 0.9926 | 0.9006 |
-| invalid | 1.0000 | 1.0000 | 0.7973 |
-| baseline | 1.0000 | 1.0000 | 0.8897 |
-| boundary | 0.7143 | 1.0000 | 0.8406 |
-| ALL Categories | 0.9767 | 0.9993 | 0.8801 |
+| complex | 0.9952 | 0.9915 | 0.8202 |
+| edge | 0.8889 | 0.9507 | 0.8151 |
+| invalid | 1.0000 | 1.0000 | 0.8340 |
+| baseline | 1.0000 | 0.9957 | 0.8676 |
+| boundary | 0.7143 | 0.7667 | 0.7295 |
+| ALL Categories | 0.9767 | 0.9924 | 0.8505 |
 
 | ALL Generations | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| ALL Generations | 0.9802 | 0.9984 | 0.8903 |
+| ALL Generations | 0.9802 | 0.9981 | 0.8551 |
 
 ## restaurant
 
 | gen1 | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| complex | 0.9805 | 0.9993 | 0.8605 |
-| edge | 0.8403 | 0.9993 | 0.8026 |
-| invalid | 0.9913 | 0.9984 | 0.8612 |
-| baseline | 0.9855 | 0.9987 | 0.8795 |
-| boundary | 0.8571 | 1.0000 | 0.8653 |
-| ALL Categories | 0.9535 | 0.9994 | 0.8716 |
+| complex | 0.9805 | 0.9994 | 0.8840 |
+| edge | 0.8403 | 0.9991 | 0.8462 |
+| invalid | 0.9913 | 0.9985 | 0.8896 |
+| baseline | 0.9855 | 0.9994 | 0.8842 |
+| boundary | 0.8571 | 0.9980 | 0.8814 |
+| ALL Categories | 0.9535 | 0.9994 | 0.8880 |
 
 | gen2 | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| complex | 0.9922 | 0.9983 | 0.8403 |
-| edge | 0.9886 | 0.9977 | 0.8763 |
-| invalid | 0.9788 | 0.9987 | 0.8480 |
-| baseline | 0.9754 | 0.9993 | 0.8806 |
-| boundary | 0.9343 | 1.0000 | 0.8363 |
-| ALL Categories | 0.9790 | 0.9996 | 0.8722 |
+| complex | 0.9922 | 0.9989 | 0.8728 |
+| edge | 0.9886 | 0.9984 | 0.8836 |
+| invalid | 0.9788 | 0.9994 | 0.8777 |
+| baseline | 0.9754 | 0.9996 | 0.8843 |
+| boundary | 0.9343 | 0.9996 | 0.8667 |
+| ALL Categories | 0.9790 | 0.9996 | 0.8843 |
 
 | gen3 | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| complex | 0.9829 | 0.9981 | 0.8398 |
-| edge | 0.9829 | 0.9970 | 0.8814 |
-| invalid | 0.9917 | 0.9975 | 0.8308 |
-| baseline | 0.9763 | 0.9987 | 0.8801 |
-| boundary | 0.8721 | 1.0000 | 0.8159 |
-| ALL Categories | 0.9769 | 0.9996 | 0.8706 |
+| complex | 0.9829 | 0.9988 | 0.8668 |
+| edge | 0.9829 | 0.9976 | 0.8847 |
+| invalid | 0.9917 | 0.9978 | 0.8652 |
+| baseline | 0.9763 | 0.9994 | 0.8863 |
+| boundary | 0.8721 | 1.0000 | 0.8600 |
+| ALL Categories | 0.9769 | 0.9996 | 0.8831 |
 
 | gen4 | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| complex | 0.9864 | 0.9976 | 0.8393 |
-| edge | 0.9681 | 0.9957 | 0.8762 |
-| invalid | 0.9917 | 0.9972 | 0.8365 |
-| baseline | 0.9848 | 0.9940 | 0.8802 |
-| boundary | 0.9360 | 0.9942 | 0.8024 |
-| ALL Categories | 0.9804 | 0.9991 | 0.8703 |
+| complex | 0.9864 | 0.9984 | 0.8732 |
+| edge | 0.9681 | 0.9964 | 0.8775 |
+| invalid | 0.9917 | 0.9973 | 0.8684 |
+| baseline | 0.9848 | 0.9957 | 0.8892 |
+| boundary | 0.9360 | 0.9958 | 0.8562 |
+| ALL Categories | 0.9804 | 0.9993 | 0.8825 |
 
 | gen5 | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| complex | 0.9835 | 0.9974 | 0.8392 |
-| edge | 0.9119 | 0.9982 | 0.8517 |
-| invalid | 0.9762 | 0.9955 | 0.8270 |
-| baseline | 0.9744 | 0.9977 | 0.8706 |
-| boundary | 0.9867 | 0.9981 | 0.8440 |
-| ALL Categories | 0.9657 | 0.9995 | 0.8725 |
+| complex | 0.9835 | 0.9983 | 0.8702 |
+| edge | 0.9119 | 0.9833 | 0.8719 |
+| invalid | 0.9762 | 0.9965 | 0.8647 |
+| baseline | 0.9744 | 0.9986 | 0.8836 |
+| boundary | 0.9867 | 0.9983 | 0.8666 |
+| ALL Categories | 0.9657 | 0.9986 | 0.8853 |
 
 | gen6 | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| complex | 0.9898 | 0.9973 | 0.8519 |
-| edge | 0.9617 | 0.9973 | 0.8745 |
-| invalid | 0.9789 | 0.9943 | 0.8478 |
-| baseline | 0.9892 | 0.9981 | 0.8568 |
-| boundary | 0.9448 | 0.9971 | 0.8509 |
-| ALL Categories | 0.9791 | 0.9993 | 0.8726 |
+| complex | 0.9898 | 0.9981 | 0.8786 |
+| edge | 0.9617 | 0.9980 | 0.8770 |
+| invalid | 0.9789 | 0.9956 | 0.8806 |
+| baseline | 0.9892 | 0.9989 | 0.8670 |
+| boundary | 0.9448 | 0.9957 | 0.8727 |
+| ALL Categories | 0.9791 | 0.9993 | 0.8825 |
 
 | ALL Generations | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| ALL Generations | 0.9785 | 0.9998 | 0.8754 |
+| ALL Generations | 0.9785 | 0.9997 | 0.8859 |
 
 ## vehiclerental
 
 | gen1 | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| complex | 0.9972 | 1.0000 | 0.8779 |
-| edge | 0.4052 | 1.0000 | 0.8539 |
-| invalid | 1.0000 | 1.0000 | 0.8496 |
-| baseline | 1.0000 | 1.0000 | 0.8529 |
-| boundary | 0.2747 | 1.0000 | 0.8798 |
-| ALL Categories | 0.9378 | 1.0000 | 0.8744 |
+| complex | 0.9972 | 0.9989 | 0.7796 |
+| edge | 0.4052 | 0.9905 | 0.8368 |
+| invalid | 1.0000 | 1.0000 | 0.8642 |
+| baseline | 1.0000 | 1.0000 | 0.8225 |
+| boundary | 0.2747 | 1.0000 | 0.8800 |
+| ALL Categories | 0.9378 | 0.9972 | 0.8275 |
 
 | gen2 | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| complex | 0.9915 | 1.0000 | 0.8780 |
-| edge | 0.9231 | 1.0000 | 0.8963 |
-| invalid | 0.9890 | 1.0000 | 0.8797 |
-| baseline | 0.9893 | 1.0000 | 0.8783 |
-| boundary | 0.9840 | 1.0000 | 0.9050 |
-| ALL Categories | 0.9837 | 1.0000 | 0.8865 |
+| complex | 0.9915 | 0.9987 | 0.7753 |
+| edge | 0.9231 | 0.9683 | 0.8484 |
+| invalid | 0.9890 | 1.0000 | 0.8551 |
+| baseline | 0.9893 | 1.0000 | 0.8129 |
+| boundary | 0.9840 | 1.0000 | 0.7979 |
+| ALL Categories | 0.9837 | 0.9977 | 0.8073 |
 
 | gen3 | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| complex | 0.9895 | 1.0000 | 0.8729 |
-| edge | 0.8699 | 0.9942 | 0.8888 |
-| invalid | 1.0000 | 1.0000 | 0.8359 |
-| baseline | 0.9974 | 1.0000 | 0.8762 |
-| boundary | 0.9649 | 1.0000 | 0.8907 |
-| ALL Categories | 0.9730 | 0.9998 | 0.8839 |
+| complex | 0.9895 | 0.9980 | 0.7895 |
+| edge | 0.8699 | 0.9602 | 0.8664 |
+| invalid | 1.0000 | 1.0000 | 0.8495 |
+| baseline | 0.9974 | 1.0000 | 0.7639 |
+| boundary | 0.9649 | 0.9968 | 0.8456 |
+| ALL Categories | 0.9730 | 0.9977 | 0.8272 |
 
 | gen4 | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| complex | 0.9889 | 1.0000 | 0.8718 |
-| edge | 0.9926 | 0.9804 | 0.9140 |
-| invalid | 1.0000 | 1.0000 | 0.8911 |
-| baseline | 0.9970 | 1.0000 | 0.8631 |
-| boundary | 0.8366 | 1.0000 | 0.8783 |
-| ALL Categories | 0.9837 | 0.9991 | 0.8906 |
+| complex | 0.9889 | 0.9989 | 0.7550 |
+| edge | 0.9926 | 0.9657 | 0.8420 |
+| invalid | 1.0000 | 1.0000 | 0.8372 |
+| baseline | 0.9970 | 1.0000 | 0.7976 |
+| boundary | 0.8366 | 0.9750 | 0.7905 |
+| ALL Categories | 0.9837 | 0.9973 | 0.7994 |
 
 | gen5 | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| complex | 0.9963 | 1.0000 | 0.8709 |
-| edge | 0.9002 | 0.9900 | 0.8947 |
-| invalid | 1.0000 | 1.0000 | 0.8646 |
-| baseline | 0.9984 | 1.0000 | 0.8673 |
-| boundary | 0.9092 | 1.0000 | 0.8793 |
-| ALL Categories | 0.9828 | 0.9995 | 0.8811 |
+| complex | 0.9963 | 0.9979 | 0.7834 |
+| edge | 0.9002 | 0.9721 | 0.8346 |
+| invalid | 1.0000 | 1.0000 | 0.8269 |
+| baseline | 0.9984 | 1.0000 | 0.7939 |
+| boundary | 0.9092 | 0.9972 | 0.8199 |
+| ALL Categories | 0.9828 | 0.9975 | 0.8069 |
 
 | gen6 | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| complex | 0.9876 | 1.0000 | 0.8555 |
-| edge | 0.8246 | 1.0000 | 0.8820 |
-| invalid | 1.0000 | 1.0000 | 0.8331 |
-| baseline | 1.0000 | 1.0000 | 0.8652 |
-| boundary | 0.9218 | 1.0000 | 0.8681 |
-| ALL Categories | 0.9758 | 1.0000 | 0.8751 |
+| complex | 0.9876 | 0.9985 | 0.7080 |
+| edge | 0.8246 | 0.9869 | 0.8661 |
+| invalid | 1.0000 | 1.0000 | 0.8556 |
+| baseline | 1.0000 | 1.0000 | 0.8104 |
+| boundary | 0.9218 | 0.9980 | 0.8251 |
+| ALL Categories | 0.9758 | 0.9989 | 0.8044 |
 
 | ALL Generations | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| ALL Generations | 0.9759 | 0.9999 | 0.8831 |
+| ALL Generations | 0.9759 | 0.9985 | 0.8120 |
 
 ## statemachine
 
@@ -551,64 +551,64 @@
 
 | gen1 | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| complex | 0.9394 | 1.0000 | 0.8246 |
-| edge | 0.8214 | 1.0000 | 0.8640 |
-| invalid | 0.9444 | 1.0000 | 0.8454 |
-| baseline | 1.0000 | 1.0000 | 0.8981 |
-| boundary | 0.8000 | 1.0000 | 0.9554 |
-| ALL Categories | 0.8853 | 0.9990 | 0.8481 |
+| complex | 0.9394 | 1.0000 | 0.8579 |
+| edge | 0.8214 | 1.0000 | 0.9012 |
+| invalid | 0.9444 | 1.0000 | 0.8863 |
+| baseline | 1.0000 | 1.0000 | 0.9018 |
+| boundary | 0.8000 | 1.0000 | 0.9296 |
+| ALL Categories | 0.8853 | 0.9982 | 0.8783 |
 
 | gen2 | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| complex | 0.9333 | 1.0000 | 0.8617 |
-| edge | 0.8095 | 1.0000 | 0.9522 |
-| invalid | 0.9524 | 1.0000 | 0.8591 |
-| baseline | 0.9444 | 0.9722 | 0.8345 |
-| boundary | 0.9615 | 1.0000 | 0.8860 |
-| ALL Categories | 0.9427 | 0.9994 | 0.8715 |
+| complex | 0.9333 | 1.0000 | 0.8875 |
+| edge | 0.8095 | 0.8909 | 0.8706 |
+| invalid | 0.9524 | 1.0000 | 0.8995 |
+| baseline | 0.9444 | 0.9818 | 0.8765 |
+| boundary | 0.9615 | 1.0000 | 0.9102 |
+| ALL Categories | 0.9427 | 0.9976 | 0.8980 |
 
 | gen3 | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| complex | 0.9415 | 1.0000 | 0.8258 |
-| edge | 0.8526 | 0.9960 | 0.8853 |
-| invalid | 0.9333 | 1.0000 | 0.8425 |
-| baseline | 0.9778 | 0.9848 | 0.8189 |
-| boundary | 0.9333 | 1.0000 | 0.8877 |
-| ALL Categories | 0.8951 | 0.9987 | 0.8528 |
+| complex | 0.9415 | 1.0000 | 0.8513 |
+| edge | 0.8526 | 0.9967 | 0.8951 |
+| invalid | 0.9333 | 1.0000 | 0.8871 |
+| baseline | 0.9778 | 0.9905 | 0.8634 |
+| boundary | 0.9333 | 1.0000 | 0.8124 |
+| ALL Categories | 0.8951 | 0.9992 | 0.8760 |
 
 | gen4 | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| complex | 0.9429 | 0.9684 | 0.8046 |
-| edge | 0.9167 | 1.0000 | 0.8358 |
-| invalid | 0.9643 | 1.0000 | 0.8122 |
-| baseline | 0.9722 | 0.9872 | 0.8429 |
-| boundary | 0.5143 | 1.0000 | 0.8856 |
-| ALL Categories | 0.8815 | 0.9963 | 0.8406 |
+| complex | 0.9429 | 0.9841 | 0.8475 |
+| edge | 0.9167 | 0.9905 | 0.9142 |
+| invalid | 0.9643 | 0.9848 | 0.8525 |
+| baseline | 0.9722 | 0.9926 | 0.8713 |
+| boundary | 0.5143 | 1.0000 | 0.9047 |
+| ALL Categories | 0.8815 | 0.9974 | 0.8812 |
 
 | gen5 | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| complex | 0.9275 | 0.9610 | 0.7868 |
-| edge | 0.8182 | 1.0000 | 0.8988 |
-| invalid | 0.9722 | 1.0000 | 0.8492 |
-| baseline | 0.9487 | 0.9615 | 0.8135 |
-| boundary | 1.0000 | 1.0000 | 0.9474 |
-| ALL Categories | 0.9073 | 0.9934 | 0.8476 |
+| complex | 0.9275 | 0.9806 | 0.8404 |
+| edge | 0.8182 | 1.0000 | 0.9327 |
+| invalid | 0.9722 | 1.0000 | 0.8861 |
+| baseline | 0.9487 | 0.9750 | 0.8584 |
+| boundary | 1.0000 | 1.0000 | 0.9825 |
+| ALL Categories | 0.9073 | 0.9965 | 0.8876 |
 
 | gen6 | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| complex | 0.9412 | 0.9935 | 0.8672 |
-| edge | 0.9333 | 1.0000 | 0.9165 |
-| invalid | 1.0000 | 1.0000 | 0.8648 |
-| baseline | 0.9833 | 0.9853 | 0.8368 |
-| boundary | 0.7222 | 1.0000 | 0.8849 |
-| ALL Categories | 0.9325 | 0.9988 | 0.8727 |
+| complex | 0.9412 | 0.9972 | 0.8623 |
+| edge | 0.9333 | 1.0000 | 0.9428 |
+| invalid | 1.0000 | 1.0000 | 0.8894 |
+| baseline | 0.9833 | 0.9913 | 0.8735 |
+| boundary | 0.7222 | 1.0000 | 0.9016 |
+| ALL Categories | 0.9325 | 0.9993 | 0.8992 |
 
 | ALL Generations | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| ALL Generations | 0.9080 | 0.9994 | 0.8573 |
+| ALL Generations | 0.9080 | 0.9994 | 0.8873 |
 
 ## ALL Experiments
 
 | ALL Experiments | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| ALL Systems | 0.9742 | 0.9998 | 0.9051 |
+| ALL Systems | 0.9742 | 0.9997 | 0.8967 |

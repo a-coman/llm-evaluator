@@ -9,44 +9,30 @@ public class Lv {
 
 	public static int computeLvDistance(String str1, String str2) {
 
-		// A 2-D matrix to store previously calculated
-		// answers of subproblems in order
-		// to obtain the final
-
-		int[][] dp = new int[str1.length() + 1][str2.length() + 1];
-
-		for (int i = 0; i <= str1.length(); i++) {
-			for (int j = 0; j <= str2.length(); j++) {
-
-				// If str1 is empty, all characters of
-				// str2 are inserted into str1, which is of
-				// the only possible method of conversion
-				// with minimum operations.
-				if (i == 0) {
-					dp[i][j] = j;
-				}
-
-				// If str2 is empty, all characters of str1
-				// are removed, which is the only possible
-				// method of conversion with minimum
-				// operations.
-				else if (j == 0) {
-					dp[i][j] = i;
-				}
-
-				else {
-					// find the minimum among three
-					// operations below
-
-					dp[i][j] = minm_edits(dp[i - 1][j - 1]
-							+ NumOfReplacement(str1.charAt(i - 1), str2.charAt(j - 1)), // replace
-							dp[i - 1][j] + 1, // delete
-							dp[i][j - 1] + 1); // insert
-				}
-			}
+		// Same recurrence as the full DP matrix, keeping only the previous and
+		// current row: dp[i][j] = min(dp[i-1][j-1] + replace, dp[i-1][j] + 1, dp[i][j-1] + 1)
+		int m = str2.length();
+		int[] prev = new int[m + 1];
+		int[] curr = new int[m + 1];
+		for (int j = 0; j <= m; j++) {
+			prev[j] = j;
 		}
 
-		return dp[str1.length()][str2.length()];
+		for (int i = 1; i <= str1.length(); i++) {
+			curr[0] = i;
+			char c1 = str1.charAt(i - 1);
+			for (int j = 1; j <= m; j++) {
+				int replace = prev[j - 1] + NumOfReplacement(c1, str2.charAt(j - 1));
+				int delete = prev[j] + 1;
+				int insert = curr[j - 1] + 1;
+				curr[j] = Math.min(replace, Math.min(delete, insert));
+			}
+			int[] tmp = prev;
+			prev = curr;
+			curr = tmp;
+		}
+
+		return prev[m];
 	}
 
 	// check for distinct characters

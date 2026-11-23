@@ -21,19 +21,19 @@
 ## addressbook
 |  Across Systems | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| ALL Generations | NaN | 0.9986 | 0.9103 |
+| ALL Generations | NaN | 0.9988 | 0.9147 |
 ## myexpenses
 |  Across Systems | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| ALL Generations | 0.9905 | 0.9990 | 0.8812 |
+| ALL Generations | 0.9905 | 0.9988 | 0.8326 |
 ## restaurant
 |  Across Systems | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| ALL Generations | 0.9802 | 0.9999 | 0.8818 |
+| ALL Generations | 0.9802 | 0.9998 | 0.8902 |
 ## vehiclerental
 |  Across Systems | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| ALL Generations | 0.9806 | 1.0000 | 0.8730 |
+| ALL Generations | 0.9806 | 0.9984 | 0.7999 |
 ## statemachine
 |  Across Systems | Numeric | StringEquals | StringLv |
 |---|---|---|---|
@@ -45,10 +45,10 @@
 ## videoclub
 |  Across Systems | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| ALL Generations | 0.9238 | 0.9996 | 0.8516 |
+| ALL Generations | 0.9238 | 0.9997 | 0.8850 |
 
 ## ALL Experiments
 
 | ALL Experiments | Numeric | StringEquals | StringLv |
 |---|---|---|---|
-| ALL Systems | 0.9778 | 0.9998 | 0.9068 |
+| ALL Systems | 0.9778 | 0.9998 | 0.8992 |

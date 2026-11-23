@@ -1,6 +1,7 @@
 package es.uma.Similarity;
 
 import java.util.List;
+import java.util.stream.IntStream;
 
 public class SimilarityMethod {
 
@@ -24,7 +25,8 @@ public class SimilarityMethod {
         return iterations == 0 ? 1.0 : sum / iterations;
     }
 
-    private static double calculateString(List<String> stringAttributes, String type) {
+    // Exact match: share of unordered pairs whose strings differ
+    public static double calculateStringEquals(List<String> stringAttributes) {
         if (stringAttributes == null || stringAttributes.isEmpty()) {
             return Double.NaN;
         }
@@ -34,21 +36,8 @@ public class SimilarityMethod {
         for (int i = 0; i < stringAttributes.size(); i++) {
             for (int j = i + 1; j < stringAttributes.size(); j++) {
                 iterations++;
-
-                String a = stringAttributes.get(i);
-                String b = stringAttributes.get(j);
-
-                switch (type) {
-                    case "equals":
-                        sum += !a.equals(b) ? 1.0 : 0.0;
-                        break;
-                    case "lv":
-                        double lv = Lv.computeLvDistance(a, b);
-                        int maxLen = Math.max(a.length(), b.length());
-                        sum += maxLen == 0 ? 0.0 : lv / (double) maxLen;
-                        break;
-                    default:
-                        throw new RuntimeException("Invalid type: " + type);
+                if (!stringAttributes.get(i).equals(stringAttributes.get(j))) {
+                    sum += 1.0;
                 }
             }
         }
@@ -56,12 +45,33 @@ public class SimilarityMethod {
         return iterations == 0 ? 1.0 : sum / iterations;
     }
 
-    public static double calculateStringEquals(List<String> stringAttributes) {
-        return calculateString(stringAttributes, "equals");
-    }
-
+    // Normalized Levenshtein over all unordered pairs. Rows are computed in
+    // parallel and their sums are added in row order.
     public static double calculateStringLv(List<String> stringAttributes) {
-        return calculateString(stringAttributes, "lv");
+        if (stringAttributes == null || stringAttributes.isEmpty()) {
+            return Double.NaN;
+        }
+
+        int n = stringAttributes.size();
+        String[] values = stringAttributes.toArray(new String[0]);
+        double[] rowSums = new double[n];
+        IntStream.range(0, n).parallel().forEach(i -> {
+            double rowSum = 0;
+            for (int j = i + 1; j < n; j++) {
+                String a = values[i];
+                String b = values[j];
+                int maxLen = Math.max(a.length(), b.length());
+                rowSum += maxLen == 0 ? 0.0 : Lv.computeLvDistance(a, b) / (double) maxLen;
+            }
+            rowSums[i] = rowSum;
+        });
+
+        double sum = 0;
+        for (double rowSum : rowSums) {
+            sum += rowSum;
+        }
+        double iterations = n * (n - 1) / 2.0;
+        return iterations == 0 ? 1.0 : sum / iterations;
     }
 
     public static void main(String[] args) {
