@@ -34,8 +34,8 @@ public class VehicleRental implements IMetrics{
     @Override
     public void calculate(String diagramPath, String instancePath) {
         String instance = Utils.readFile(instancePath);
-        ArrayList<String> addresses = Utils.match(instance, "!\\s*\\w+\\s*\\.\\s*address\\s*:=\\s*'\\s*([^']+)\\s*'");
-        ArrayList<String> licensePlates = Utils.match(instance, "!\\s*\\w+\\s*\\.\\s*licensePlateNumber\\s*:=\\s*'\\s*([^']+)\\s*'");
+        ArrayList<String> addresses = Utils.match(instance, "!\\s*\\w+\\s*\\.\\s*address\\s*:=\\s*'\\s*([^']*)\\s*'");
+        ArrayList<String> licensePlates = Utils.match(instance, "!\\s*\\w+\\s*\\.\\s*licensePlateNumber\\s*:=\\s*'\\s*([^']*)\\s*'");
         ArrayList<String> homePhones = Utils.match(instance, "!\\s*\\w+\\s*\\.\\s*homePhone\\s*:=\\s*'\\s*([^']+)\\s*'");
         
         System.out.println("Addresses: " + addresses);
@@ -43,7 +43,15 @@ public class VehicleRental implements IMetrics{
         System.out.println("Home Phones: " + homePhones);
 
         addresses.forEach((address) -> {
+            if (Utilities.OFFLINE) {
+                return;
+            }
             totalAddress++;
+            // Empty values count as failures for mandatory attributes
+            if (address.isBlank()) {
+                invalidAddresses.add(address);
+                return;
+            }
             if (Utilities.isValidAddress(address)) {
                 validAddress++;
             } else {

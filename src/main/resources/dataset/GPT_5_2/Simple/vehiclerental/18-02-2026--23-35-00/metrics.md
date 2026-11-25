@@ -896,9 +896,15 @@
 
 | VehicleRental | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Addresses | 0 | 6 | 0.00% |
+| Addresses | 1 | 6 | 16.67% |
 | License Plates | 0 | 4 | 0.00% |
 | Home Phones | 0 | 1 | 0.00% |
+
+| Invalid Addresses | 
+|---| 
+```
+250 River Rd, New Castle, DE 19720
+```
 
 # Generation 7
 ```
@@ -2212,12 +2218,15 @@
 
 | VehicleRental | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Addresses | 1 | 7 | 14.29% |
+| Addresses | 2 | 7 | 28.57% |
 | License Plates | 0 | 4 | 0.00% |
 | Home Phones | 0 | 2 | 0.00% |
 
 | Invalid Addresses | 
 |---| 
+```
+4100 Kirkwood Hwy, Wilmington, DE 19808
+```
 ```
 1205 Carmichael Rd, Montgomery, AL 36106
 ```
@@ -3488,15 +3497,12 @@ CA-TRL-70903
 
 | VehicleRental | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Addresses | 4 | 6 | 66.67% |
+| Addresses | 3 | 6 | 50.00% |
 | License Plates | 4 | 4 | 100.00% |
 | Home Phones | 0 | 1 | 0.00% |
 
 | Invalid Addresses | 
 |---| 
-```
-500 Central Ave, Wilmington, DE 19801
-```
 ```
 2500 Industrial Pkwy, Hartford, CT 06120
 ```
@@ -4276,7 +4282,7 @@ FL-TRL-110103
 
 | VehicleRental | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Addresses | 2 | 7 | 28.57% |
+| Addresses | 1 | 7 | 14.29% |
 | License Plates | 0 | 4 | 0.00% |
 | Home Phones | 0 | 2 | 0.00% |
 
@@ -4284,9 +4290,6 @@ FL-TRL-110103
 |---| 
 ```
 44 Alton Rd, Wilmington, DE 19810
-```
-```
-9000 E 40th Ave, Denver, CO 80238
 ```
 
 # Generation 26
@@ -5154,6 +5157,9 @@ FL-TRL-160902
 27 Kentmere Pkwy, Wilmington, DE 19806
 ```
 ```
+250 River Rd, New Castle, DE 19720
+```
+```
 3601 E 7th St, Tucson, AZ 85716
 ```
 ```
@@ -5175,6 +5181,9 @@ FL-TRL-160902
 4800 Innovation Dr, Orlando, FL 32826
 ```
 ```
+4100 Kirkwood Hwy, Wilmington, DE 19808
+```
+```
 1205 Carmichael Rd, Montgomery, AL 36106
 ```
 ```
@@ -5191,9 +5200,6 @@ FL-TRL-160902
 ```
 ```
 5600 E Adamo Dr, Tampa, FL 33619
-```
-```
-500 Central Ave, Wilmington, DE 19801
 ```
 ```
 2500 Industrial Pkwy, Hartford, CT 06120
@@ -5218,9 +5224,6 @@ FL-TRL-160902
 ```
 ```
 44 Alton Rd, Wilmington, DE 19810
-```
-```
-9000 E 40th Ave, Denver, CO 80238
 ```
 ```
 5200 N US Highway 89, Flagstaff, AZ 86004

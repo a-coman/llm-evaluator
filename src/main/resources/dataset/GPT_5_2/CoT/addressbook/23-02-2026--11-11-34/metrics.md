@@ -154,15 +154,12 @@
 | Phones | 0 | 5 | 0.00% |
 | Websites | 0 | 5 | 0.00% |
 | Emails | 0 | 5 | 0.00% |
-| Addresses | 2 | 5 | 40.00% |
+| Addresses | 1 | 5 | 20.00% |
 
 | Invalid Addresses | 
 |---| 
 ```
 Chuo-dori, 5-14, Tokyo
-```
-```
-Tahrir Square, 12B, Cairo
 ```
 
 ## Category boundary
@@ -185,23 +182,11 @@ Tahrir Square, 12B, Cairo
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 1 | 1 | 100.00% |
-| Websites | 1 | 1 | 100.00% |
-| Emails | 1 | 1 | 100.00% |
+| Websites | 0 | 0 | 0.00% |
+| Emails | 0 | 0 | 0.00% |
 | Addresses | 0 | 0 | 0.00% |
 
 | Invalid Phones | 
-|---| 
-```
-
-```
-
-| Invalid Websites | 
-|---| 
-```
-
-```
-
-| Invalid Emails | 
 |---| 
 ```
 
@@ -711,7 +696,7 @@ Tahrir Square, 12B, Cairo
 | Phones | 0 | 12 | 0.00% |
 | Websites | 0 | 12 | 0.00% |
 | Emails | 0 | 12 | 0.00% |
-| Addresses | 9 | 17 | 52.94% |
+| Addresses | 7 | 17 | 41.18% |
 
 | Invalid Addresses | 
 |---| 
@@ -732,12 +717,6 @@ MG Road, 44, Bengaluru
 ```
 ```
 Av. Javier Prado, 2450, Lima
-```
-```
-Tahrir Square, 12B, Cairo
-```
-```
-Av. Providencia, 1860, Santiago
 ```
 ```
 Umeda, 1-1-3, Osaka
@@ -1056,15 +1035,12 @@ Laugavegur, -1, Reykjavík
 | Phones | 0 | 5 | 0.00% |
 | Websites | 0 | 5 | 0.00% |
 | Emails | 0 | 5 | 0.00% |
-| Addresses | 4 | 5 | 80.00% |
+| Addresses | 3 | 5 | 60.00% |
 
 | Invalid Addresses | 
 |---| 
 ```
 Chiyoda-dori, 2-15, Tokyo
-```
-```
-Al Mansour Mohamed St., 14B, Cairo
 ```
 ```
 Chiyoda-dori, 2-15, Tokyo
@@ -1088,9 +1064,9 @@ Chiyoda-dori, 2-15, Tokyo
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 2 | 27 | 7.41% |
-| Websites | 2 | 27 | 7.41% |
-| Emails | 2 | 27 | 7.41% |
-| Addresses | 20 | 32 | 62.50% |
+| Websites | 1 | 26 | 3.85% |
+| Emails | 1 | 26 | 3.85% |
+| Addresses | 16 | 32 | 50.00% |
 
 | Invalid Phones | 
 |---| 
@@ -1104,17 +1080,11 @@ Chiyoda-dori, 2-15, Tokyo
 | Invalid Websites | 
 |---| 
 ```
-
-```
-```
 https://example.invalid/🚫
 ```
 
 | Invalid Emails | 
 |---| 
-```
-
-```
 ```
 x@invalid
 ```
@@ -1123,9 +1093,6 @@ x@invalid
 |---| 
 ```
 Chuo-dori, 5-14, Tokyo
-```
-```
-Tahrir Square, 12B, Cairo
 ```
 ```
 Route de Tétouan, KM 12, Tangier
@@ -1144,12 +1111,6 @@ MG Road, 44, Bengaluru
 ```
 ```
 Av. Javier Prado, 2450, Lima
-```
-```
-Tahrir Square, 12B, Cairo
-```
-```
-Av. Providencia, 1860, Santiago
 ```
 ```
 Umeda, 1-1-3, Osaka
@@ -1171,9 +1132,6 @@ Laugavegur, -1, Reykjavík
 ```
 ```
 Chiyoda-dori, 2-15, Tokyo
-```
-```
-Al Mansour Mohamed St., 14B, Cairo
 ```
 ```
 Chiyoda-dori, 2-15, Tokyo
@@ -1365,18 +1323,12 @@ Chiyoda-dori, 2-15, Tokyo
 | Phones | 0 | 6 | 0.00% |
 | Websites | 0 | 6 | 0.00% |
 | Emails | 0 | 6 | 0.00% |
-| Addresses | 3 | 7 | 42.86% |
+| Addresses | 1 | 7 | 14.29% |
 
 | Invalid Addresses | 
 |---| 
 ```
-Industrial Way, 18, San Carlos
-```
-```
-Al Wasl Road, 77, Dubai
-```
-```
-ul. Długa, 19, Gdańsk
+El Camino Real, 900, Redwood City
 ```
 
 ## Category boundary
@@ -1868,30 +1820,15 @@ ul. Długa, 19, Gdańsk
 | Phones | 0 | 12 | 0.00% |
 | Websites | 0 | 12 | 0.00% |
 | Emails | 0 | 12 | 0.00% |
-| Addresses | 7 | 13 | 53.85% |
+| Addresses | 2 | 13 | 15.38% |
 
 | Invalid Addresses | 
 |---| 
 ```
-Rue Saint-Jean, 310, Québec City
-```
-```
 Avenue Mohammed V, 31, Rabat
 ```
 ```
-Rothschild Boulevard, 48, Tel Aviv
-```
-```
-Dōtonbori, 5-6, Osaka
-```
-```
-Av. Insurgentes Sur, 1457, Ciudad de México
-```
-```
 Minato Mirai, 2-3-5, Yokohama
-```
-```
-Yefe Nof, 12, Haifa
 ```
 
 ## Category edge
@@ -2061,7 +1998,7 @@ Yefe Nof, 12, Haifa
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 1 | 6 | 16.67% |
-| Websites | 2 | 6 | 33.33% |
+| Websites | 1 | 5 | 20.00% |
 | Emails | 1 | 6 | 16.67% |
 | Addresses | 6 | 6 | 100.00% |
 
@@ -2075,9 +2012,6 @@ Yefe Nof, 12, Haifa
 |---| 
 ```
 https://пример.рф/олег
-```
-```
-
 ```
 
 | Invalid Emails | 
@@ -2205,23 +2139,11 @@ Rua do Evento, 13, São Paulo
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 1 | 4 | 25.00% |
-| Websites | 1 | 4 | 25.00% |
-| Emails | 1 | 4 | 25.00% |
+| Websites | 0 | 3 | 0.00% |
+| Emails | 0 | 3 | 0.00% |
 | Addresses | 1 | 3 | 33.33% |
 
 | Invalid Phones | 
-|---| 
-```
-
-```
-
-| Invalid Websites | 
-|---| 
-```
-
-```
-
-| Invalid Emails | 
 |---| 
 ```
 
@@ -2248,9 +2170,9 @@ Avenue des Laurentides, 3340, Laval
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 2 | 28 | 7.14% |
-| Websites | 3 | 28 | 10.71% |
-| Emails | 2 | 28 | 7.14% |
-| Addresses | 17 | 29 | 58.62% |
+| Websites | 1 | 26 | 3.85% |
+| Emails | 1 | 27 | 3.70% |
+| Addresses | 10 | 29 | 34.48% |
 
 | Invalid Phones | 
 |---| 
@@ -2266,53 +2188,23 @@ Avenue des Laurentides, 3340, Laval
 ```
 https://пример.рф/олег
 ```
-```
-
-```
-```
-
-```
 
 | Invalid Emails | 
 |---| 
 ```
 cher@localhost
 ```
-```
-
-```
 
 | Invalid Addresses | 
 |---| 
 ```
-Industrial Way, 18, San Carlos
-```
-```
-Al Wasl Road, 77, Dubai
-```
-```
-ul. Długa, 19, Gdańsk
-```
-```
-Rue Saint-Jean, 310, Québec City
+El Camino Real, 900, Redwood City
 ```
 ```
 Avenue Mohammed V, 31, Rabat
 ```
 ```
-Rothschild Boulevard, 48, Tel Aviv
-```
-```
-Dōtonbori, 5-6, Osaka
-```
-```
-Av. Insurgentes Sur, 1457, Ciudad de México
-```
-```
 Minato Mirai, 2-3-5, Yokohama
-```
-```
-Yefe Nof, 12, Haifa
 ```
 ```
 Rue de la Coopération, 1, Niamey
@@ -2568,16 +2460,10 @@ Avenue des Laurentides, 3340, Laval
 | Phones | 0 | 8 | 0.00% |
 | Websites | 0 | 8 | 0.00% |
 | Emails | 0 | 8 | 0.00% |
-| Addresses | 3 | 8 | 37.50% |
+| Addresses | 1 | 8 | 12.50% |
 
 | Invalid Addresses | 
 |---| 
-```
-Rue des Écoles, 14, Paris
-```
-```
-Havnegata, 8, Tromsø
-```
 ```
 Havnavej, 2, Nuuk
 ```
@@ -2797,23 +2683,14 @@ Havnavej, 2, Nuuk
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 5 | 0.00% |
-| Websites | 1 | 5 | 20.00% |
+| Websites | 0 | 4 | 0.00% |
 | Emails | 0 | 5 | 0.00% |
-| Addresses | 3 | 5 | 60.00% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
+| Addresses | 2 | 5 | 40.00% |
 
 | Invalid Addresses | 
 |---| 
 ```
 Av. Reforma, 0, Ciudad de México
-```
-```
-Tahrir Square, 1, Cairo
 ```
 ```
 Avenyn, 5B, Göteborg
@@ -3326,7 +3203,7 @@ Avenyn, 5B, Göteborg
 | Phones | 0 | 13 | 0.00% |
 | Websites | 0 | 13 | 0.00% |
 | Emails | 0 | 13 | 0.00% |
-| Addresses | 12 | 16 | 75.00% |
+| Addresses | 8 | 16 | 50.00% |
 
 | Invalid Addresses | 
 |---| 
@@ -3337,12 +3214,6 @@ Bazar Road, 6, Gosaba
 Sakae, 3-2-1, Nagoya
 ```
 ```
-Euston Road, 116, London
-```
-```
-Avenida da Liberdade, 201, Lisboa
-```
-```
 A.J.C. Bose Road, 115, Kolkata
 ```
 ```
@@ -3350,12 +3221,6 @@ Gedimino prospektas, 9, Vilnius
 ```
 ```
 Moi Avenue, 9, Mombasa
-```
-```
-Kenyatta Avenue, 4, Nakuru
-```
-```
-Ngong Road, 18, Nairobi
 ```
 ```
 Narva maantee, 10, Tallinn
@@ -3675,13 +3540,7 @@ checking invariant (1) `Contact::DifferentSourceTarget': FAILED.
 | Phones | 0 | 4 | 0.00% |
 | Websites | 0 | 4 | 0.00% |
 | Emails | 0 | 4 | 0.00% |
-| Addresses | 1 | 3 | 33.33% |
-
-| Invalid Addresses | 
-|---| 
-```
-Marina Road, 5, Tutukaka
-```
+| Addresses | 0 | 3 | 0.00% |
 
 ## Generation 3 summary
 | General | Errors | Total | Failure (%) | 
@@ -3704,15 +3563,9 @@ checking invariant (1) `Contact::DifferentSourceTarget': FAILED.
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 31 | 0.00% |
-| Websites | 1 | 31 | 3.23% |
+| Websites | 0 | 30 | 0.00% |
 | Emails | 1 | 31 | 3.23% |
-| Addresses | 29 | 42 | 69.05% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
+| Addresses | 21 | 42 | 50.00% |
 
 | Invalid Emails | 
 |---| 
@@ -3723,19 +3576,10 @@ maria.delaluz@
 | Invalid Addresses | 
 |---| 
 ```
-Rue des Écoles, 14, Paris
-```
-```
-Havnegata, 8, Tromsø
-```
-```
 Havnavej, 2, Nuuk
 ```
 ```
 Av. Reforma, 0, Ciudad de México
-```
-```
-Tahrir Square, 1, Cairo
 ```
 ```
 Avenyn, 5B, Göteborg
@@ -3747,12 +3591,6 @@ Bazar Road, 6, Gosaba
 Sakae, 3-2-1, Nagoya
 ```
 ```
-Euston Road, 116, London
-```
-```
-Avenida da Liberdade, 201, Lisboa
-```
-```
 A.J.C. Bose Road, 115, Kolkata
 ```
 ```
@@ -3760,12 +3598,6 @@ Gedimino prospektas, 9, Vilnius
 ```
 ```
 Moi Avenue, 9, Mombasa
-```
-```
-Kenyatta Avenue, 4, Nakuru
-```
-```
-Ngong Road, 18, Nairobi
 ```
 ```
 Narva maantee, 10, Tallinn
@@ -3805,9 +3637,6 @@ Dust Track, Temple-03, Bagan
 ```
 ```
 Midnight Sun Way, ∞, Tromsø
-```
-```
-Marina Road, 5, Tutukaka
 ```
 
 # Generation 4
@@ -4015,19 +3844,7 @@ Marina Road, 5, Tutukaka
 | Phones | 0 | 6 | 0.00% |
 | Websites | 0 | 6 | 0.00% |
 | Emails | 0 | 6 | 0.00% |
-| Addresses | 3 | 7 | 42.86% |
-
-| Invalid Addresses | 
-|---| 
-```
-Teheran-ro, 152, Seoul
-```
-```
-Film City Road, 3A, Mumbai
-```
-```
-Dr. Annie Besant Road, 88, Mumbai
-```
+| Addresses | 0 | 7 | 0.00% |
 
 ## Category boundary
 ```
@@ -4076,21 +3893,9 @@ Dr. Annie Besant Road, 88, Mumbai
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 2 | 0.00% |
-| Websites | 1 | 2 | 50.00% |
-| Emails | 1 | 2 | 50.00% |
+| Websites | 0 | 1 | 0.00% |
+| Emails | 0 | 1 | 0.00% |
 | Addresses | 1 | 1 | 100.00% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
-
-| Invalid Emails | 
-|---| 
-```
-
-```
 
 | Invalid Addresses | 
 |---| 
@@ -4629,33 +4434,15 @@ Dr. Annie Besant Road, 88, Mumbai
 | Phones | 0 | 13 | 0.00% |
 | Websites | 0 | 13 | 0.00% |
 | Emails | 0 | 13 | 0.00% |
-| Addresses | 8 | 16 | 50.00% |
+| Addresses | 2 | 16 | 12.50% |
 
 | Invalid Addresses | 
 |---| 
 ```
-ul. Marszałkowska, 101, Warszawa
-```
-```
-Borgo Pinti, 14, Firenze
-```
-```
-Via San Gallo, 56, Firenze
-```
-```
-Queen Elizabeth Way, 12, Iqaluit
-```
-```
-Keppel Road, 1, Singapore
-```
-```
-Aiviq Street, 3, Iqaluit
-```
-```
 Alemdar Mahallesi, 6, İstanbul
 ```
 ```
-Anna Salai, 77, Chennai
+Divanyolu Caddesi, 28, İstanbul
 ```
 
 ## Category edge
@@ -4898,18 +4685,12 @@ Multiplicity constraint violation in association `RelationshipToContact':
 | Phones | 0 | 5 | 0.00% |
 | Websites | 0 | 5 | 0.00% |
 | Emails | 0 | 5 | 0.00% |
-| Addresses | 3 | 4 | 75.00% |
+| Addresses | 1 | 4 | 25.00% |
 
 | Invalid Addresses | 
 |---| 
 ```
 Moi Avenue, 42, Mombasa
-```
-```
-Ngong Road, 88, Nairobi
-```
-```
-Kenyatta Avenue, 17, Nairobi
 ```
 
 ## Generation 4 summary
@@ -4935,9 +4716,9 @@ Multiplicity constraint violation in association `RelationshipToContact':
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 1 | 28 | 3.57% |
-| Websites | 3 | 28 | 10.71% |
-| Emails | 3 | 28 | 10.71% |
-| Addresses | 15 | 28 | 53.57% |
+| Websites | 2 | 27 | 7.41% |
+| Emails | 2 | 27 | 7.41% |
+| Addresses | 4 | 28 | 14.29% |
 
 | Invalid Phones | 
 |---| 
@@ -4948,9 +4729,6 @@ Multiplicity constraint violation in association `RelationshipToContact':
 | Invalid Websites | 
 |---| 
 ```
-
-```
-```
 http://
 ```
 ```
@@ -4959,9 +4737,6 @@ about:blank
 
 | Invalid Emails | 
 |---| 
-```
-
-```
 ```
 noreply@bureau
 ```
@@ -4972,49 +4747,16 @@ lampros@[127.0.0.1]
 | Invalid Addresses | 
 |---| 
 ```
-Teheran-ro, 152, Seoul
-```
-```
-Film City Road, 3A, Mumbai
-```
-```
-Dr. Annie Besant Road, 88, Mumbai
-```
-```
 , , 
-```
-```
-ul. Marszałkowska, 101, Warszawa
-```
-```
-Borgo Pinti, 14, Firenze
-```
-```
-Via San Gallo, 56, Firenze
-```
-```
-Queen Elizabeth Way, 12, Iqaluit
-```
-```
-Keppel Road, 1, Singapore
-```
-```
-Aiviq Street, 3, Iqaluit
 ```
 ```
 Alemdar Mahallesi, 6, İstanbul
 ```
 ```
-Anna Salai, 77, Chennai
+Divanyolu Caddesi, 28, İstanbul
 ```
 ```
 Moi Avenue, 42, Mombasa
-```
-```
-Ngong Road, 88, Nairobi
-```
-```
-Kenyatta Avenue, 17, Nairobi
 ```
 
 # Generation 5
@@ -5266,7 +5008,7 @@ Kenyatta Avenue, 17, Nairobi
 | Phones | 0 | 8 | 0.00% |
 | Websites | 0 | 8 | 0.00% |
 | Emails | 0 | 8 | 0.00% |
-| Addresses | 5 | 8 | 62.50% |
+| Addresses | 4 | 8 | 50.00% |
 
 | Invalid Addresses | 
 |---| 
@@ -5275,9 +5017,6 @@ Jl. Diponegoro, 17, Jakarta
 ```
 ```
 Herengracht, 312, Amsterdam
-```
-```
-Transformatorweg, 12, Amsterdam
 ```
 ```
 Houthavens, 5, Amsterdam
@@ -5325,15 +5064,9 @@ Oudezijds Achterburgwal, 101, Amsterdam
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 2 | 0.00% |
-| Websites | 1 | 2 | 50.00% |
+| Websites | 0 | 1 | 0.00% |
 | Emails | 0 | 2 | 0.00% |
 | Addresses | 0 | 0 | 0.00% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
 
 ## Category complex
 ```
@@ -5851,15 +5584,12 @@ Oudezijds Achterburgwal, 101, Amsterdam
 | Phones | 0 | 12 | 0.00% |
 | Websites | 0 | 12 | 0.00% |
 | Emails | 0 | 12 | 0.00% |
-| Addresses | 13 | 18 | 72.22% |
+| Addresses | 6 | 18 | 33.33% |
 
 | Invalid Addresses | 
 |---| 
 ```
 Kotoka Road, 5, Cape Coast
-```
-```
-Independence Avenue, 88, Accra
 ```
 ```
 Jaro Plaza, 9, Iloilo City
@@ -5868,28 +5598,10 @@ Jaro Plaza, 9, Iloilo City
 Plateau, 2, Dakar
 ```
 ```
-Ring Road Central, 16, Accra
-```
-```
 Rue Saint‑Jacques, 200, Montréal
 ```
 ```
-Boulevard de la République, 15, Abidjan
-```
-```
-Spintex Road, 14, Accra
-```
-```
-Rizal Street, 1, San Isidro
-```
-```
-Boulevard René‑Lévesque Ouest, 455, Québec City
-```
-```
 Avenue Léopold Sédar Senghor, 10, Dakar
-```
-```
-Hospital Road, 3A, Tamale
 ```
 ```
 Barangay Hall Road, 1, San Isidro
@@ -6216,15 +5928,12 @@ Multiplicity constraint violation in association `ContactContainsNote':
 | Phones | 0 | 4 | 0.00% |
 | Websites | 0 | 4 | 0.00% |
 | Emails | 0 | 4 | 0.00% |
-| Addresses | 3 | 3 | 100.00% |
+| Addresses | 2 | 3 | 66.67% |
 
 | Invalid Addresses | 
 |---| 
 ```
 Cubbon Park (Main Gate), —, Bengaluru
-```
-```
-Tumkur Road, 55, Bengaluru
 ```
 ```
 12th Main, Indiranagar, 418, Bengaluru
@@ -6258,15 +5967,12 @@ Multiplicity constraint violation in association `ContactContainsNote':
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 31 | 0.00% |
-| Websites | 2 | 31 | 6.45% |
+| Websites | 1 | 30 | 3.33% |
 | Emails | 0 | 31 | 0.00% |
-| Addresses | 26 | 36 | 72.22% |
+| Addresses | 17 | 36 | 47.22% |
 
 | Invalid Websites | 
 |---| 
-```
-
-```
 ```
 urn:contact:archivist
 ```
@@ -6280,9 +5986,6 @@ Jl. Diponegoro, 17, Jakarta
 Herengracht, 312, Amsterdam
 ```
 ```
-Transformatorweg, 12, Amsterdam
-```
-```
 Houthavens, 5, Amsterdam
 ```
 ```
@@ -6292,37 +5995,16 @@ Oudezijds Achterburgwal, 101, Amsterdam
 Kotoka Road, 5, Cape Coast
 ```
 ```
-Independence Avenue, 88, Accra
-```
-```
 Jaro Plaza, 9, Iloilo City
 ```
 ```
 Plateau, 2, Dakar
 ```
 ```
-Ring Road Central, 16, Accra
-```
-```
 Rue Saint‑Jacques, 200, Montréal
 ```
 ```
-Boulevard de la République, 15, Abidjan
-```
-```
-Spintex Road, 14, Accra
-```
-```
-Rizal Street, 1, San Isidro
-```
-```
-Boulevard René‑Lévesque Ouest, 455, Québec City
-```
-```
 Avenue Léopold Sédar Senghor, 10, Dakar
-```
-```
-Hospital Road, 3A, Tamale
 ```
 ```
 Barangay Hall Road, 1, San Isidro
@@ -6344,9 +6026,6 @@ Archive Lane, 1/0, Valletta
 ```
 ```
 Cubbon Park (Main Gate), —, Bengaluru
-```
-```
-Tumkur Road, 55, Bengaluru
 ```
 ```
 12th Main, Indiranagar, 418, Bengaluru
@@ -6630,18 +6309,12 @@ Tumkur Road, 55, Bengaluru
 | Phones | 0 | 9 | 0.00% |
 | Websites | 0 | 9 | 0.00% |
 | Emails | 0 | 9 | 0.00% |
-| Addresses | 8 | 9 | 88.89% |
+| Addresses | 4 | 9 | 44.44% |
 
 | Invalid Addresses | 
 |---| 
 ```
 Rua da Frente, 9, Beira
-```
-```
-Boulevard de l’Indépendance, 27, Toamasina
-```
-```
-Jan Smuts Avenue, 50, Johannesburg
 ```
 ```
 Praça da Independência, 1, Maputo
@@ -6650,13 +6323,7 @@ Praça da Independência, 1, Maputo
 Av. do Zimbabwe, 260, Beira
 ```
 ```
-Rua do Porto, 17, Porto
-```
-```
 Estrada Nacional 1, KM 12, Beira
-```
-```
-Rua Rainha Ginga, 101, Luanda
 ```
 
 ## Category boundary
@@ -6765,30 +6432,9 @@ Rua Rainha Ginga, 101, Luanda
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 6 | 0.00% |
-| Websites | 3 | 6 | 50.00% |
-| Emails | 2 | 6 | 33.33% |
+| Websites | 0 | 3 | 0.00% |
+| Emails | 0 | 4 | 0.00% |
 | Addresses | 0 | 0 | 0.00% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
-```
-
-```
-```
-
-```
-
-| Invalid Emails | 
-|---| 
-```
-
-```
-```
-
-```
 
 ## Category complex
 ```
@@ -7264,39 +6910,12 @@ Rua Rainha Ginga, 101, Luanda
 | Phones | 0 | 12 | 0.00% |
 | Websites | 0 | 12 | 0.00% |
 | Emails | 0 | 12 | 0.00% |
-| Addresses | 11 | 17 | 64.71% |
+| Addresses | 2 | 17 | 11.76% |
 
 | Invalid Addresses | 
 |---| 
 ```
 Copper Street, 2, Erdenet
-```
-```
-Sheikh Zayed Road, 301, Dubai
-```
-```
-Al Khaleej Street, 14, Dubai
-```
-```
-Market Street, 7, Polokwane
-```
-```
-Smith Street, 90, Durban
-```
-```
-King Faisal Street, 88, Sharjah
-```
-```
-Jan Smuts Avenue, 144, Johannesburg
-```
-```
-Chinggis Avenue, 25, Ulaanbaatar
-```
-```
-Borgartún, 8, Reykjavík
-```
-```
-Peace Avenue, 12-4, Ulaanbaatar
 ```
 ```
 Umhlanga Ridge Boulevard, 6, Durban
@@ -7475,16 +7094,7 @@ Umhlanga Ridge Boulevard, 6, Durban
 | Phones | 0 | 6 | 0.00% |
 | Websites | 0 | 6 | 0.00% |
 | Emails | 0 | 6 | 0.00% |
-| Addresses | 2 | 4 | 50.00% |
-
-| Invalid Addresses | 
-|---| 
-```
-Jan Smuts Avenue, 200, Johannesburg
-```
-```
-Vilakazi Street, 8115, Soweto
-```
+| Addresses | 0 | 4 | 0.00% |
 
 ## Generation 6 summary
 | General | Errors | Total | Failure (%) | 
@@ -7501,41 +7111,14 @@ Vilakazi Street, 8115, Soweto
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 33 | 0.00% |
-| Websites | 3 | 33 | 9.09% |
-| Emails | 2 | 33 | 6.06% |
-| Addresses | 21 | 30 | 70.00% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
-```
-
-```
-```
-
-```
-
-| Invalid Emails | 
-|---| 
-```
-
-```
-```
-
-```
+| Websites | 0 | 30 | 0.00% |
+| Emails | 0 | 31 | 0.00% |
+| Addresses | 6 | 30 | 20.00% |
 
 | Invalid Addresses | 
 |---| 
 ```
 Rua da Frente, 9, Beira
-```
-```
-Boulevard de l’Indépendance, 27, Toamasina
-```
-```
-Jan Smuts Avenue, 50, Johannesburg
 ```
 ```
 Praça da Independência, 1, Maputo
@@ -7544,52 +7127,13 @@ Praça da Independência, 1, Maputo
 Av. do Zimbabwe, 260, Beira
 ```
 ```
-Rua do Porto, 17, Porto
-```
-```
 Estrada Nacional 1, KM 12, Beira
-```
-```
-Rua Rainha Ginga, 101, Luanda
 ```
 ```
 Copper Street, 2, Erdenet
 ```
 ```
-Sheikh Zayed Road, 301, Dubai
-```
-```
-Al Khaleej Street, 14, Dubai
-```
-```
-Market Street, 7, Polokwane
-```
-```
-Smith Street, 90, Durban
-```
-```
-King Faisal Street, 88, Sharjah
-```
-```
-Jan Smuts Avenue, 144, Johannesburg
-```
-```
-Chinggis Avenue, 25, Ulaanbaatar
-```
-```
-Borgartún, 8, Reykjavík
-```
-```
-Peace Avenue, 12-4, Ulaanbaatar
-```
-```
 Umhlanga Ridge Boulevard, 6, Durban
-```
-```
-Jan Smuts Avenue, 200, Johannesburg
-```
-```
-Vilakazi Street, 8115, Soweto
 ```
 
 # Summary for all generations
@@ -7638,9 +7182,9 @@ checking invariant (1) `Contact::DifferentSourceTarget': FAILED.
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 5 | 178 | 2.81% |
-| Websites | 14 | 178 | 7.87% |
-| Emails | 10 | 178 | 5.62% |
-| Addresses | 128 | 197 | 64.97% |
+| Websites | 5 | 169 | 2.96% |
+| Emails | 5 | 173 | 2.89% |
+| Addresses | 74 | 197 | 37.56% |
 
 | Invalid Phones | 
 |---| 
@@ -7663,25 +7207,10 @@ checking invariant (1) `Contact::DifferentSourceTarget': FAILED.
 | Invalid Websites | 
 |---| 
 ```
-
-```
-```
 https://example.invalid/🚫
 ```
 ```
 https://пример.рф/олег
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
 ```
 ```
 http://
@@ -7690,26 +7219,11 @@ http://
 about:blank
 ```
 ```
-
-```
-```
 urn:contact:archivist
-```
-```
-
-```
-```
-
-```
-```
-
 ```
 
 | Invalid Emails | 
 |---| 
-```
-
-```
 ```
 x@invalid
 ```
@@ -7717,13 +7231,7 @@ x@invalid
 cher@localhost
 ```
 ```
-
-```
-```
 maria.delaluz@
-```
-```
-
 ```
 ```
 noreply@bureau
@@ -7731,20 +7239,11 @@ noreply@bureau
 ```
 lampros@[127.0.0.1]
 ```
-```
-
-```
-```
-
-```
 
 | Invalid Addresses | 
 |---| 
 ```
 Chuo-dori, 5-14, Tokyo
-```
-```
-Tahrir Square, 12B, Cairo
 ```
 ```
 Route de Tétouan, KM 12, Tangier
@@ -7763,12 +7262,6 @@ MG Road, 44, Bengaluru
 ```
 ```
 Av. Javier Prado, 2450, Lima
-```
-```
-Tahrir Square, 12B, Cairo
-```
-```
-Av. Providencia, 1860, Santiago
 ```
 ```
 Umeda, 1-1-3, Osaka
@@ -7792,43 +7285,19 @@ Laugavegur, -1, Reykjavík
 Chiyoda-dori, 2-15, Tokyo
 ```
 ```
-Al Mansour Mohamed St., 14B, Cairo
-```
-```
 Chiyoda-dori, 2-15, Tokyo
 ```
 ```
 Chiyoda-dori, 2-15, Tokyo
 ```
 ```
-Industrial Way, 18, San Carlos
-```
-```
-Al Wasl Road, 77, Dubai
-```
-```
-ul. Długa, 19, Gdańsk
-```
-```
-Rue Saint-Jean, 310, Québec City
+El Camino Real, 900, Redwood City
 ```
 ```
 Avenue Mohammed V, 31, Rabat
 ```
 ```
-Rothschild Boulevard, 48, Tel Aviv
-```
-```
-Dōtonbori, 5-6, Osaka
-```
-```
-Av. Insurgentes Sur, 1457, Ciudad de México
-```
-```
 Minato Mirai, 2-3-5, Yokohama
-```
-```
-Yefe Nof, 12, Haifa
 ```
 ```
 Rue de la Coopération, 1, Niamey
@@ -7852,19 +7321,10 @@ Rua do Evento, 13, São Paulo
 Avenue des Laurentides, 3340, Laval
 ```
 ```
-Rue des Écoles, 14, Paris
-```
-```
-Havnegata, 8, Tromsø
-```
-```
 Havnavej, 2, Nuuk
 ```
 ```
 Av. Reforma, 0, Ciudad de México
-```
-```
-Tahrir Square, 1, Cairo
 ```
 ```
 Avenyn, 5B, Göteborg
@@ -7876,12 +7336,6 @@ Bazar Road, 6, Gosaba
 Sakae, 3-2-1, Nagoya
 ```
 ```
-Euston Road, 116, London
-```
-```
-Avenida da Liberdade, 201, Lisboa
-```
-```
 A.J.C. Bose Road, 115, Kolkata
 ```
 ```
@@ -7889,12 +7343,6 @@ Gedimino prospektas, 9, Vilnius
 ```
 ```
 Moi Avenue, 9, Mombasa
-```
-```
-Kenyatta Avenue, 4, Nakuru
-```
-```
-Ngong Road, 18, Nairobi
 ```
 ```
 Narva maantee, 10, Tallinn
@@ -7936,61 +7384,22 @@ Dust Track, Temple-03, Bagan
 Midnight Sun Way, ∞, Tromsø
 ```
 ```
-Marina Road, 5, Tutukaka
-```
-```
-Teheran-ro, 152, Seoul
-```
-```
-Film City Road, 3A, Mumbai
-```
-```
-Dr. Annie Besant Road, 88, Mumbai
-```
-```
 , , 
-```
-```
-ul. Marszałkowska, 101, Warszawa
-```
-```
-Borgo Pinti, 14, Firenze
-```
-```
-Via San Gallo, 56, Firenze
-```
-```
-Queen Elizabeth Way, 12, Iqaluit
-```
-```
-Keppel Road, 1, Singapore
-```
-```
-Aiviq Street, 3, Iqaluit
 ```
 ```
 Alemdar Mahallesi, 6, İstanbul
 ```
 ```
-Anna Salai, 77, Chennai
+Divanyolu Caddesi, 28, İstanbul
 ```
 ```
 Moi Avenue, 42, Mombasa
-```
-```
-Ngong Road, 88, Nairobi
-```
-```
-Kenyatta Avenue, 17, Nairobi
 ```
 ```
 Jl. Diponegoro, 17, Jakarta
 ```
 ```
 Herengracht, 312, Amsterdam
-```
-```
-Transformatorweg, 12, Amsterdam
 ```
 ```
 Houthavens, 5, Amsterdam
@@ -8002,37 +7411,16 @@ Oudezijds Achterburgwal, 101, Amsterdam
 Kotoka Road, 5, Cape Coast
 ```
 ```
-Independence Avenue, 88, Accra
-```
-```
 Jaro Plaza, 9, Iloilo City
 ```
 ```
 Plateau, 2, Dakar
 ```
 ```
-Ring Road Central, 16, Accra
-```
-```
 Rue Saint‑Jacques, 200, Montréal
 ```
 ```
-Boulevard de la République, 15, Abidjan
-```
-```
-Spintex Road, 14, Accra
-```
-```
-Rizal Street, 1, San Isidro
-```
-```
-Boulevard René‑Lévesque Ouest, 455, Québec City
-```
-```
 Avenue Léopold Sédar Senghor, 10, Dakar
-```
-```
-Hospital Road, 3A, Tamale
 ```
 ```
 Barangay Hall Road, 1, San Isidro
@@ -8056,19 +7444,10 @@ Archive Lane, 1/0, Valletta
 Cubbon Park (Main Gate), —, Bengaluru
 ```
 ```
-Tumkur Road, 55, Bengaluru
-```
-```
 12th Main, Indiranagar, 418, Bengaluru
 ```
 ```
 Rua da Frente, 9, Beira
-```
-```
-Boulevard de l’Indépendance, 27, Toamasina
-```
-```
-Jan Smuts Avenue, 50, Johannesburg
 ```
 ```
 Praça da Independência, 1, Maputo
@@ -8077,51 +7456,12 @@ Praça da Independência, 1, Maputo
 Av. do Zimbabwe, 260, Beira
 ```
 ```
-Rua do Porto, 17, Porto
-```
-```
 Estrada Nacional 1, KM 12, Beira
-```
-```
-Rua Rainha Ginga, 101, Luanda
 ```
 ```
 Copper Street, 2, Erdenet
 ```
 ```
-Sheikh Zayed Road, 301, Dubai
-```
-```
-Al Khaleej Street, 14, Dubai
-```
-```
-Market Street, 7, Polokwane
-```
-```
-Smith Street, 90, Durban
-```
-```
-King Faisal Street, 88, Sharjah
-```
-```
-Jan Smuts Avenue, 144, Johannesburg
-```
-```
-Chinggis Avenue, 25, Ulaanbaatar
-```
-```
-Borgartún, 8, Reykjavík
-```
-```
-Peace Avenue, 12-4, Ulaanbaatar
-```
-```
 Umhlanga Ridge Boulevard, 6, Durban
-```
-```
-Jan Smuts Avenue, 200, Johannesburg
-```
-```
-Vilakazi Street, 8115, Soweto
 ```
 

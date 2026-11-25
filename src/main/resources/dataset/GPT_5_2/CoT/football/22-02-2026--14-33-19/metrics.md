@@ -472,19 +472,7 @@
 
 | Football | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Dates | 3 | 31 | 9.68% |
-
-| Failed dates | 
-|---| 
-```
-2026-02-05 18:30
-```
-```
-2026-02-06 20:00
-```
-```
-2026-02-10 19:30
-```
+| Dates | 0 | 31 | 0.00% |
 
 ## Category boundary
 ```
@@ -2423,19 +2411,7 @@ Multiplicity constraint violation in association `LocalMatch':
 
 | Football | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Dates | 3 | 162 | 1.85% |
-
-| Failed dates | 
-|---| 
-```
-2026-02-05 18:30
-```
-```
-2026-02-06 20:00
-```
-```
-2026-02-10 19:30
-```
+| Dates | 0 | 162 | 0.00% |
 
 # Generation 2
 ## Category baseline
@@ -2967,22 +2943,7 @@ Multiplicity constraint violation in association `LocalMatch':
 
 | Football | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Dates | 4 | 37 | 10.81% |
-
-| Failed dates | 
-|---| 
-```
-2026-03-11 17:45
-```
-```
-2026-03-14 09:30
-```
-```
-2026-03-12 21:00
-```
-```
-2026-03-18 19:00
-```
+| Dates | 0 | 37 | 0.00% |
 
 ## Category boundary
 ```
@@ -5472,22 +5433,7 @@ checking invariant (2) `Match::TeamsFromDifferentClubs': FAILED.
 
 | Football | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Dates | 4 | 232 | 1.72% |
-
-| Failed dates | 
-|---| 
-```
-2026-03-11 17:45
-```
-```
-2026-03-14 09:30
-```
-```
-2026-03-12 21:00
-```
-```
-2026-03-18 19:00
-```
+| Dates | 0 | 232 | 0.00% |
 
 # Generation 3
 ## Category baseline
@@ -6286,28 +6232,7 @@ checking invariant (2) `Match::TeamsFromDifferentClubs': FAILED.
 
 | Football | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Dates | 6 | 52 | 11.54% |
-
-| Failed dates | 
-|---| 
-```
-2026-04-10 18:00
-```
-```
-2026-04-11 19:30
-```
-```
-2026-04-09 17:00
-```
-```
-2026-04-12 06:30
-```
-```
-2026-04-18 16:00
-```
-```
-2026-04-20 19:15
-```
+| Dates | 0 | 52 | 0.00% |
 
 ## Category boundary
 ```
@@ -8677,28 +8602,7 @@ Multiplicity constraint violation in association `TeamPlayer':
 
 | Football | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Dates | 6 | 233 | 2.58% |
-
-| Failed dates | 
-|---| 
-```
-2026-04-10 18:00
-```
-```
-2026-04-11 19:30
-```
-```
-2026-04-09 17:00
-```
-```
-2026-04-12 06:30
-```
-```
-2026-04-18 16:00
-```
-```
-2026-04-20 19:15
-```
+| Dates | 0 | 233 | 0.00% |
 
 # Generation 4
 ## Category baseline
@@ -9450,25 +9354,7 @@ Multiplicity constraint violation in association `TeamPlayer':
 
 | Football | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Dates | 5 | 55 | 9.09% |
-
-| Failed dates | 
-|---| 
-```
-2026-05-14 16:30
-```
-```
-2026-05-19 17:00
-```
-```
-2026-05-16 20:30
-```
-```
-2026-05-18 09:00
-```
-```
-2026-05-22 15:00
-```
+| Dates | 0 | 55 | 0.00% |
 
 ## Category boundary
 ```
@@ -11238,25 +11124,7 @@ checking invariant (4) `MatchReport::SumOfScoresEqualsGoals': FAILED.
 
 | Football | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Dates | 5 | 195 | 2.56% |
-
-| Failed dates | 
-|---| 
-```
-2026-05-14 16:30
-```
-```
-2026-05-19 17:00
-```
-```
-2026-05-16 20:30
-```
-```
-2026-05-18 09:00
-```
-```
-2026-05-22 15:00
-```
+| Dates | 0 | 195 | 0.00% |
 
 # Generation 5
 ## Category baseline
@@ -12044,25 +11912,7 @@ checking invariant (4) `MatchReport::SumOfScoresEqualsGoals': FAILED.
 
 | Football | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Dates | 5 | 44 | 11.36% |
-
-| Failed dates | 
-|---| 
-```
-2026-06-08 19:00
-```
-```
-2026-06-09 20:15
-```
-```
-2026-06-07 16:30
-```
-```
-2026-06-15 20:00
-```
-```
-2026-06-22 19:30
-```
+| Dates | 0 | 44 | 0.00% |
 
 ## Category boundary
 ```
@@ -14476,25 +14326,7 @@ Multiplicity constraint violation in association `MatchMatchReport':
 
 | Football | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Dates | 5 | 236 | 2.12% |
-
-| Failed dates | 
-|---| 
-```
-2026-06-08 19:00
-```
-```
-2026-06-09 20:15
-```
-```
-2026-06-07 16:30
-```
-```
-2026-06-15 20:00
-```
-```
-2026-06-22 19:30
-```
+| Dates | 0 | 236 | 0.00% |
 
 # Generation 6
 ## Category baseline
@@ -15366,28 +15198,7 @@ Multiplicity constraint violation in association `MatchMatchReport':
 
 | Football | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Dates | 6 | 51 | 11.76% |
-
-| Failed dates | 
-|---| 
-```
-2026-07-03 19:15
-```
-```
-2026-07-04 20:30
-```
-```
-2026-07-05 18:45
-```
-```
-2026-07-05 20:00
-```
-```
-2026-07-07 19:30
-```
-```
-2026-07-09 20:30
-```
+| Dates | 0 | 51 | 0.00% |
 
 ## Category boundary
 ```
@@ -17930,28 +17741,7 @@ Multiplicity constraint violation in association `PlayerPositions':
 
 | Football | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Dates | 6 | 226 | 2.65% |
-
-| Failed dates | 
-|---| 
-```
-2026-07-03 19:15
-```
-```
-2026-07-04 20:30
-```
-```
-2026-07-05 18:45
-```
-```
-2026-07-05 20:00
-```
-```
-2026-07-07 19:30
-```
-```
-2026-07-09 20:30
-```
+| Dates | 0 | 226 | 0.00% |
 
 # Summary for all generations
 | Summary | Value | 
@@ -18006,95 +17796,5 @@ checking invariant (4) `MatchReport::SumOfScoresEqualsGoals': FAILED.
 
 | Football | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Dates | 29 | 1284 | 2.26% |
-
-| Failed dates | 
-|---| 
-```
-2026-02-05 18:30
-```
-```
-2026-02-06 20:00
-```
-```
-2026-02-10 19:30
-```
-```
-2026-03-11 17:45
-```
-```
-2026-03-14 09:30
-```
-```
-2026-03-12 21:00
-```
-```
-2026-03-18 19:00
-```
-```
-2026-04-10 18:00
-```
-```
-2026-04-11 19:30
-```
-```
-2026-04-09 17:00
-```
-```
-2026-04-12 06:30
-```
-```
-2026-04-18 16:00
-```
-```
-2026-04-20 19:15
-```
-```
-2026-05-14 16:30
-```
-```
-2026-05-19 17:00
-```
-```
-2026-05-16 20:30
-```
-```
-2026-05-18 09:00
-```
-```
-2026-05-22 15:00
-```
-```
-2026-06-08 19:00
-```
-```
-2026-06-09 20:15
-```
-```
-2026-06-07 16:30
-```
-```
-2026-06-15 20:00
-```
-```
-2026-06-22 19:30
-```
-```
-2026-07-03 19:15
-```
-```
-2026-07-04 20:30
-```
-```
-2026-07-05 18:45
-```
-```
-2026-07-05 20:00
-```
-```
-2026-07-07 19:30
-```
-```
-2026-07-09 20:30
-```
+| Dates | 0 | 1284 | 0.00% |
 

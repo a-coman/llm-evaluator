@@ -47,7 +47,7 @@ public class PickupNet implements IMetrics {
             Map<String, String> address = addresses.get(addressId);
             Map<String, String> geolocation = addresses.get(geolocationId);
 
-            if (address == null || geolocation == null) {
+            if (address == null || geolocation == null || Utilities.OFFLINE) {
                 return;
             }
 
@@ -57,6 +57,11 @@ public class PickupNet implements IMetrics {
 
             if (addressText != null && latitude != null && longitude != null) {
                 totalAddress++;
+                // Empty values count as failures for mandatory attributes
+                if (addressText.isBlank()) {
+                    invalidAddresses.add(addressText);
+                    return;
+                }
                 Map<String, Boolean> results = Utilities.isValidAddress(addressText, latitude, longitude);
                 if (results.get("validAddress")) {
                     validAddress++;
@@ -77,7 +82,7 @@ public class PickupNet implements IMetrics {
         // Validate twitters
         twitters.forEach(twitter -> {
             totalTwitter++;
-            if (Utils.validMatch(twitter, "^@?[a-zA-Z_][a-zA-Z0-9_]{3,14}$")) {
+            if (Utils.validMatch(twitter, "^@?[a-zA-Z0-9_]{4,15}$")) {
                 validTwitter++;
             } else {
                 invalidTwitters.add(twitter);

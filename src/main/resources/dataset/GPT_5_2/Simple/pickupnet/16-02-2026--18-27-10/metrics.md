@@ -785,12 +785,15 @@ Cargo City Sued 1, 60549 Frankfurt am Main, Germany
 
 | PickupNet | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Address | 1 | 6 | 16.67% |
-| Lat/Lon (out of valid addresses) | 0 | 5 | 0.00% |
+| Address | 2 | 6 | 33.33% |
+| Lat/Lon (out of valid addresses) | 0 | 4 | 0.00% |
 | Twitter | 0 | 2 | 0.00% |
 
 | Invalid Addresses | 
 |---| 
+```
+Bahnhofsplatz 9 (Service Desk), 90402 Nuremberg, Germany
+```
 ```
 Gutenbergstrasse 12 (Returns), 86150 Augsburg, Germany
 ```
@@ -1752,9 +1755,15 @@ Walter-Rathenau-Strasse 1 (Warehouse), 39106 Magdeburg, Germany
 
 | PickupNet | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Address | 0 | 9 | 0.00% |
-| Lat/Lon (out of valid addresses) | 0 | 9 | 0.00% |
+| Address | 1 | 9 | 11.11% |
+| Lat/Lon (out of valid addresses) | 0 | 8 | 0.00% |
 | Twitter | 0 | 3 | 0.00% |
+
+| Invalid Addresses | 
+|---| 
+```
+Bismarckstrasse 5, 66121 Saarbruecken, Germany
+```
 
 # Generation 14
 ```
@@ -1972,9 +1981,15 @@ Adenauerallee 20 (Main Hub), 52066 Aachen, Germany
 
 | PickupNet | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Address | 0 | 5 | 0.00% |
-| Lat/Lon (out of valid addresses) | 0 | 5 | 0.00% |
+| Address | 1 | 5 | 20.00% |
+| Lat/Lon (out of valid addresses) | 0 | 4 | 0.00% |
 | Twitter | 0 | 2 | 0.00% |
+
+| Invalid Addresses | 
+|---| 
+```
+Worringer Platz 6 (Kiosk), 40210 Duesseldorf, Germany
+```
 
 # Generation 16
 ```
@@ -2250,14 +2265,17 @@ Adenauerallee 20 (Main Hub), 52066 Aachen, Germany
 
 | PickupNet | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Address | 1 | 7 | 14.29% |
-| Lat/Lon (out of valid addresses) | 0 | 6 | 0.00% |
+| Address | 2 | 7 | 28.57% |
+| Lat/Lon (out of valid addresses) | 0 | 5 | 0.00% |
 | Twitter | 0 | 4 | 0.00% |
 
 | Invalid Addresses | 
 |---| 
 ```
 Marktplatz 1 (Rathaus), 06108 Halle (Saale), Germany
+```
+```
+Leipziger Strasse 2, 06108 Halle (Saale), Germany
 ```
 
 # Generation 18
@@ -3152,8 +3170,14 @@ Depot Gate A, Industrieweg 4, 28199 Bremen, Germany
 | PickupNet | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Address | 0 | 5 | 0.00% |
-| Lat/Lon (out of valid addresses) | 0 | 5 | 0.00% |
+| Lat/Lon (out of valid addresses) | 1 | 5 | 20.00% |
 | Twitter | 0 | 3 | 0.00% |
+
+| Invalid Lat/Lon | 
+|---| 
+```
+Invalid Lat: 51.9565 Lon: 7.6346 for address: Berliner Platz 22 (Main Station), 48143 Muenster, Germany
+```
 
 # Generation 25
 ```
@@ -3538,12 +3562,15 @@ Depot Gate A, Industrieweg 4, 28199 Bremen, Germany
 
 | PickupNet | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Address | 1 | 6 | 16.67% |
-| Lat/Lon (out of valid addresses) | 0 | 5 | 0.00% |
+| Address | 2 | 6 | 33.33% |
+| Lat/Lon (out of valid addresses) | 0 | 4 | 0.00% |
 | Twitter | 0 | 2 | 0.00% |
 
 | Invalid Addresses | 
 |---| 
+```
+Repair Bench Intake, Kettwiger Strasse 12, 45127 Essen, Germany
+```
 ```
 Regional Sort Center, Am Hafentor 9, 40221 Duesseldorf, Germany
 ```
@@ -3914,17 +3941,14 @@ Office Reception, Hermanstrasse 12, 86150 Augsburg, Germany
 
 | PickupNet | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Address | 2 | 5 | 40.00% |
-| Lat/Lon (out of valid addresses) | 0 | 3 | 0.00% |
+| Address | 1 | 5 | 20.00% |
+| Lat/Lon (out of valid addresses) | 0 | 4 | 0.00% |
 | Twitter | 0 | 2 | 0.00% |
 
 | Invalid Addresses | 
 |---| 
 ```
 Relief Warehouse, Gewerbepark 3, 06712 Zeitz, Germany
-```
-```
-Clinic Receiving, Rudolf-Breitscheid-Strasse 6, 06217 Merseburg, Germany
 ```
 
 # Summary for all generations
@@ -3943,14 +3967,17 @@ Clinic Receiving, Rudolf-Breitscheid-Strasse 6, 06217 Merseburg, Germany
 
 | PickupNet | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Address | 19 | 172 | 11.05% |
-| Lat/Lon (out of valid addresses) | 0 | 153 | 0.00% |
+| Address | 23 | 172 | 13.37% |
+| Lat/Lon (out of valid addresses) | 1 | 149 | 0.67% |
 | Twitter | 0 | 80 | 0.00% |
 
 | Invalid Addresses | 
 |---| 
 ```
 Cargo City Sued 1, 60549 Frankfurt am Main, Germany
+```
+```
+Bahnhofsplatz 9 (Service Desk), 90402 Nuremberg, Germany
 ```
 ```
 Gutenbergstrasse 12 (Returns), 86150 Augsburg, Germany
@@ -3971,10 +3998,19 @@ Am Seehafen 1, 18147 Rostock, Germany
 Walter-Rathenau-Strasse 1 (Warehouse), 39106 Magdeburg, Germany
 ```
 ```
+Bismarckstrasse 5, 66121 Saarbruecken, Germany
+```
+```
 Adenauerallee 20 (Main Hub), 52066 Aachen, Germany
 ```
 ```
+Worringer Platz 6 (Kiosk), 40210 Duesseldorf, Germany
+```
+```
 Marktplatz 1 (Rathaus), 06108 Halle (Saale), Germany
+```
+```
+Leipziger Strasse 2, 06108 Halle (Saale), Germany
 ```
 ```
 Neumarkt 1 (Kiosk Pickup), 50667 Cologne, Germany
@@ -3987,6 +4023,9 @@ Mittelweg 7, 25938 Wyk auf Foehr, Germany
 ```
 ```
 Depot Gate A, Industrieweg 4, 28199 Bremen, Germany
+```
+```
+Repair Bench Intake, Kettwiger Strasse 12, 45127 Essen, Germany
 ```
 ```
 Regional Sort Center, Am Hafentor 9, 40221 Duesseldorf, Germany
@@ -4003,7 +4042,10 @@ Office Reception, Hermanstrasse 12, 86150 Augsburg, Germany
 ```
 Relief Warehouse, Gewerbepark 3, 06712 Zeitz, Germany
 ```
+
+| Invalid Lat/Lon | 
+|---| 
 ```
-Clinic Receiving, Rudolf-Breitscheid-Strasse 6, 06217 Merseburg, Germany
+Invalid Lat: 51.9565 Lon: 7.6346 for address: Berliner Platz 22 (Main Station), 48143 Muenster, Germany
 ```
 

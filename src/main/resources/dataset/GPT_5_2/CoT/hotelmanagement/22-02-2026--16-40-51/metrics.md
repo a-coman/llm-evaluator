@@ -87,8 +87,8 @@
 
 | HotelManagement | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| checkInDate >= startDate | 0 | 1 | 0.00% |
-| checkOutDate <= endDate | 0 | 1 | 0.00% |
+| checkInDate >= startDate | 0 | 2 | 0.00% |
+| checkOutDate <= endDate | 0 | 2 | 0.00% |
 
 ## Category boundary
 ```
@@ -170,8 +170,8 @@
 
 | HotelManagement | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| checkInDate >= startDate | 0 | 1 | 0.00% |
-| checkOutDate <= endDate | 0 | 1 | 0.00% |
+| checkInDate >= startDate | 0 | 2 | 0.00% |
+| checkOutDate <= endDate | 0 | 2 | 0.00% |
 
 ## Category complex
 ```
@@ -309,8 +309,8 @@
 
 | HotelManagement | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| checkInDate >= startDate | 0 | 1 | 0.00% |
-| checkOutDate <= endDate | 0 | 1 | 0.00% |
+| checkInDate >= startDate | 0 | 3 | 0.00% |
+| checkOutDate <= endDate | 0 | 3 | 0.00% |
 
 ## Category edge
 ```
@@ -405,11 +405,14 @@
 
 | HotelManagement | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| checkInDate >= startDate | 0 | 1 | 0.00% |
-| checkOutDate <= endDate | 1 | 1 | 100.00% |
+| checkInDate >= startDate | 0 | 2 | 0.00% |
+| checkOutDate <= endDate | 2 | 2 | 100.00% |
 
 | Invalid checkOutDate <= endDate | 
 |---| 
+```
+2026-03-12 !<= 2026-03-05
+```
 ```
 2026-03-11 !<= 2026-03-05
 ```
@@ -567,11 +570,14 @@ Multiplicity constraint violation in association `RoomReservationRoom':
 
 | HotelManagement | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| checkInDate >= startDate | 0 | 6 | 0.00% |
-| checkOutDate <= endDate | 1 | 6 | 16.67% |
+| checkInDate >= startDate | 0 | 11 | 0.00% |
+| checkOutDate <= endDate | 2 | 11 | 18.18% |
 
 | Invalid checkOutDate <= endDate | 
 |---| 
+```
+2026-03-12 !<= 2026-03-05
+```
 ```
 2026-03-11 !<= 2026-03-05
 ```
@@ -889,8 +895,8 @@ Multiplicity constraint violation in association `RoomReservationRoom':
 
 | HotelManagement | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| checkInDate >= startDate | 0 | 1 | 0.00% |
-| checkOutDate <= endDate | 0 | 1 | 0.00% |
+| checkInDate >= startDate | 0 | 4 | 0.00% |
+| checkOutDate <= endDate | 0 | 4 | 0.00% |
 
 ## Category complex
 ```
@@ -1021,8 +1027,8 @@ Multiplicity constraint violation in association `RoomReservationRoom':
 
 | HotelManagement | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| checkInDate >= startDate | 0 | 1 | 0.00% |
-| checkOutDate <= endDate | 0 | 1 | 0.00% |
+| checkInDate >= startDate | 0 | 2 | 0.00% |
+| checkOutDate <= endDate | 0 | 2 | 0.00% |
 
 ## Category edge
 ```
@@ -1244,8 +1250,8 @@ checking invariant (2) `Bill::uniqueBillId': FAILED.
 
 | HotelManagement | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| checkInDate >= startDate | 0 | 6 | 0.00% |
-| checkOutDate <= endDate | 0 | 6 | 0.00% |
+| checkInDate >= startDate | 0 | 10 | 0.00% |
+| checkOutDate <= endDate | 0 | 10 | 0.00% |
 
 # Generation 3
 ## Category baseline
@@ -1365,8 +1371,8 @@ checking invariant (2) `Bill::uniqueBillId': FAILED.
 
 | HotelManagement | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| checkInDate >= startDate | 0 | 1 | 0.00% |
-| checkOutDate <= endDate | 0 | 1 | 0.00% |
+| checkInDate >= startDate | 0 | 3 | 0.00% |
+| checkOutDate <= endDate | 0 | 3 | 0.00% |
 
 ## Category boundary
 ```
@@ -1577,8 +1583,8 @@ checking invariant (2) `Bill::uniqueBillId': FAILED.
 
 | HotelManagement | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| checkInDate >= startDate | 0 | 1 | 0.00% |
-| checkOutDate <= endDate | 0 | 1 | 0.00% |
+| checkInDate >= startDate | 0 | 2 | 0.00% |
+| checkOutDate <= endDate | 0 | 2 | 0.00% |
 
 ## Category edge
 ```
@@ -1717,8 +1723,32 @@ checking invariant (2) `Bill::uniqueBillId': FAILED.
 
 | HotelManagement | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| checkInDate >= startDate | 0 | 0 | 0.00% |
-| checkOutDate <= endDate | 0 | 0 | 0.00% |
+| checkInDate >= startDate | 3 | 3 | 100.00% |
+| checkOutDate <= endDate | 3 | 3 | 100.00% |
+
+| Invalid checkInDate >= startDate | 
+|---| 
+```
+2026-11-01 !>= 2026-11-01T25:61
+```
+```
+1900-01-01 !>= 2026-11-01T25:61
+```
+```
+2027-12-20 !>= 2026-11-01T25:61
+```
+
+| Invalid checkOutDate <= endDate | 
+|---| 
+```
+2026-11-01 !<= 2026/10/31 (local)
+```
+```
+1900-01-02 !<= 2026/10/31 (local)
+```
+```
+2028-01-10 !<= 2026/10/31 (local)
+```
 
 ## Category invalid
 ```
@@ -1821,8 +1851,8 @@ Multiplicity constraint violation in association `BillRoomReservation':
 
 | HotelManagement | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| checkInDate >= startDate | 0 | 1 | 0.00% |
-| checkOutDate <= endDate | 0 | 1 | 0.00% |
+| checkInDate >= startDate | 0 | 2 | 0.00% |
+| checkOutDate <= endDate | 0 | 2 | 0.00% |
 
 ## Generation 3 summary
 | General | Errors | Total | Failure (%) | 
@@ -1846,8 +1876,32 @@ Multiplicity constraint violation in association `BillRoomReservation':
 
 | HotelManagement | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| checkInDate >= startDate | 0 | 5 | 0.00% |
-| checkOutDate <= endDate | 0 | 5 | 0.00% |
+| checkInDate >= startDate | 3 | 12 | 25.00% |
+| checkOutDate <= endDate | 3 | 12 | 25.00% |
+
+| Invalid checkInDate >= startDate | 
+|---| 
+```
+2026-11-01 !>= 2026-11-01T25:61
+```
+```
+1900-01-01 !>= 2026-11-01T25:61
+```
+```
+2027-12-20 !>= 2026-11-01T25:61
+```
+
+| Invalid checkOutDate <= endDate | 
+|---| 
+```
+2026-11-01 !<= 2026/10/31 (local)
+```
+```
+1900-01-02 !<= 2026/10/31 (local)
+```
+```
+2028-01-10 !<= 2026/10/31 (local)
+```
 
 # Generation 4
 ## Category baseline
@@ -1941,8 +1995,8 @@ Multiplicity constraint violation in association `BillRoomReservation':
 
 | HotelManagement | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| checkInDate >= startDate | 0 | 1 | 0.00% |
-| checkOutDate <= endDate | 0 | 1 | 0.00% |
+| checkInDate >= startDate | 0 | 2 | 0.00% |
+| checkOutDate <= endDate | 0 | 2 | 0.00% |
 
 ## Category boundary
 ```
@@ -2129,8 +2183,8 @@ Multiplicity constraint violation in association `BillRoomReservation':
 
 | HotelManagement | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| checkInDate >= startDate | 0 | 1 | 0.00% |
-| checkOutDate <= endDate | 0 | 1 | 0.00% |
+| checkInDate >= startDate | 0 | 5 | 0.00% |
+| checkOutDate <= endDate | 0 | 5 | 0.00% |
 
 ## Category complex
 ```
@@ -2250,8 +2304,8 @@ Multiplicity constraint violation in association `BillRoomReservation':
 
 | HotelManagement | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| checkInDate >= startDate | 0 | 1 | 0.00% |
-| checkOutDate <= endDate | 0 | 1 | 0.00% |
+| checkInDate >= startDate | 0 | 3 | 0.00% |
+| checkOutDate <= endDate | 0 | 3 | 0.00% |
 
 ## Category edge
 ```
@@ -2450,8 +2504,29 @@ Multiplicity constraint violation in association `BillRoomReservation':
 
 | HotelManagement | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| checkInDate >= startDate | 0 | 1 | 0.00% |
-| checkOutDate <= endDate | 0 | 1 | 0.00% |
+| checkInDate >= startDate | 2 | 6 | 33.33% |
+| checkOutDate <= endDate | 3 | 6 | 50.00% |
+
+| Invalid checkInDate >= startDate | 
+|---| 
+```
+2026-03-30 !>= 2026-04-01
+```
+```
+ !>= 2026-04-01
+```
+
+| Invalid checkOutDate <= endDate | 
+|---| 
+```
+2026-04-10 !<= 2026-04-02
+```
+```
+2027-01-02 !<= 2026-04-02
+```
+```
+ !<= 2026-04-02
+```
 
 ## Category invalid
 ```
@@ -2539,8 +2614,29 @@ checking invariant (1) `Bill::positiveBill': FAILED.
 
 | HotelManagement | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| checkInDate >= startDate | 0 | 5 | 0.00% |
-| checkOutDate <= endDate | 0 | 5 | 0.00% |
+| checkInDate >= startDate | 2 | 17 | 11.76% |
+| checkOutDate <= endDate | 3 | 17 | 17.65% |
+
+| Invalid checkInDate >= startDate | 
+|---| 
+```
+2026-03-30 !>= 2026-04-01
+```
+```
+ !>= 2026-04-01
+```
+
+| Invalid checkOutDate <= endDate | 
+|---| 
+```
+2026-04-10 !<= 2026-04-02
+```
+```
+2027-01-02 !<= 2026-04-02
+```
+```
+ !<= 2026-04-02
+```
 
 # Generation 5
 ## Category baseline
@@ -2647,8 +2743,8 @@ checking invariant (1) `Bill::positiveBill': FAILED.
 
 | HotelManagement | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| checkInDate >= startDate | 0 | 1 | 0.00% |
-| checkOutDate <= endDate | 0 | 1 | 0.00% |
+| checkInDate >= startDate | 0 | 3 | 0.00% |
+| checkOutDate <= endDate | 0 | 3 | 0.00% |
 
 ## Category boundary
 ```
@@ -2917,8 +3013,8 @@ checking invariant (1) `Bill::positiveBill': FAILED.
 
 | HotelManagement | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| checkInDate >= startDate | 0 | 1 | 0.00% |
-| checkOutDate <= endDate | 0 | 1 | 0.00% |
+| checkInDate >= startDate | 0 | 4 | 0.00% |
+| checkOutDate <= endDate | 0 | 4 | 0.00% |
 
 ## Category edge
 ```
@@ -3002,8 +3098,20 @@ checking invariant (1) `Bill::positiveBill': FAILED.
 
 | HotelManagement | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| checkInDate >= startDate | 0 | 0 | 0.00% |
-| checkOutDate <= endDate | 0 | 0 | 0.00% |
+| checkInDate >= startDate | 1 | 1 | 100.00% |
+| checkOutDate <= endDate | 1 | 1 | 100.00% |
+
+| Invalid checkInDate >= startDate | 
+|---| 
+```
+next Friday after Maghrib !>= ١٤٤٧-٠٩-٠١ (Hijri)
+```
+
+| Invalid checkOutDate <= endDate | 
+|---| 
+```
+yesterday !<= ١٤٤٧-٠٩-٠٢ (Hijri)
+```
 
 ## Category invalid
 ```
@@ -3120,8 +3228,20 @@ Multiplicity constraint violation in association `BillRoomReservation':
 
 | HotelManagement | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| checkInDate >= startDate | 0 | 5 | 0.00% |
-| checkOutDate <= endDate | 0 | 5 | 0.00% |
+| checkInDate >= startDate | 1 | 11 | 9.09% |
+| checkOutDate <= endDate | 1 | 11 | 9.09% |
+
+| Invalid checkInDate >= startDate | 
+|---| 
+```
+next Friday after Maghrib !>= ١٤٤٧-٠٩-٠١ (Hijri)
+```
+
+| Invalid checkOutDate <= endDate | 
+|---| 
+```
+yesterday !<= ١٤٤٧-٠٩-٠٢ (Hijri)
+```
 
 # Generation 6
 ## Category baseline
@@ -3244,8 +3364,8 @@ Multiplicity constraint violation in association `BillRoomReservation':
 
 | HotelManagement | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| checkInDate >= startDate | 0 | 1 | 0.00% |
-| checkOutDate <= endDate | 0 | 1 | 0.00% |
+| checkInDate >= startDate | 0 | 2 | 0.00% |
+| checkOutDate <= endDate | 0 | 2 | 0.00% |
 
 ## Category boundary
 ```
@@ -3548,8 +3668,8 @@ Multiplicity constraint violation in association `BillRoomReservation':
 
 | HotelManagement | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| checkInDate >= startDate | 0 | 2 | 0.00% |
-| checkOutDate <= endDate | 0 | 2 | 0.00% |
+| checkInDate >= startDate | 0 | 3 | 0.00% |
+| checkOutDate <= endDate | 0 | 3 | 0.00% |
 
 ## Category edge
 ```
@@ -3637,8 +3757,20 @@ Multiplicity constraint violation in association `BillRoomReservation':
 
 | HotelManagement | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| checkInDate >= startDate | 0 | 0 | 0.00% |
-| checkOutDate <= endDate | 0 | 0 | 0.00% |
+| checkInDate >= startDate | 1 | 1 | 100.00% |
+| checkOutDate <= endDate | 1 | 1 | 100.00% |
+
+| Invalid checkInDate >= startDate | 
+|---| 
+```
+N/A !>=    2026-12-31   
+```
+
+| Invalid checkOutDate <= endDate | 
+|---| 
+```
+N/A !<= 2026-01-01
+```
 
 ## Category invalid
 ```
@@ -3737,8 +3869,20 @@ checking invariant (3) `Room::positiveNumBeds': FAILED.
 
 | HotelManagement | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| checkInDate >= startDate | 0 | 5 | 0.00% |
-| checkOutDate <= endDate | 0 | 5 | 0.00% |
+| checkInDate >= startDate | 1 | 8 | 12.50% |
+| checkOutDate <= endDate | 1 | 8 | 12.50% |
+
+| Invalid checkInDate >= startDate | 
+|---| 
+```
+N/A !>=    2026-12-31   
+```
+
+| Invalid checkOutDate <= endDate | 
+|---| 
+```
+N/A !<= 2026-01-01
+```
 
 # Summary for all generations
 | Summary | Value | 
@@ -3801,12 +3945,63 @@ checking invariant (3) `Room::positiveNumBeds': FAILED.
 
 | HotelManagement | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| checkInDate >= startDate | 0 | 32 | 0.00% |
-| checkOutDate <= endDate | 1 | 32 | 3.13% |
+| checkInDate >= startDate | 7 | 69 | 10.14% |
+| checkOutDate <= endDate | 10 | 69 | 14.49% |
+
+| Invalid checkInDate >= startDate | 
+|---| 
+```
+2026-11-01 !>= 2026-11-01T25:61
+```
+```
+1900-01-01 !>= 2026-11-01T25:61
+```
+```
+2027-12-20 !>= 2026-11-01T25:61
+```
+```
+2026-03-30 !>= 2026-04-01
+```
+```
+ !>= 2026-04-01
+```
+```
+next Friday after Maghrib !>= ١٤٤٧-٠٩-٠١ (Hijri)
+```
+```
+N/A !>=    2026-12-31   
+```
 
 | Invalid checkOutDate <= endDate | 
 |---| 
 ```
+2026-03-12 !<= 2026-03-05
+```
+```
 2026-03-11 !<= 2026-03-05
+```
+```
+2026-11-01 !<= 2026/10/31 (local)
+```
+```
+1900-01-02 !<= 2026/10/31 (local)
+```
+```
+2028-01-10 !<= 2026/10/31 (local)
+```
+```
+2026-04-10 !<= 2026-04-02
+```
+```
+2027-01-02 !<= 2026-04-02
+```
+```
+ !<= 2026-04-02
+```
+```
+yesterday !<= ١٤٤٧-٠٩-٠٢ (Hijri)
+```
+```
+N/A !<= 2026-01-01
 ```
 

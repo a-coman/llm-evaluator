@@ -690,8 +690,8 @@ checking invariant (4) `Shipment::uniqueShipmentId': FAILED.
 
 | PickupNet | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Address | 3 | 3 | 100.00% |
-| Lat/Lon (out of valid addresses) | 0 | 0 | 0.00% |
+| Address | 2 | 3 | 66.67% |
+| Lat/Lon (out of valid addresses) | 0 | 1 | 0.00% |
 | Twitter | 0 | 2 | 0.00% |
 
 | Invalid Addresses | 
@@ -701,9 +701,6 @@ checking invariant (4) `Shipment::uniqueShipmentId': FAILED.
 ```
 ```
 グランフロント大阪 北館 3F（Grand Front Osaka North Building 3F）, 3-1 Ofukachō, Kita-ku, Osaka 530-0011, Japan
-```
-```
-〒600-8216 京都府京都市下京区東塩小路町 901 (Kyoto Station area), Japan
 ```
 
 ## Generation 1 summary
@@ -732,8 +729,8 @@ checking invariant (4) `Shipment::uniqueShipmentId': FAILED.
 
 | PickupNet | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Address | 16 | 29 | 55.17% |
-| Lat/Lon (out of valid addresses) | 0 | 13 | 0.00% |
+| Address | 15 | 29 | 51.72% |
+| Lat/Lon (out of valid addresses) | 0 | 14 | 0.00% |
 | Twitter | 2 | 13 | 15.38% |
 
 | Invalid Addresses | 
@@ -782,9 +779,6 @@ McMurdo Station cargo pad, Ross Island, Antarctica
 ```
 ```
 グランフロント大阪 北館 3F（Grand Front Osaka North Building 3F）, 3-1 Ofukachō, Kita-ku, Osaka 530-0011, Japan
-```
-```
-〒600-8216 京都府京都市下京区東塩小路町 901 (Kyoto Station area), Japan
 ```
 
 | Invalid Twitters | 
@@ -1537,13 +1531,13 @@ Ikeja City Mall, Gate A, Obafemi Awolowo Way, Ikeja, Lagos, Nigeria
 Ikeja City Mall, Loading Bay Gate B (rear entrance), Ikeja, Lagos, Nigeria
 ```
 ```
-Yaba College of Technology, Yaba, Lagos, Nigeria
-```
-```
 Garki Area 11, Yakubu Gowon Crescent, Abuja (FCT), Nigeria
 ```
 ```
 Wuse Market (Gate 3), Wuse Zone 5, Abuja (FCT), Nigeria
+```
+```
+Jabi Lake Mall, Jabi District, Abuja (FCT), Nigeria
 ```
 
 ## Generation 2 summary
@@ -1633,13 +1627,13 @@ Ikeja City Mall, Gate A, Obafemi Awolowo Way, Ikeja, Lagos, Nigeria
 Ikeja City Mall, Loading Bay Gate B (rear entrance), Ikeja, Lagos, Nigeria
 ```
 ```
-Yaba College of Technology, Yaba, Lagos, Nigeria
-```
-```
 Garki Area 11, Yakubu Gowon Crescent, Abuja (FCT), Nigeria
 ```
 ```
 Wuse Market (Gate 3), Wuse Zone 5, Abuja (FCT), Nigeria
+```
+```
+Jabi Lake Mall, Jabi District, Abuja (FCT), Nigeria
 ```
 
 | Invalid Twitters | 
@@ -1758,20 +1752,14 @@ Wuse Market (Gate 3), Wuse Zone 5, Abuja (FCT), Nigeria
 
 | PickupNet | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Address | 3 | 4 | 75.00% |
-| Lat/Lon (out of valid addresses) | 0 | 1 | 0.00% |
+| Address | 1 | 4 | 25.00% |
+| Lat/Lon (out of valid addresses) | 0 | 3 | 0.00% |
 | Twitter | 1 | 3 | 33.33% |
 
 | Invalid Addresses | 
 |---| 
 ```
 Kariobangi North, near the Kenya Power offices, Nairobi, Kenya
-```
-```
-Jomo Kenyatta International Airport (JKIA), Arrivals, Nairobi, Kenya
-```
-```
-Greenhouse Mall, Ngong Road, Nairobi, Kenya
 ```
 
 | Invalid Twitters | 
@@ -2260,8 +2248,8 @@ Longyearbyen Logistics Yard, Svalbard, Norway
 
 | PickupNet | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Address | 6 | 15 | 40.00% |
-| Lat/Lon (out of valid addresses) | 0 | 9 | 0.00% |
+| Address | 8 | 15 | 53.33% |
+| Lat/Lon (out of valid addresses) | 0 | 7 | 0.00% |
 | Twitter | 0 | 5 | 0.00% |
 
 | Invalid Addresses | 
@@ -2270,7 +2258,13 @@ Longyearbyen Logistics Yard, Svalbard, Norway
 Route de l’Ourika, Km 12 (point relais), Marrakech-Safi, Morocco
 ```
 ```
+ساحة جامع الفنا (Jemaa el‑Fna), Marrakech 40000, Morocco
+```
+```
 Gueliz, Avenue Mohammed V (près du café), Marrakech 40000, Morocco
+```
+```
+Paraisópolis (Ponto de Encontro), Vila Andrade, São Paulo - SP, Brazil
 ```
 ```
 Aéroport Marrakech‑Menara (Arrivées / Fret), Marrakech, Morocco
@@ -2573,12 +2567,15 @@ Multiplicity constraint violation in association `AddressContainsGeoLocation':
 
 | PickupNet | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Address | 1 | 5 | 20.00% |
-| Lat/Lon (out of valid addresses) | 0 | 4 | 0.00% |
+| Address | 2 | 5 | 40.00% |
+| Lat/Lon (out of valid addresses) | 0 | 3 | 0.00% |
 | Twitter | 0 | 2 | 0.00% |
 
 | Invalid Addresses | 
 |---| 
+```
+Av. Apoquindo 4900, Las Condes, Santiago, Chile
+```
 ```
 Mercado Central de Santiago, San Pablo 967, Santiago Centro, Chile
 ```
@@ -2610,20 +2607,14 @@ Multiplicity constraint violation in association `AddressContainsGeoLocation':
 
 | PickupNet | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Address | 24 | 40 | 60.00% |
-| Lat/Lon (out of valid addresses) | 0 | 16 | 0.00% |
+| Address | 25 | 40 | 62.50% |
+| Lat/Lon (out of valid addresses) | 0 | 15 | 0.00% |
 | Twitter | 1 | 13 | 7.69% |
 
 | Invalid Addresses | 
 |---| 
 ```
 Kariobangi North, near the Kenya Power offices, Nairobi, Kenya
-```
-```
-Jomo Kenyatta International Airport (JKIA), Arrivals, Nairobi, Kenya
-```
-```
-Greenhouse Mall, Ngong Road, Nairobi, Kenya
 ```
 ```
 Papeete Ferry Terminal, Tahiti, French Polynesia
@@ -2650,7 +2641,13 @@ Longyearbyen Logistics Yard, Svalbard, Norway
 Route de l’Ourika, Km 12 (point relais), Marrakech-Safi, Morocco
 ```
 ```
+ساحة جامع الفنا (Jemaa el‑Fna), Marrakech 40000, Morocco
+```
+```
 Gueliz, Avenue Mohammed V (près du café), Marrakech 40000, Morocco
+```
+```
+Paraisópolis (Ponto de Encontro), Vila Andrade, São Paulo - SP, Brazil
 ```
 ```
 Aéroport Marrakech‑Menara (Arrivées / Fret), Marrakech, Morocco
@@ -2684,6 +2681,9 @@ Kenyatta Market, back service gate, Nairobi, Kenya
 ```
 ```
 Kenyatta Market, main entrance, Nairobi, Kenya
+```
+```
+Av. Apoquindo 4900, Las Condes, Santiago, Chile
 ```
 ```
 Mercado Central de Santiago, San Pablo 967, Santiago Centro, Chile
@@ -3118,13 +3118,13 @@ Ghaziabad New Bus Adda (Service Road), Ghaziabad, Uttar Pradesh 201001, India
 Okhla Phase II – Small Business Cluster, New Delhi 110020, India
 ```
 ```
-Connaught Place (CP), Inner Circle, New Delhi 110001, India
-```
-```
 Gurugram Sector 29 Market, Gurugram, Haryana 122001, India
 ```
 ```
 Noida Sector 18 Metro Exit (Pickup Point), Noida, Uttar Pradesh 201301, India
+```
+```
+Ghazipur Mandi, NH-24, Delhi 110096, India
 ```
 
 ## Category edge
@@ -3445,13 +3445,13 @@ Ghaziabad New Bus Adda (Service Road), Ghaziabad, Uttar Pradesh 201001, India
 Okhla Phase II – Small Business Cluster, New Delhi 110020, India
 ```
 ```
-Connaught Place (CP), Inner Circle, New Delhi 110001, India
-```
-```
 Gurugram Sector 29 Market, Gurugram, Haryana 122001, India
 ```
 ```
 Noida Sector 18 Metro Exit (Pickup Point), Noida, Uttar Pradesh 201301, India
+```
+```
+Ghazipur Mandi, NH-24, Delhi 110096, India
 ```
 ```
 Ridge trail marker “7A”, Sơn Đoòng perimeter staging area, Quảng Bình, Việt Nam
@@ -3585,14 +3585,17 @@ Side door (no signage), Calle de Bolívar, Centro Histórico, Ciudad de México,
 
 | PickupNet | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Address | 1 | 5 | 20.00% |
-| Lat/Lon (out of valid addresses) | 0 | 4 | 0.00% |
+| Address | 2 | 5 | 40.00% |
+| Lat/Lon (out of valid addresses) | 0 | 3 | 0.00% |
 | Twitter | 0 | 2 | 0.00% |
 
 | Invalid Addresses | 
 |---| 
 ```
 Auckland Airport (International Arrivals), Ray Emery Dr, Auckland 2022, New Zealand
+```
+```
+K Road Bookshop, 172 Karangahape Rd, Auckland 1010, New Zealand
 ```
 
 ## Category boundary
@@ -3731,11 +3734,14 @@ Auckland Airport (International Arrivals), Ray Emery Dr, Auckland 2022, New Zeal
 | PickupNet | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Address | 4 | 6 | 66.67% |
-| Lat/Lon (out of valid addresses) | 1 | 2 | 50.00% |
+| Lat/Lon (out of valid addresses) | 0 | 2 | 0.00% |
 | Twitter | 1 | 2 | 50.00% |
 
 | Invalid Addresses | 
 |---| 
+```
+Antarctic field depot waypoint (near the pole)
+```
 ```
 
 ```
@@ -3744,15 +3750,6 @@ Arctic ice camp waypoint (near the pole)
 ```
 ```
 Kiritimati (Christmas Island) cargo pier, Kiribati
-```
-```
-Howrah Station parcel counter, Kolkata, India
-```
-
-| Invalid Lat/Lon | 
-|---| 
-```
-Invalid Lat: -89.9999 Lon: -45.0 for address: Antarctic field depot waypoint (near the pole)
 ```
 
 | Invalid Twitters | 
@@ -4037,8 +4034,8 @@ Invalid Lat: -89.9999 Lon: -45.0 for address: Antarctic field depot waypoint (ne
 
 | PickupNet | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Address | 12 | 14 | 85.71% |
-| Lat/Lon (out of valid addresses) | 0 | 2 | 0.00% |
+| Address | 11 | 14 | 78.57% |
+| Lat/Lon (out of valid addresses) | 0 | 3 | 0.00% |
 | Twitter | 1 | 7 | 14.29% |
 
 | Invalid Addresses | 
@@ -4063,9 +4060,6 @@ Britomart Transport Centre, 8-10 Queen St, Auckland 1010, New Zealand
 ```
 ```
 구로디지털단지역 (Guro Digital Complex), 구로구, 서울, South Korea
-```
-```
-롯데월드타워 물류출입구 (Lotte World Tower Receiving), 300 Olympic-ro, 송파구, 서울
 ```
 ```
 코엑스 (COEX Mall Delivery Bay), 강남구, 서울, South Korea
@@ -4457,13 +4451,19 @@ Multiplicity constraint violation in association `StationContainsCustomer':
 | PickupNet | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Address | 30 | 40 | 75.00% |
-| Lat/Lon (out of valid addresses) | 1 | 10 | 10.00% |
+| Lat/Lon (out of valid addresses) | 0 | 10 | 0.00% |
 | Twitter | 2 | 15 | 13.33% |
 
 | Invalid Addresses | 
 |---| 
 ```
 Auckland Airport (International Arrivals), Ray Emery Dr, Auckland 2022, New Zealand
+```
+```
+K Road Bookshop, 172 Karangahape Rd, Auckland 1010, New Zealand
+```
+```
+Antarctic field depot waypoint (near the pole)
 ```
 ```
 
@@ -4473,9 +4473,6 @@ Arctic ice camp waypoint (near the pole)
 ```
 ```
 Kiritimati (Christmas Island) cargo pier, Kiribati
-```
-```
-Howrah Station parcel counter, Kolkata, India
 ```
 ```
 Devonport Ferry Terminal, Queens Parade, Devonport, Auckland 0624, New Zealand
@@ -4497,9 +4494,6 @@ Britomart Transport Centre, 8-10 Queen St, Auckland 1010, New Zealand
 ```
 ```
 구로디지털단지역 (Guro Digital Complex), 구로구, 서울, South Korea
-```
-```
-롯데월드타워 물류출입구 (Lotte World Tower Receiving), 300 Olympic-ro, 송파구, 서울
 ```
 ```
 코엑스 (COEX Mall Delivery Bay), 강남구, 서울, South Korea
@@ -4551,12 +4545,6 @@ AIIMS Main Gate, Sri Aurobindo Marg, New Delhi 110029, India
 ```
 ```
 Connaught Place, Inner Circle, Gate near Rajiv Chowk Metro Exit 6, New Delhi 110001, India
-```
-
-| Invalid Lat/Lon | 
-|---| 
-```
-Invalid Lat: -89.9999 Lon: -45.0 for address: Antarctic field depot waypoint (near the pole)
 ```
 
 | Invalid Twitters | 
@@ -4723,8 +4711,8 @@ Invalid Lat: -89.9999 Lon: -45.0 for address: Antarctic field depot waypoint (ne
 
 | PickupNet | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Address | 4 | 7 | 57.14% |
-| Lat/Lon (out of valid addresses) | 0 | 3 | 0.00% |
+| Address | 3 | 7 | 42.86% |
+| Lat/Lon (out of valid addresses) | 0 | 4 | 0.00% |
 | Twitter | 1 | 3 | 33.33% |
 
 | Invalid Addresses | 
@@ -4733,13 +4721,10 @@ Invalid Lat: -89.9999 Lon: -45.0 for address: Antarctic field depot waypoint (ne
 JAFZA Gate 5, Warehouse Cluster J, Dubai, UAE
 ```
 ```
-Al Fahidi Historical Neighbourhood, Bur Dubai, UAE
-```
-```
-Dubai Marina, The Walk (JBR), Dubai, UAE
-```
-```
 Terminal Terrestre de Cusco, Av. Industrial, Cusco, Perú
+```
+```
+Mall of the Emirates, Sheikh Zayed Rd, Dubai, UAE
 ```
 
 | Invalid Twitters | 
@@ -5131,8 +5116,8 @@ Remote waypoint on the 180th meridian (pickup marker)
 
 | PickupNet | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Address | 11 | 12 | 91.67% |
-| Lat/Lon (out of valid addresses) | 0 | 1 | 0.00% |
+| Address | 10 | 12 | 83.33% |
+| Lat/Lon (out of valid addresses) | 0 | 2 | 0.00% |
 | Twitter | 1 | 4 | 25.00% |
 
 | Invalid Addresses | 
@@ -5148,9 +5133,6 @@ Downtown Dubai – Souk Al Bahar Service Entrance, Dubai, UAE
 ```
 ```
 Dubai Silicon Oasis – Tech Park Delivery Point, Dubai, UAE
-```
-```
-Kimironko Market (Amasoko ya Kimironko), Kigali, Rwanda
 ```
 ```
 مطار دبي الدولي DXB – Cargo Village, Dubai, UAE
@@ -5326,8 +5308,8 @@ Nyabugogo Bus Terminal – Parcel Point, Kigali, Rwanda
 
 | PickupNet | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Address | 5 | 6 | 83.33% |
-| Lat/Lon (out of valid addresses) | 0 | 1 | 0.00% |
+| Address | 6 | 6 | 100.00% |
+| Lat/Lon (out of valid addresses) | 0 | 0 | 0.00% |
 | Twitter | 0 | 4 | 0.00% |
 
 | Invalid Addresses | 
@@ -5337,6 +5319,9 @@ Cargo cage “K-17”, Keleti pályaudvar service tunnel, Budapest, Hungary
 ```
 ```
 〒100-0005 東京都千代田区丸の内1丁目 地下搬入口 (地下B2), Japan
+```
+```
+“Bibliobus” stop, Place de la République, 75011 Paris, France
 ```
 ```
 PO Box 000, General Delivery counter, Stanley, Falkland Islands
@@ -5494,8 +5479,8 @@ Multiplicity constraint violation in association `ShipmentContainsPickUpAddress'
 
 | PickupNet | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Address | 26 | 35 | 74.29% |
-| Lat/Lon (out of valid addresses) | 0 | 9 | 0.00% |
+| Address | 25 | 35 | 71.43% |
+| Lat/Lon (out of valid addresses) | 0 | 10 | 0.00% |
 | Twitter | 4 | 16 | 25.00% |
 
 | Invalid Addresses | 
@@ -5504,13 +5489,10 @@ Multiplicity constraint violation in association `ShipmentContainsPickUpAddress'
 JAFZA Gate 5, Warehouse Cluster J, Dubai, UAE
 ```
 ```
-Al Fahidi Historical Neighbourhood, Bur Dubai, UAE
-```
-```
-Dubai Marina, The Walk (JBR), Dubai, UAE
-```
-```
 Terminal Terrestre de Cusco, Av. Industrial, Cusco, Perú
+```
+```
+Mall of the Emirates, Sheikh Zayed Rd, Dubai, UAE
 ```
 ```
 Iqaluit cargo shed, Nunavut, Canada
@@ -5537,9 +5519,6 @@ Downtown Dubai – Souk Al Bahar Service Entrance, Dubai, UAE
 Dubai Silicon Oasis – Tech Park Delivery Point, Dubai, UAE
 ```
 ```
-Kimironko Market (Amasoko ya Kimironko), Kigali, Rwanda
-```
-```
 مطار دبي الدولي DXB – Cargo Village, Dubai, UAE
 ```
 ```
@@ -5562,6 +5541,9 @@ Cargo cage “K-17”, Keleti pályaudvar service tunnel, Budapest, Hungary
 ```
 ```
 〒100-0005 東京都千代田区丸の内1丁目 地下搬入口 (地下B2), Japan
+```
+```
+“Bibliobus” stop, Place de la République, 75011 Paris, France
 ```
 ```
 PO Box 000, General Delivery counter, Stanley, Falkland Islands
@@ -5681,8 +5663,8 @@ checking invariant (2) `Driver::uniqueDriverId': FAILED.
 
 | PickupNet | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Address | 134 | 199 | 67.34% |
-| Lat/Lon (out of valid addresses) | 1 | 65 | 1.54% |
+| Address | 133 | 199 | 66.83% |
+| Lat/Lon (out of valid addresses) | 0 | 66 | 0.00% |
 | Twitter | 11 | 79 | 13.92% |
 
 | Invalid Addresses | 
@@ -5731,9 +5713,6 @@ McMurdo Station cargo pad, Ross Island, Antarctica
 ```
 ```
 グランフロント大阪 北館 3F（Grand Front Osaka North Building 3F）, 3-1 Ofukachō, Kita-ku, Osaka 530-0011, Japan
-```
-```
-〒600-8216 京都府京都市下京区東塩小路町 901 (Kyoto Station area), Japan
 ```
 ```
 Null Island buoy area, Gulf of Guinea (0°N 0°E)
@@ -5796,22 +5775,16 @@ Ikeja City Mall, Gate A, Obafemi Awolowo Way, Ikeja, Lagos, Nigeria
 Ikeja City Mall, Loading Bay Gate B (rear entrance), Ikeja, Lagos, Nigeria
 ```
 ```
-Yaba College of Technology, Yaba, Lagos, Nigeria
-```
-```
 Garki Area 11, Yakubu Gowon Crescent, Abuja (FCT), Nigeria
 ```
 ```
 Wuse Market (Gate 3), Wuse Zone 5, Abuja (FCT), Nigeria
 ```
 ```
+Jabi Lake Mall, Jabi District, Abuja (FCT), Nigeria
+```
+```
 Kariobangi North, near the Kenya Power offices, Nairobi, Kenya
-```
-```
-Jomo Kenyatta International Airport (JKIA), Arrivals, Nairobi, Kenya
-```
-```
-Greenhouse Mall, Ngong Road, Nairobi, Kenya
 ```
 ```
 Papeete Ferry Terminal, Tahiti, French Polynesia
@@ -5838,7 +5811,13 @@ Longyearbyen Logistics Yard, Svalbard, Norway
 Route de l’Ourika, Km 12 (point relais), Marrakech-Safi, Morocco
 ```
 ```
+ساحة جامع الفنا (Jemaa el‑Fna), Marrakech 40000, Morocco
+```
+```
 Gueliz, Avenue Mohammed V (près du café), Marrakech 40000, Morocco
+```
+```
+Paraisópolis (Ponto de Encontro), Vila Andrade, São Paulo - SP, Brazil
 ```
 ```
 Aéroport Marrakech‑Menara (Arrivées / Fret), Marrakech, Morocco
@@ -5874,6 +5853,9 @@ Kenyatta Market, back service gate, Nairobi, Kenya
 Kenyatta Market, main entrance, Nairobi, Kenya
 ```
 ```
+Av. Apoquindo 4900, Las Condes, Santiago, Chile
+```
+```
 Mercado Central de Santiago, San Pablo 967, Santiago Centro, Chile
 ```
 ```
@@ -5901,13 +5883,13 @@ Ghaziabad New Bus Adda (Service Road), Ghaziabad, Uttar Pradesh 201001, India
 Okhla Phase II – Small Business Cluster, New Delhi 110020, India
 ```
 ```
-Connaught Place (CP), Inner Circle, New Delhi 110001, India
-```
-```
 Gurugram Sector 29 Market, Gurugram, Haryana 122001, India
 ```
 ```
 Noida Sector 18 Metro Exit (Pickup Point), Noida, Uttar Pradesh 201301, India
+```
+```
+Ghazipur Mandi, NH-24, Delhi 110096, India
 ```
 ```
 Ridge trail marker “7A”, Sơn Đoòng perimeter staging area, Quảng Bình, Việt Nam
@@ -5925,6 +5907,12 @@ Side door (no signage), Calle de Bolívar, Centro Histórico, Ciudad de México,
 Auckland Airport (International Arrivals), Ray Emery Dr, Auckland 2022, New Zealand
 ```
 ```
+K Road Bookshop, 172 Karangahape Rd, Auckland 1010, New Zealand
+```
+```
+Antarctic field depot waypoint (near the pole)
+```
+```
 
 ```
 ```
@@ -5932,9 +5920,6 @@ Arctic ice camp waypoint (near the pole)
 ```
 ```
 Kiritimati (Christmas Island) cargo pier, Kiribati
-```
-```
-Howrah Station parcel counter, Kolkata, India
 ```
 ```
 Devonport Ferry Terminal, Queens Parade, Devonport, Auckland 0624, New Zealand
@@ -5956,9 +5941,6 @@ Britomart Transport Centre, 8-10 Queen St, Auckland 1010, New Zealand
 ```
 ```
 구로디지털단지역 (Guro Digital Complex), 구로구, 서울, South Korea
-```
-```
-롯데월드타워 물류출입구 (Lotte World Tower Receiving), 300 Olympic-ro, 송파구, 서울
 ```
 ```
 코엑스 (COEX Mall Delivery Bay), 강남구, 서울, South Korea
@@ -6015,13 +5997,10 @@ Connaught Place, Inner Circle, Gate near Rajiv Chowk Metro Exit 6, New Delhi 110
 JAFZA Gate 5, Warehouse Cluster J, Dubai, UAE
 ```
 ```
-Al Fahidi Historical Neighbourhood, Bur Dubai, UAE
-```
-```
-Dubai Marina, The Walk (JBR), Dubai, UAE
-```
-```
 Terminal Terrestre de Cusco, Av. Industrial, Cusco, Perú
+```
+```
+Mall of the Emirates, Sheikh Zayed Rd, Dubai, UAE
 ```
 ```
 Iqaluit cargo shed, Nunavut, Canada
@@ -6048,9 +6027,6 @@ Downtown Dubai – Souk Al Bahar Service Entrance, Dubai, UAE
 Dubai Silicon Oasis – Tech Park Delivery Point, Dubai, UAE
 ```
 ```
-Kimironko Market (Amasoko ya Kimironko), Kigali, Rwanda
-```
-```
 مطار دبي الدولي DXB – Cargo Village, Dubai, UAE
 ```
 ```
@@ -6075,6 +6051,9 @@ Cargo cage “K-17”, Keleti pályaudvar service tunnel, Budapest, Hungary
 〒100-0005 東京都千代田区丸の内1丁目 地下搬入口 (地下B2), Japan
 ```
 ```
+“Bibliobus” stop, Place de la République, 75011 Paris, France
+```
+```
 PO Box 000, General Delivery counter, Stanley, Falkland Islands
 ```
 ```
@@ -6088,12 +6067,6 @@ Entrepôt Marchand, 8 Rue du Parc des Vergers, 94310 Orly, France
 ```
 ```
 Paris (zone de livraison à confirmer par le destinataire)
-```
-
-| Invalid Lat/Lon | 
-|---| 
-```
-Invalid Lat: -89.9999 Lon: -45.0 for address: Antarctic field depot waypoint (near the pole)
 ```
 
 | Invalid Twitters | 

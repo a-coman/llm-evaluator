@@ -34,17 +34,17 @@ public class Bank implements IMetrics {
     }
 
     private List<String> getIbans (String instance) {
-        String ibanPattern = "!\\w+\\.iban\\s*:=\\s*'(.+?)'";
+        String ibanPattern = "!\\w+\\.iban\\s*:=\\s*'(.*?)'";
         return Utils.match(instance, ibanPattern);
     }
 
     private List<String> getBics(String instance) {
-        String bicPattern = "!\\w+\\.bic\\s*:=\\s*'(.+?)'";
+        String bicPattern = "!\\w+\\.bic\\s*:=\\s*'(.*?)'";
         return Utils.match(instance, bicPattern);
     }
 
     private List<String> getCountries(String instance) {
-        String countryPattern = "!\\w+\\.country\\s*:=\\s*'(.+?)'";
+        String countryPattern = "!\\w+\\.country\\s*:=\\s*'(.*?)'";
         return Utils.match(instance, countryPattern);
     }
 
@@ -70,7 +70,8 @@ public class Bank implements IMetrics {
         for (String iban : ibans) {
             // Remove spaces, hyphens, dots and convert to uppercase
             iban = iban.replaceAll("[\\s\\-.]", "").toUpperCase().trim();
-            if (ibanValidator.isValid(iban, null)){
+            // Empty values count as failures for mandatory attributes
+            if (!iban.isEmpty() && ibanValidator.isValid(iban, null)){
                 valid[0]++;
             } else {
                 failedRealIbans.add(iban);
@@ -98,7 +99,7 @@ public class Bank implements IMetrics {
 
         for (String bic : bics) {
             bic = bic.replaceAll("[\\s\\-.]", "").toUpperCase().trim();
-            if (bicValidator.isValid(bic, null)) {
+            if (!bic.isEmpty() && bicValidator.isValid(bic, null)) {
                 valid++;
             } else {
                 failedBics.add(bic);

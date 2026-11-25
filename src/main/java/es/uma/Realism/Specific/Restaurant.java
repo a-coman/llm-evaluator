@@ -25,8 +25,8 @@ public class Restaurant implements IMetrics {
     @Override
     public void calculate(String diagramPath, String instancePath) {
         String instance = Utils.readFile(instancePath);
-        ArrayList<String> homePhones = Utils.match(instance, "!\\s*\\w+\\s*\\.\\s*phoneNumber\\s*:=\\s*'\\s*([^']+)\\s*'");
-        ArrayList<String> dates = Utils.match(instance, "!\\s*\\w+\\s*\\.\\s*(?:dateOfBirth|date)\\s*:=\\s*Date\\s*\\(\\s*'([^']+)'");
+        ArrayList<String> homePhones = Utils.match(instance, "!\\s*\\w+\\s*\\.\\s*phoneNumber\\s*:=\\s*'\\s*([^']*)\\s*'");
+        ArrayList<String> dates = Utils.match(instance, "!\\s*\\w+\\s*\\.\\s*(?:dateOfBirth|date)\\s*:=\\s*Date\\s*\\(\\s*'([^']*)'");
 
         System.out.println("Home Phones: " + homePhones);
         System.out.println("Dates: " + dates);

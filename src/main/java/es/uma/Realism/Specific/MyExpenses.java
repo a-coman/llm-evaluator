@@ -23,7 +23,7 @@ public class MyExpenses implements IMetrics {
     @Override
     public void calculate(String diagramPath, String instancePath) {
         String instance = Utils.readFile(instancePath);
-        String datePattern = "!\\s*(\\w+)\\s*\\.\\s*(startDate|endDate)\\s*:=\\s*Date\\('([^']+)'\\)";
+        String datePattern = "!\\s*(\\w+)\\s*\\.\\s*(startDate|endDate)\\s*:=\\s*Date\\('([^']*)'\\)";
         Map<String, Map<String, String>> dates = Utilities.getMap(instance, datePattern);
 
         System.out.println(dates);
@@ -39,12 +39,9 @@ public class MyExpenses implements IMetrics {
             LocalDate endDate = Utilities.parseDate(endDateStr);
             LocalDate startDate = Utilities.parseDate(startDateStr);
 
-            if (startDate == null || endDate == null) {
-                return;
-            }
-
             totalDates++;
-            if (endDate.compareTo(startDate) >= 0) {
+            // Empty or unreadable dates count as failures
+            if (startDate != null && endDate != null && endDate.compareTo(startDate) >= 0) {
                 validDates++;
             } else {
                 invalidDates.add("End date: " + endDate + " is before start date: " + startDate);

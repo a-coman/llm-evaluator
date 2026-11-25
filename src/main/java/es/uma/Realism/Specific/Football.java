@@ -21,7 +21,7 @@ public class Football implements IMetrics {
     @Override
     public void calculate(String diagramPath, String instancePath) {
         String instance = Utils.readFile(instancePath);
-        ArrayList<String> dates = Utils.match(instance, "!\\s*\\w+\\s*\\.\\s*(?:date|startDate|endDate)\\s*:=\\s*'([^']+)'");
+        ArrayList<String> dates = Utils.match(instance, "!\\s*\\w+\\s*\\.\\s*(?:date|startDate|endDate)\\s*:=\\s*'([^']*)'");
         
         dates.forEach( dateStr -> {
             totalDates++;

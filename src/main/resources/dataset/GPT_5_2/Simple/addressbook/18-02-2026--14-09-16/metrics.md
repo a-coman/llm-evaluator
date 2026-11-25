@@ -191,19 +191,7 @@
 | Phones | 0 | 7 | 0.00% |
 | Websites | 0 | 7 | 0.00% |
 | Emails | 0 | 7 | 0.00% |
-| Addresses | 3 | 8 | 37.50% |
-
-| Invalid Addresses | 
-|---| 
-```
-Bedford Ave, 410, Brooklyn
-```
-```
-Grove St, 98, Jersey City
-```
-```
-Sherman Ave, 55, Evanston
-```
+| Addresses | 0 | 8 | 0.00% |
 
 # Generation 2
 ```
@@ -409,15 +397,12 @@ Sherman Ave, 55, Evanston
 | Phones | 0 | 8 | 0.00% |
 | Websites | 0 | 8 | 0.00% |
 | Emails | 0 | 8 | 0.00% |
-| Addresses | 2 | 8 | 25.00% |
+| Addresses | 1 | 8 | 12.50% |
 
 | Invalid Addresses | 
 |---| 
 ```
-NE 76th St, 1445, Redmond
-```
-```
-Alaskan Way, 91, Seattle
+Baker St, 221B, London
 ```
 
 # Generation 3
@@ -565,21 +550,9 @@ Alaskan Way, 91, Seattle
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 6 | 0.00% |
-| Websites | 1 | 6 | 16.67% |
+| Websites | 0 | 5 | 0.00% |
 | Emails | 0 | 6 | 0.00% |
-| Addresses | 1 | 4 | 25.00% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
-
-| Invalid Addresses | 
-|---| 
-```
-Austin Pkwy, 742, Sugar Land
-```
+| Addresses | 0 | 4 | 0.00% |
 
 # Generation 4
 ```
@@ -768,18 +741,9 @@ Austin Pkwy, 742, Sugar Land
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 7 | 0.00% |
-| Websites | 2 | 7 | 28.57% |
+| Websites | 0 | 5 | 0.00% |
 | Emails | 0 | 7 | 0.00% |
-| Addresses | 4 | 6 | 66.67% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
-```
-
-```
+| Addresses | 3 | 6 | 50.00% |
 
 | Invalid Addresses | 
 |---| 
@@ -791,9 +755,6 @@ Dormitory Rd, 8B, Cambridge
 ```
 ```
 Science Way, 42-318, Cambridge
-```
-```
-College Ave, 1, Cambridge
 ```
 
 # Generation 5
@@ -1015,33 +976,12 @@ College Ave, 1, Cambridge
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 8 | 0.00% |
-| Websites | 5 | 8 | 62.50% |
+| Websites | 0 | 3 | 0.00% |
 | Emails | 0 | 8 | 0.00% |
-| Addresses | 2 | 6 | 33.33% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
+| Addresses | 1 | 6 | 16.67% |
 
 | Invalid Addresses | 
 |---| 
-```
-Almaden Blvd, 780, San Jose
-```
 ```
 Broadway, 1440, Oakland
 ```
@@ -1247,35 +1187,14 @@ Broadway, 1440, Oakland
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 8 | 0.00% |
-| Websites | 3 | 8 | 37.50% |
+| Websites | 0 | 5 | 0.00% |
 | Emails | 0 | 8 | 0.00% |
-| Addresses | 4 | 5 | 80.00% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
-```
-
-```
-```
-
-```
+| Addresses | 1 | 5 | 20.00% |
 
 | Invalid Addresses | 
 |---| 
 ```
-Sunset Blvd, 910, Los Angeles
-```
-```
-Washington Blvd, 3850, Culver City
-```
-```
 Santa Monica Blvd, 777, West Hollywood
-```
-```
-Figueroa St, 500, Los Angeles
 ```
 
 # Generation 7
@@ -1458,21 +1377,9 @@ Figueroa St, 500, Los Angeles
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 7 | 0.00% |
-| Websites | 3 | 7 | 42.86% |
+| Websites | 0 | 4 | 0.00% |
 | Emails | 0 | 7 | 0.00% |
 | Addresses | 2 | 6 | 33.33% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
-```
-
-```
-```
-
-```
 
 | Invalid Addresses | 
 |---| 
@@ -1673,27 +1580,12 @@ W 23rd St, 145-Suite 6A, New York
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 6 | 0.00% |
-| Websites | 3 | 6 | 50.00% |
+| Websites | 0 | 3 | 0.00% |
 | Emails | 0 | 6 | 0.00% |
-| Addresses | 2 | 7 | 28.57% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
-```
-
-```
-```
-
-```
+| Addresses | 1 | 7 | 14.29% |
 
 | Invalid Addresses | 
 |---| 
-```
-Junipero Serra Blvd, 140, Daly City
-```
 ```
 Embarcadero, 12, San Francisco
 ```
@@ -1884,32 +1776,14 @@ Embarcadero, 12, San Francisco
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 7 | 0.00% |
-| Websites | 4 | 7 | 57.14% |
+| Websites | 0 | 3 | 0.00% |
 | Emails | 0 | 7 | 0.00% |
-| Addresses | 4 | 5 | 80.00% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
+| Addresses | 3 | 5 | 60.00% |
 
 | Invalid Addresses | 
 |---| 
 ```
 E Flamingo Rd, 300, Las Vegas
-```
-```
-Spring Mountain Rd, 1650, Las Vegas
 ```
 ```
 Green Valley Pkwy, 720, Henderson
@@ -2085,32 +1959,14 @@ W Sunset Rd, 980, Las Vegas
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 6 | 0.00% |
-| Websites | 3 | 6 | 50.00% |
+| Websites | 0 | 3 | 0.00% |
 | Emails | 0 | 6 | 0.00% |
-| Addresses | 3 | 4 | 75.00% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
-```
-
-```
-```
-
-```
+| Addresses | 1 | 4 | 25.00% |
 
 | Invalid Addresses | 
 |---| 
 ```
 Industrial Blvd, 75, South Salt Lake
-```
-```
-Speer Blvd, 1550, Denver
-```
-```
-Main St, 400, Salt Lake City
 ```
 
 # Generation 11
@@ -2283,21 +2139,9 @@ Main St, 400, Salt Lake City
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 7 | 0.00% |
-| Websites | 3 | 7 | 42.86% |
+| Websites | 0 | 4 | 0.00% |
 | Emails | 0 | 7 | 0.00% |
 | Addresses | 0 | 4 | 0.00% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
-```
-
-```
-```
-
-```
 
 # Generation 12
 ```
@@ -2479,33 +2323,12 @@ Main St, 400, Salt Lake City
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 6 | 0.00% |
-| Websites | 3 | 6 | 50.00% |
+| Websites | 0 | 3 | 0.00% |
 | Emails | 0 | 6 | 0.00% |
-| Addresses | 4 | 5 | 80.00% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
-```
-
-```
-```
-
-```
+| Addresses | 1 | 5 | 20.00% |
 
 | Invalid Addresses | 
 |---| 
-```
-Riverside Ave, 120, Spokane
-```
-```
-Sprague Ave, 4450, Spokane
-```
-```
-E Mission Ave, 930, Spokane Valley
-```
 ```
 NE 20th St, 1110, Bellevue
 ```
@@ -2709,36 +2532,9 @@ NE 20th St, 1110, Bellevue
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 8 | 0.00% |
-| Websites | 5 | 8 | 62.50% |
+| Websites | 0 | 3 | 0.00% |
 | Emails | 0 | 8 | 0.00% |
-| Addresses | 2 | 5 | 40.00% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-
-| Invalid Addresses | 
-|---| 
-```
-SW Canyon Rd, 13600, Beaverton
-```
-```
-SW 72nd Ave, 9150, Tigard
-```
+| Addresses | 0 | 5 | 0.00% |
 
 # Generation 14
 ```
@@ -2975,38 +2771,14 @@ SW 72nd Ave, 9150, Tigard
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 11 | 0.00% |
-| Websites | 6 | 11 | 54.55% |
+| Websites | 0 | 5 | 0.00% |
 | Emails | 0 | 11 | 0.00% |
-| Addresses | 2 | 7 | 28.57% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
+| Addresses | 1 | 7 | 14.29% |
 
 | Invalid Addresses | 
 |---| 
 ```
-Larimer St, 144, Denver
-```
-```
-W Alameda Pkwy, 2555, Lakewood
+E Colfax Ave, 1890, Aurora
 ```
 
 # Generation 15
@@ -3174,20 +2946,14 @@ W Alameda Pkwy, 2555, Lakewood
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 5 | 0.00% |
-| Websites | 3 | 5 | 60.00% |
+| Websites | 0 | 2 | 0.00% |
 | Emails | 0 | 5 | 0.00% |
-| Addresses | 0 | 6 | 0.00% |
+| Addresses | 1 | 6 | 16.67% |
 
-| Invalid Websites | 
+| Invalid Addresses | 
 |---| 
 ```
-
-```
-```
-
-```
-```
-
+Broadway, 310, Arlington
 ```
 
 # Generation 16
@@ -3333,18 +3099,9 @@ W Alameda Pkwy, 2555, Lakewood
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 5 | 0.00% |
-| Websites | 2 | 5 | 40.00% |
+| Websites | 0 | 3 | 0.00% |
 | Emails | 0 | 5 | 0.00% |
-| Addresses | 5 | 5 | 100.00% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
-```
-
-```
+| Addresses | 3 | 5 | 60.00% |
 
 | Invalid Addresses | 
 |---| 
@@ -3352,13 +3109,7 @@ W Alameda Pkwy, 2555, Lakewood
 Port Blvd, 12, Savannah
 ```
 ```
-River St, 410, Savannah
-```
-```
 Bay St, 88, Jacksonville
-```
-```
-Blue Moon Xing, 27, Pooler
 ```
 ```
 County Rd 216, 1500, Palatka
@@ -3537,29 +3288,14 @@ County Rd 216, 1500, Palatka
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 6 | 0.00% |
-| Websites | 3 | 6 | 50.00% |
+| Websites | 0 | 3 | 0.00% |
 | Emails | 0 | 6 | 0.00% |
-| Addresses | 2 | 5 | 40.00% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
-```
-
-```
-```
-
-```
+| Addresses | 1 | 5 | 20.00% |
 
 | Invalid Addresses | 
 |---| 
 ```
 P.O. Box, 2041, Washington
-```
-```
-Wilson Blvd, 3100, Arlington
 ```
 
 # Generation 18
@@ -3738,33 +3474,9 @@ Wilson Blvd, 3100, Arlington
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 6 | 0.00% |
-| Websites | 2 | 6 | 33.33% |
+| Websites | 0 | 4 | 0.00% |
 | Emails | 0 | 6 | 0.00% |
-| Addresses | 4 | 6 | 66.67% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
-```
-
-```
-
-| Invalid Addresses | 
-|---| 
-```
-Olive Ave, 275, Burbank
-```
-```
-Sunset Blvd, 5050, Los Angeles
-```
-```
-Brand Blvd, 225, Glendale
-```
-```
-Lankershim Blvd, 10620, North Hollywood
-```
+| Addresses | 0 | 6 | 0.00% |
 
 # Generation 19
 ```
@@ -3903,15 +3615,9 @@ Lankershim Blvd, 10620, North Hollywood
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 4 | 0.00% |
-| Websites | 1 | 4 | 25.00% |
+| Websites | 0 | 3 | 0.00% |
 | Emails | 0 | 4 | 0.00% |
-| Addresses | 3 | 5 | 60.00% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
+| Addresses | 2 | 5 | 40.00% |
 
 | Invalid Addresses | 
 |---| 
@@ -3920,9 +3626,6 @@ Cargo Rd, 7, Miami
 ```
 ```
 Terminal Pkwy, 1, Miami
-```
-```
-Aviation Dr, 12, Miami
 ```
 
 # Generation 20
@@ -4087,27 +3790,9 @@ Aviation Dr, 12, Miami
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 6 | 0.00% |
-| Websites | 3 | 6 | 50.00% |
+| Websites | 0 | 3 | 0.00% |
 | Emails | 0 | 6 | 0.00% |
-| Addresses | 1 | 4 | 25.00% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
-```
-
-```
-```
-
-```
-
-| Invalid Addresses | 
-|---| 
-```
-Bloor St W, 250-2B, Toronto
-```
+| Addresses | 0 | 4 | 0.00% |
 
 # Generation 21
 ```
@@ -4285,30 +3970,9 @@ Bloor St W, 250-2B, Toronto
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 7 | 0.00% |
-| Websites | 3 | 7 | 42.86% |
+| Websites | 0 | 4 | 0.00% |
 | Emails | 0 | 7 | 0.00% |
-| Addresses | 2 | 5 | 40.00% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
-```
-
-```
-```
-
-```
-
-| Invalid Addresses | 
-|---| 
-```
-Canal St, 210, Chicago
-```
-```
-Montgomery St, 580-14F, San Francisco
-```
+| Addresses | 0 | 5 | 0.00% |
 
 # Generation 22
 ```
@@ -4479,41 +4143,14 @@ Montgomery St, 580-14F, San Francisco
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 7 | 0.00% |
-| Websites | 4 | 7 | 57.14% |
+| Websites | 0 | 3 | 0.00% |
 | Emails | 0 | 7 | 0.00% |
-| Addresses | 5 | 9 | 55.56% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
+| Addresses | 1 | 9 | 11.11% |
 
 | Invalid Addresses | 
 |---| 
 ```
 P.O. Box, 6021, San Antonio
-```
-```
-E Houston St, 315, San Antonio
-```
-```
-Irving Blvd, 800, Dallas
-```
-```
-Broadway, 920, San Antonio
-```
-```
-University Blvd, 75, Dallas
 ```
 
 # Generation 23
@@ -4690,30 +4327,12 @@ University Blvd, 75, Dallas
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 7 | 0.00% |
-| Websites | 4 | 7 | 57.14% |
+| Websites | 0 | 3 | 0.00% |
 | Emails | 0 | 7 | 0.00% |
-| Addresses | 2 | 5 | 40.00% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
+| Addresses | 1 | 5 | 20.00% |
 
 | Invalid Addresses | 
 |---| 
-```
-15th Ave W, 820, Seattle
-```
 ```
 Harbor Island Dr, 55, Seattle
 ```
@@ -4887,21 +4506,9 @@ Harbor Island Dr, 55, Seattle
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 7 | 0.00% |
-| Websites | 3 | 7 | 42.86% |
+| Websites | 0 | 4 | 0.00% |
 | Emails | 0 | 7 | 0.00% |
 | Addresses | 0 | 3 | 0.00% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
-```
-
-```
-```
-
-```
 
 # Generation 25
 ```
@@ -5143,27 +4750,9 @@ Harbor Island Dr, 55, Seattle
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 10 | 0.00% |
-| Websites | 5 | 10 | 50.00% |
+| Websites | 0 | 5 | 0.00% |
 | Emails | 0 | 10 | 0.00% |
 | Addresses | 2 | 6 | 33.33% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
 
 | Invalid Addresses | 
 |---| 
@@ -5314,32 +4903,14 @@ N Lakeshore Dr, 900-Wing E, Chicago
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 4 | 0.00% |
-| Websites | 1 | 4 | 25.00% |
+| Websites | 0 | 3 | 0.00% |
 | Emails | 0 | 4 | 0.00% |
-| Addresses | 5 | 6 | 83.33% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
+| Addresses | 1 | 6 | 16.67% |
 
 | Invalid Addresses | 
 |---| 
 ```
-S Tryon St, 2700, Charlotte
-```
-```
 Buford Hwy, 5800, Norcross
-```
-```
-Cobb Pkwy, 1650, Marietta
-```
-```
-Moreland Ave SE, 4100, Atlanta
-```
-```
-Industrial Way, 75, Decatur
 ```
 
 # Generation 27
@@ -5479,15 +5050,9 @@ Industrial Way, 75, Decatur
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 5 | 0.00% |
-| Websites | 1 | 5 | 20.00% |
+| Websites | 0 | 4 | 0.00% |
 | Emails | 0 | 5 | 0.00% |
-| Addresses | 4 | 4 | 100.00% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
+| Addresses | 2 | 4 | 50.00% |
 
 | Invalid Addresses | 
 |---| 
@@ -5496,12 +5061,6 @@ Technology Sq, 10-5A, Cambridge
 ```
 ```
 Technology Sq, 10-L2, Cambridge
-```
-```
-Technology Sq, 10, Cambridge
-```
-```
-Broadway, 770, New York
 ```
 
 # Generation 28
@@ -5678,36 +5237,12 @@ Broadway, 770, New York
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 6 | 0.00% |
-| Websites | 3 | 6 | 50.00% |
+| Websites | 0 | 3 | 0.00% |
 | Emails | 0 | 6 | 0.00% |
-| Addresses | 5 | 6 | 83.33% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
-```
-
-```
-```
-
-```
+| Addresses | 1 | 6 | 16.67% |
 
 | Invalid Addresses | 
 |---| 
-```
-N La Canada Dr, 1055, Oro Valley
-```
-```
-E Science Park Dr, 240, Tucson
-```
-```
-S Mill Ave, 505, Tempe
-```
-```
-University Blvd, 812, Tucson
-```
 ```
 Sky Ridge Rd, 1, Mount Lemmon
 ```
@@ -5887,21 +5422,9 @@ Sky Ridge Rd, 1, Mount Lemmon
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 7 | 0.00% |
-| Websites | 3 | 7 | 42.86% |
+| Websites | 0 | 4 | 0.00% |
 | Emails | 0 | 7 | 0.00% |
-| Addresses | 4 | 6 | 66.67% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
-```
-
-```
-```
-
-```
+| Addresses | 3 | 6 | 50.00% |
 
 | Invalid Addresses | 
 |---| 
@@ -5910,9 +5433,6 @@ County Hwy M, 1840, Madison
 ```
 ```
 Capitol Square, 12, Madison
-```
-```
-Park St, 66, Middleton
 ```
 ```
 County Hwy M, 1840-Bldg 2, Madison
@@ -6094,33 +5614,9 @@ County Hwy M, 1840-Bldg 2, Madison
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 7 | 0.00% |
-| Websites | 3 | 7 | 42.86% |
+| Websites | 0 | 4 | 0.00% |
 | Emails | 0 | 7 | 0.00% |
-| Addresses | 3 | 5 | 60.00% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
-```
-
-```
-```
-
-```
-
-| Invalid Addresses | 
-|---| 
-```
-14th St NW, 920, Washington
-```
-```
-N Glebe Rd, 2100-Suite 410, Arlington
-```
-```
-Duke St, 1600, Alexandria
-```
+| Addresses | 0 | 5 | 0.00% |
 
 # Summary for all generations
 | Summary | Value | 
@@ -6139,287 +5635,14 @@ Duke St, 1600, Alexandria
 | AddressBook | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Phones | 0 | 201 | 0.00% |
-| Websites | 85 | 201 | 42.29% |
+| Websites | 0 | 116 | 0.00% |
 | Emails | 0 | 201 | 0.00% |
-| Addresses | 82 | 166 | 49.40% |
-
-| Invalid Websites | 
-|---| 
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
-```
-
-```
+| Addresses | 33 | 166 | 19.88% |
 
 | Invalid Addresses | 
 |---| 
 ```
-Bedford Ave, 410, Brooklyn
-```
-```
-Grove St, 98, Jersey City
-```
-```
-Sherman Ave, 55, Evanston
-```
-```
-NE 76th St, 1445, Redmond
-```
-```
-Alaskan Way, 91, Seattle
-```
-```
-Austin Pkwy, 742, Sugar Land
+Baker St, 221B, London
 ```
 ```
 Science Way, 42, Cambridge
@@ -6431,25 +5654,10 @@ Dormitory Rd, 8B, Cambridge
 Science Way, 42-318, Cambridge
 ```
 ```
-College Ave, 1, Cambridge
-```
-```
-Almaden Blvd, 780, San Jose
-```
-```
 Broadway, 1440, Oakland
 ```
 ```
-Sunset Blvd, 910, Los Angeles
-```
-```
-Washington Blvd, 3850, Culver City
-```
-```
 Santa Monica Blvd, 777, West Hollywood
-```
-```
-Figueroa St, 500, Los Angeles
 ```
 ```
 38th Ave, 77-12, Queens
@@ -6458,16 +5666,10 @@ Figueroa St, 500, Los Angeles
 W 23rd St, 145-Suite 6A, New York
 ```
 ```
-Junipero Serra Blvd, 140, Daly City
-```
-```
 Embarcadero, 12, San Francisco
 ```
 ```
 E Flamingo Rd, 300, Las Vegas
-```
-```
-Spring Mountain Rd, 1650, Las Vegas
 ```
 ```
 Green Valley Pkwy, 720, Henderson
@@ -6479,46 +5681,19 @@ W Sunset Rd, 980, Las Vegas
 Industrial Blvd, 75, South Salt Lake
 ```
 ```
-Speer Blvd, 1550, Denver
-```
-```
-Main St, 400, Salt Lake City
-```
-```
-Riverside Ave, 120, Spokane
-```
-```
-Sprague Ave, 4450, Spokane
-```
-```
-E Mission Ave, 930, Spokane Valley
-```
-```
 NE 20th St, 1110, Bellevue
 ```
 ```
-SW Canyon Rd, 13600, Beaverton
+E Colfax Ave, 1890, Aurora
 ```
 ```
-SW 72nd Ave, 9150, Tigard
-```
-```
-Larimer St, 144, Denver
-```
-```
-W Alameda Pkwy, 2555, Lakewood
+Broadway, 310, Arlington
 ```
 ```
 Port Blvd, 12, Savannah
 ```
 ```
-River St, 410, Savannah
-```
-```
 Bay St, 88, Jacksonville
-```
-```
-Blue Moon Xing, 27, Pooler
 ```
 ```
 County Rd 216, 1500, Palatka
@@ -6527,55 +5702,13 @@ County Rd 216, 1500, Palatka
 P.O. Box, 2041, Washington
 ```
 ```
-Wilson Blvd, 3100, Arlington
-```
-```
-Olive Ave, 275, Burbank
-```
-```
-Sunset Blvd, 5050, Los Angeles
-```
-```
-Brand Blvd, 225, Glendale
-```
-```
-Lankershim Blvd, 10620, North Hollywood
-```
-```
 Cargo Rd, 7, Miami
 ```
 ```
 Terminal Pkwy, 1, Miami
 ```
 ```
-Aviation Dr, 12, Miami
-```
-```
-Bloor St W, 250-2B, Toronto
-```
-```
-Canal St, 210, Chicago
-```
-```
-Montgomery St, 580-14F, San Francisco
-```
-```
 P.O. Box, 6021, San Antonio
-```
-```
-E Houston St, 315, San Antonio
-```
-```
-Irving Blvd, 800, Dallas
-```
-```
-Broadway, 920, San Antonio
-```
-```
-University Blvd, 75, Dallas
-```
-```
-15th Ave W, 820, Seattle
 ```
 ```
 Harbor Island Dr, 55, Seattle
@@ -6587,43 +5720,13 @@ N Lakeshore Dr, 900, Chicago
 N Lakeshore Dr, 900-Wing E, Chicago
 ```
 ```
-S Tryon St, 2700, Charlotte
-```
-```
 Buford Hwy, 5800, Norcross
-```
-```
-Cobb Pkwy, 1650, Marietta
-```
-```
-Moreland Ave SE, 4100, Atlanta
-```
-```
-Industrial Way, 75, Decatur
 ```
 ```
 Technology Sq, 10-5A, Cambridge
 ```
 ```
 Technology Sq, 10-L2, Cambridge
-```
-```
-Technology Sq, 10, Cambridge
-```
-```
-Broadway, 770, New York
-```
-```
-N La Canada Dr, 1055, Oro Valley
-```
-```
-E Science Park Dr, 240, Tucson
-```
-```
-S Mill Ave, 505, Tempe
-```
-```
-University Blvd, 812, Tucson
 ```
 ```
 Sky Ridge Rd, 1, Mount Lemmon
@@ -6635,18 +5738,6 @@ County Hwy M, 1840, Madison
 Capitol Square, 12, Madison
 ```
 ```
-Park St, 66, Middleton
-```
-```
 County Hwy M, 1840-Bldg 2, Madison
-```
-```
-14th St NW, 920, Washington
-```
-```
-N Glebe Rd, 2100-Suite 410, Arlington
-```
-```
-Duke St, 1600, Alexandria
 ```
 

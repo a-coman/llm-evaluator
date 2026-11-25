@@ -2040,15 +2040,12 @@ FL-TRAIL-302
 
 | VehicleRental | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Addresses | 3 | 11 | 27.27% |
+| Addresses | 2 | 11 | 18.18% |
 | License Plates | 0 | 8 | 0.00% |
 | Home Phones | 0 | 4 | 0.00% |
 
 | Invalid Addresses | 
 |---| 
-```
-2450 Signal St, Los Angeles, CA 90031
-```
 ```
 33 S Monroe St, Tallahassee, FL 32301
 ```
@@ -2216,7 +2213,7 @@ FL-TRAIL-302
 
 | VehicleRental | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Addresses | 4 | 7 | 57.14% |
+| Addresses | 5 | 7 | 71.43% |
 | License Plates | 0 | 4 | 0.00% |
 | Home Phones | 0 | 0 | 0.00% |
 
@@ -2230,6 +2227,9 @@ Online-only desk, PO Box 20, Hartford, CT
 ```
 ```
 12 King St, Wilmington, DE
+```
+```
+1 Harbor Way, Miami, FL
 ```
 ```
 12 King St, Wilmington, DE
@@ -2318,9 +2318,15 @@ checking invariant (1) `RentalAgreement::positiveDepositPaid': FAILED.
 
 | VehicleRental | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Addresses | 0 | 4 | 0.00% |
+| Addresses | 1 | 4 | 25.00% |
 | License Plates | 0 | 2 | 0.00% |
 | Home Phones | 0 | 0 | 0.00% |
+
+| Invalid Addresses | 
+|---| 
+```
+1001 Spenard Rd, Anchorage, AK 99503, USA
+```
 
 ## Generation 3 summary
 | General | Errors | Total | Failure (%) | 
@@ -2350,7 +2356,7 @@ checking invariant (1) `RentalAgreement::positiveDepositPaid': FAILED.
 
 | VehicleRental | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Addresses | 9 | 32 | 28.13% |
+| Addresses | 10 | 32 | 31.25% |
 | License Plates | 1 | 24 | 4.17% |
 | Home Phones | 0 | 7 | 0.00% |
 
@@ -2361,9 +2367,6 @@ checking invariant (1) `RentalAgreement::positiveDepositPaid': FAILED.
 ```
 ```
 5 Aurora Industrial Rd, Fairbanks, AK
-```
-```
-2450 Signal St, Los Angeles, CA 90031
 ```
 ```
 33 S Monroe St, Tallahassee, FL 32301
@@ -2381,7 +2384,13 @@ Online-only desk, PO Box 20, Hartford, CT
 12 King St, Wilmington, DE
 ```
 ```
+1 Harbor Way, Miami, FL
+```
+```
 12 King St, Wilmington, DE
+```
+```
+1001 Spenard Rd, Anchorage, AK 99503, USA
 ```
 
 | Invalid License Plates | 
@@ -3050,17 +3059,23 @@ AL-TRAILER-000051
 
 | VehicleRental | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Addresses | 3 | 3 | 100.00% |
-| License Plates | 1 | 5 | 20.00% |
+| Addresses | 5 | 5 | 100.00% |
+| License Plates | 2 | 6 | 33.33% |
 | Home Phones | 0 | 2 | 0.00% |
 
 | Invalid Addresses | 
 |---| 
 ```
+
+```
+```
 Temporary booth, Jacksonville, FL
 ```
 ```
 Apt 3, 77 Broad St, Wilmington, DE
+```
+```
+
 ```
 ```
 Harbor Road 1, Dover, DE
@@ -3070,6 +3085,9 @@ Harbor Road 1, Dover, DE
 |---| 
 ```
 CT-Ø-300
+```
+```
+
 ```
 
 ## Category invalid
@@ -3177,8 +3195,8 @@ Multiplicity constraint violation in association `RentalAgreementVehicle':
 
 | VehicleRental | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Addresses | 4 | 23 | 17.39% |
-| License Plates | 3 | 22 | 13.64% |
+| Addresses | 6 | 25 | 24.00% |
+| License Plates | 4 | 23 | 17.39% |
 | Home Phones | 0 | 8 | 0.00% |
 
 | Invalid Addresses | 
@@ -3187,10 +3205,16 @@ Multiplicity constraint violation in association `RentalAgreementVehicle':
 1 Theater Way, Montgomery, AL
 ```
 ```
+
+```
+```
 Temporary booth, Jacksonville, FL
 ```
 ```
 Apt 3, 77 Broad St, Wilmington, DE
+```
+```
+
 ```
 ```
 Harbor Road 1, Dover, DE
@@ -3206,6 +3230,9 @@ AL-TRAILER-000051
 ```
 ```
 CT-Ø-300
+```
+```
+
 ```
 
 # Generation 5
@@ -3896,7 +3923,7 @@ CA-TRLR-0702
 
 | VehicleRental | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Addresses | 2 | 12 | 16.67% |
+| Addresses | 3 | 12 | 25.00% |
 | License Plates | 0 | 9 | 0.00% |
 | Home Phones | 0 | 3 | 0.00% |
 
@@ -3904,6 +3931,9 @@ CA-TRLR-0702
 |---| 
 ```
 1860 Government Blvd, Mobile, AL 36606
+```
+```
+2101 E Route 66, Flagstaff, AZ 86004
 ```
 ```
 410 Lake Merritt Blvd, Oakland, CA 94610
@@ -4070,13 +4100,13 @@ CA-TRLR-0702
 | VehicleRental | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Addresses | 6 | 8 | 75.00% |
-| License Plates | 1 | 4 | 25.00% |
+| License Plates | 2 | 5 | 40.00% |
 | Home Phones | 0 | 4 | 0.00% |
 
 | Invalid Addresses | 
 |---| 
 ```
-200 Elm St, Hartford, CT
+100 Aurora Dr, Fairbanks, AK
 ```
 ```
 1 Jetport Way, Orlando, FL (returns only)
@@ -4088,16 +4118,19 @@ CA-TRLR-0702
 77 Service Rd, Denver, CO
 ```
 ```
-200 Elm St, Hartford, CT
-```
-```
 1 Jetport Way, Orlando, FL
+```
+```
+100 Aurora Dr, Fairbanks, AK
 ```
 
 | Invalid License Plates | 
 |---| 
 ```
 DE-TRK10-403
+```
+```
+
 ```
 
 ## Category invalid
@@ -4210,8 +4243,8 @@ Multiplicity constraint violation in association `RentalAgreementVehicle':
 
 | VehicleRental | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Addresses | 11 | 36 | 30.56% |
-| License Plates | 3 | 23 | 13.04% |
+| Addresses | 12 | 36 | 33.33% |
+| License Plates | 4 | 24 | 16.67% |
 | Home Phones | 0 | 10 | 0.00% |
 
 | Invalid Addresses | 
@@ -4226,10 +4259,13 @@ Multiplicity constraint violation in association `RentalAgreementVehicle':
 1860 Government Blvd, Mobile, AL 36606
 ```
 ```
+2101 E Route 66, Flagstaff, AZ 86004
+```
+```
 410 Lake Merritt Blvd, Oakland, CA 94610
 ```
 ```
-200 Elm St, Hartford, CT
+100 Aurora Dr, Fairbanks, AK
 ```
 ```
 1 Jetport Way, Orlando, FL (returns only)
@@ -4241,10 +4277,10 @@ Multiplicity constraint violation in association `RentalAgreementVehicle':
 77 Service Rd, Denver, CO
 ```
 ```
-200 Elm St, Hartford, CT
-```
-```
 1 Jetport Way, Orlando, FL
+```
+```
+100 Aurora Dr, Fairbanks, AK
 ```
 ```
 1201 Water St, Mobile, AL 36602, USA
@@ -4260,6 +4296,9 @@ CA-TRLR-0702
 ```
 ```
 DE-TRK10-403
+```
+```
+
 ```
 
 # Generation 6
@@ -4971,18 +5010,12 @@ DE-OPEN-0802
 
 | VehicleRental | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Addresses | 3 | 4 | 75.00% |
+| Addresses | 1 | 4 | 25.00% |
 | License Plates | 2 | 2 | 100.00% |
 | Home Phones | 0 | 1 | 0.00% |
 
 | Invalid Addresses | 
 |---| 
-```
-50 Union Sq, Wilmington, DE 19801 (single counter for pickup/return)
-```
-```
-c/o One-Stop Micro Branch, 50 Union Sq, Wilmington, DE 19801
-```
 ```
 1 Warehouse Loop, Orlando, FL 32827
 ```
@@ -5100,7 +5133,7 @@ Multiplicity constraint violation in association `RentalAgreementCustomer':
 
 | VehicleRental | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Addresses | 9 | 28 | 32.14% |
+| Addresses | 7 | 28 | 25.00% |
 | License Plates | 5 | 18 | 27.78% |
 | Home Phones | 0 | 9 | 0.00% |
 
@@ -5120,12 +5153,6 @@ Multiplicity constraint violation in association `RentalAgreementCustomer':
 ```
 ```
 400 Water St, New London, CT 06320
-```
-```
-50 Union Sq, Wilmington, DE 19801 (single counter for pickup/return)
-```
-```
-c/o One-Stop Micro Branch, 50 Union Sq, Wilmington, DE 19801
 ```
 ```
 1 Warehouse Loop, Orlando, FL 32827
@@ -5227,8 +5254,8 @@ checking invariant (1) `RentalAgreement::positiveDepositPaid': FAILED.
 
 | VehicleRental | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
-| Addresses | 46 | 172 | 26.74% |
-| License Plates | 15 | 119 | 12.61% |
+| Addresses | 48 | 174 | 27.59% |
+| License Plates | 17 | 121 | 14.05% |
 | Home Phones | 0 | 47 | 0.00% |
 
 | Invalid Addresses | 
@@ -5279,9 +5306,6 @@ NW 21st St, Miami, FL (Shuttle Stop B)
 5 Aurora Industrial Rd, Fairbanks, AK
 ```
 ```
-2450 Signal St, Los Angeles, CA 90031
-```
-```
 33 S Monroe St, Tallahassee, FL 32301
 ```
 ```
@@ -5297,16 +5321,28 @@ Online-only desk, PO Box 20, Hartford, CT
 12 King St, Wilmington, DE
 ```
 ```
+1 Harbor Way, Miami, FL
+```
+```
 12 King St, Wilmington, DE
 ```
 ```
+1001 Spenard Rd, Anchorage, AK 99503, USA
+```
+```
 1 Theater Way, Montgomery, AL
+```
+```
+
 ```
 ```
 Temporary booth, Jacksonville, FL
 ```
 ```
 Apt 3, 77 Broad St, Wilmington, DE
+```
+```
+
 ```
 ```
 Harbor Road 1, Dover, DE
@@ -5321,10 +5357,13 @@ Harbor Road 1, Dover, DE
 1860 Government Blvd, Mobile, AL 36606
 ```
 ```
+2101 E Route 66, Flagstaff, AZ 86004
+```
+```
 410 Lake Merritt Blvd, Oakland, CA 94610
 ```
 ```
-200 Elm St, Hartford, CT
+100 Aurora Dr, Fairbanks, AK
 ```
 ```
 1 Jetport Way, Orlando, FL (returns only)
@@ -5336,10 +5375,10 @@ Harbor Road 1, Dover, DE
 77 Service Rd, Denver, CO
 ```
 ```
-200 Elm St, Hartford, CT
-```
-```
 1 Jetport Way, Orlando, FL
+```
+```
+100 Aurora Dr, Fairbanks, AK
 ```
 ```
 1201 Water St, Mobile, AL 36602, USA
@@ -5358,12 +5397,6 @@ Harbor Road 1, Dover, DE
 ```
 ```
 400 Water St, New London, CT 06320
-```
-```
-50 Union Sq, Wilmington, DE 19801 (single counter for pickup/return)
-```
-```
-c/o One-Stop Micro Branch, 50 Union Sq, Wilmington, DE 19801
 ```
 ```
 1 Warehouse Loop, Orlando, FL 32827
@@ -5396,6 +5429,9 @@ AL-TRAILER-000051
 CT-Ø-300
 ```
 ```
+
+```
+```
 AZ-LONGHAUL-701
 ```
 ```
@@ -5403,6 +5439,9 @@ CA-TRLR-0702
 ```
 ```
 DE-TRK10-403
+```
+```
+
 ```
 ```
 CO-TRL-20011

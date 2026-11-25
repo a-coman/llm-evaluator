@@ -199,6 +199,9 @@ public class VideoClub implements IMetrics {
     public void calculate(String diagramPath, String instancePath) {
         String instance = Utils.readFile(instancePath);
         List<MovieRecord> movieRecords = parseMovieRecords(instance);
+        if (Utilities.OFFLINE) {
+            return;
+        }
 
         for (MovieRecord movieRecord : movieRecords) {
             String title = movieRecord.Title();

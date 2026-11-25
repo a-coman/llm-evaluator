@@ -6221,7 +6221,13 @@ checking invariant (2) `Reservation::TablesCapacityGreaterThanPeople': FAILED.
 | Restaurant | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Dates | 0 | 24 | 0.00% |
-| Phones | 0 | 23 | 0.00% |
+| Phones | 1 | 24 | 4.17% |
+
+| Failed Phones | 
+|---| 
+```
+
+```
 
 ## Category invalid
 ```
@@ -6426,7 +6432,13 @@ Multiplicity constraint violation in association `ReservationTable':
 | Restaurant | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Dates | 0 | 83 | 0.00% |
-| Phones | 0 | 82 | 0.00% |
+| Phones | 1 | 83 | 1.20% |
+
+| Failed Phones | 
+|---| 
+```
+
+```
 
 # Generation 5
 ## Category baseline
@@ -10042,5 +10054,11 @@ checking invariant (2) `Reservation::TablesCapacityGreaterThanPeople': FAILED.
 | Restaurant | Invalid | Total | Failure (%) | 
 |---|---|---|---| 
 | Dates | 0 | 463 | 0.00% |
-| Phones | 0 | 462 | 0.00% |
+| Phones | 1 | 463 | 0.22% |
+
+| Failed Phones | 
+|---| 
+```
+
+```
 

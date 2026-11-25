@@ -47,11 +47,16 @@ public class AddressBook implements IMetrics {
             String houseNr = attributes.get("houseNr");
             String street = attributes.get("street");
 
-            if (city == null || houseNr == null || street == null) {
+            if (city == null || houseNr == null || street == null || Utilities.OFFLINE) {
                 return;
             }
 
             totalAddress++;
+            // Empty values count as failures for mandatory attributes
+            if (city.isBlank() || street.isBlank()) {
+                invalidAddresses.add(street + ", " + houseNr + ", " + city);
+                return;
+            }
             if (Utilities.isValidAddress(city, street, houseNr)) {
                 validAddress++;
             } else {
@@ -75,7 +80,8 @@ public class AddressBook implements IMetrics {
                 }
            }
 
-           if (website != null) {
+           // Empty values are skipped for optional attributes (website, email)
+           if (website != null && !website.isBlank()) {
                 totalWebsite++;
                 if (Utilities.isValidWebsite(website)) {
                     validWebsite++;
@@ -84,7 +90,7 @@ public class AddressBook implements IMetrics {
                 }
            }
 
-           if (email != null) {
+           if (email != null && !email.isBlank()) {
                 totalEmail++;
                 if (Utilities.isValidEmail(email)) {
                     validEmail++;

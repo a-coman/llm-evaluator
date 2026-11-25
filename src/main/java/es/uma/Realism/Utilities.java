@@ -33,6 +33,9 @@ public class Utilities {
 
     private static final Map<Locale, Set<String>> COUNTRY_NAMES_CACHE = new HashMap<>();
 
+    // -Drealism.offline=true skips the checks that query an external API (Geoapify, OMDb)
+    public static final boolean OFFLINE = Boolean.getBoolean("realism.offline");
+
     // Method to check if a country name is valid in any locale
     public static boolean isValidCountryName(String countryName) {
         // Iterate through all available locales
@@ -290,9 +293,17 @@ public class Utilities {
     }
 
     public static LocalDate parseDate(String dateStr) {
+        if (dateStr == null) {
+            return null;
+        }
+        dateStr = dateStr.trim();
         // List of possible date formats
         List<DateTimeFormatter> formatters = Arrays.asList(
             DateTimeFormatter.ofPattern("yyyy-MM-dd"),         // e.g., 2023-03-15
+            DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm"),   // e.g., 2023-03-15 20:30
+            DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss"), // e.g., 2023-03-15 20:30:00
+            DateTimeFormatter.ofPattern("yyyy-MM-dd'T'HH:mm"), // e.g., 2023-03-15T20:30
+            DateTimeFormatter.ofPattern("yyyy-MM-dd'T'HH:mm:ss"), // e.g., 2023-03-15T20:30:00
             DateTimeFormatter.ofPattern("MMMM d, yyyy"),       // e.g., March 15, 2023
             DateTimeFormatter.ofPattern("MMM d, yyyy"),        // e.g., Mar 15, 2023
             DateTimeFormatter.ofPattern("M/d/yyyy"),           // e.g., 3/15/2023
