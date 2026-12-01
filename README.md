@@ -9,7 +9,7 @@ This project evaluate the instances created by [llm-instancer](https://github.co
 ## Metrics
 - **Well-formedness and conformance** (`es.uma.Checks`): USE checks the syntax, multiplicities and invariants of every instance. CoT `invalid` instances only count syntax, and their multiplicity and invariant errors are reported apart (overconstraints detection).
 - **Realism** (`es.uma.Realism`): domain-specific checks on attribute values, such as IBAN/BIC validity (bank), movies that exist (videoclub, OMDB) or real addresses (addressbook, vehiclerental, Geoapify).
-- **Similarity** (`es.uma.Similarity`): numerical and string equality, and Levenshtein distance. Reported as difference/diversity ie. 1 - similarity, inside one instance and across a run.
+- **Similarity** (`es.uma.Similarity`): numerical and string equality, and Levenshtein distance. Reported as difference/diversity ie. 1 - similarity, inside one instance and across a run. Values are only compared within the same attribute (`Class.attribute`, read from the `.use` model by `ModelAttributes`), attributes with fewer than two values are left out, and the per-attribute scores are averaged with equal weight.
 - **Shannon entropy** (`es.uma.Shannon`).
 - **Coverage** (`es.uma.Coverage`) of classes, associations and attributes.
 - **Semantics** (`es.uma.Semantics`): embedding distance on selected attributes per domain.
@@ -32,6 +32,7 @@ A dataset follows the layout of `docs/instances` in instagen: `<MODEL>/<Simple|C
 
 Reports are written inside the dataset they were computed from:
 - `<MODEL>/combinedDifference.md`
+- `<MODEL>/valueDiversity.md`, the value diversity summary per domain and strategy (IL/CoT) and the score of every attribute
 - `<MODEL>/<Type>/` for the similarity, Shannon, coverage, semantics and judge reports of that type.
 - `<MODEL>/<Type>/<domain>/<time>/metrics.md` for the well-formedness, conformance and realism metrics of each experiment (`metrics-ocl.md` when checked against `models-with-ocl`).
 

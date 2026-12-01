@@ -5,8 +5,13 @@ import java.util.stream.IntStream;
 
 public class SimilarityMethod {
 
+    // Pairwise diversity of the values of a single attribute. With fewer than two
+    // values there is no pair to compare, so the result is NaN and the attribute
+    // is left out of any average.
+
+    // Exact match: share of unordered pairs whose numbers differ
     public static double calculateNumeric(List<Double> numericAttributes) {
-        if (numericAttributes == null || numericAttributes.isEmpty()) {
+        if (numericAttributes == null || numericAttributes.size() < 2) {
             return Double.NaN;
         }
         double sum = 0;
@@ -22,12 +27,12 @@ public class SimilarityMethod {
             }
         }
 
-        return iterations == 0 ? 1.0 : sum / iterations;
+        return sum / iterations;
     }
 
     // Exact match: share of unordered pairs whose strings differ
     public static double calculateStringEquals(List<String> stringAttributes) {
-        if (stringAttributes == null || stringAttributes.isEmpty()) {
+        if (stringAttributes == null || stringAttributes.size() < 2) {
             return Double.NaN;
         }
 
@@ -42,13 +47,13 @@ public class SimilarityMethod {
             }
         }
 
-        return iterations == 0 ? 1.0 : sum / iterations;
+        return sum / iterations;
     }
 
     // Normalized Levenshtein over all unordered pairs. Rows are computed in
     // parallel and their sums are added in row order.
     public static double calculateStringLv(List<String> stringAttributes) {
-        if (stringAttributes == null || stringAttributes.isEmpty()) {
+        if (stringAttributes == null || stringAttributes.size() < 2) {
             return Double.NaN;
         }
 
@@ -71,11 +76,11 @@ public class SimilarityMethod {
             sum += rowSum;
         }
         double iterations = n * (n - 1) / 2.0;
-        return iterations == 0 ? 1.0 : sum / iterations;
+        return sum / iterations;
     }
 
     public static void main(String[] args) {
-        System.out.println("Numeric: " + calculateNumeric(List.of()));
+        System.out.println("Numeric (one value): " + calculateNumeric(List.of(1.0)));
         System.out.println("Equals: " + calculateStringEquals(List.of("cat", "dog", "per")));
         System.out.println("LV: " + calculateStringLv(List.of("Carlos", "Silva", "February 15, 2024",
                 "February 22, 2024", "February 15, 2024", "February 22, 2024",

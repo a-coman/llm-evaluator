@@ -15,7 +15,6 @@ import java.util.Map;
 import java.util.TreeMap;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
-import java.util.stream.Collectors;
 
 public class Utils {
 
@@ -76,19 +75,6 @@ public class Utils {
         Pattern p = Pattern.compile(pattern);
         Matcher m = p.matcher(text);
         return m.matches();
-    }
-
-    public static List<Double> getNumericAttributes(String instance) {
-        String pattern = "!(?:\\s*set)?\\s*\\w+(?:\\.\\w+)*\\s*:=\\s*(-?\\d+(?:\\.\\d+)?)";
-        List<String> matches = match(instance, pattern);
-        return matches.stream().map(Double::parseDouble).collect(Collectors.toList());
-    }
-
-    // String values, including those of custom data types built from a string
-    // e.g. Date('2026-02-10') -> 2026-02-10, whose constructor call is stripped
-    public static List<String> getStringAttributes(String instance) {
-        String pattern = "!(?:\\s*set)?\\s*\\w+(?:\\.\\w+)*\\s*:=\\s*(?:[A-Z]\\w*\\(\\s*)?'([^']*)'";
-        return match(instance, pattern);
     }
 
     // Custom Comparator for numerical ordering of "genX" strings
@@ -311,10 +297,6 @@ public class Utils {
         // String path =
         // "src/main/resources/dataset/CoT/Football/02-04-2025--19-03-28/gen5/invalid.soil";
         // String instance = readFile(path);
-        // List<Double> numericAttributes = getNumericAttributes(instance);
-        // List<String> stringAttributes = getStringAttributes(instance);
-        // System.out.println(numericAttributes);
-        // System.out.println(stringAttributes);
 
         Map<String, Map<String, List<String>>> simplePaths = Utils.getPaths("Simple", "GPT4O-exp1");
         Map<String, Map<String, List<String>>> cotPaths = Utils.getPaths("CoT", "GPT4O-exp1");
