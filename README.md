@@ -15,6 +15,7 @@ This project evaluate the instances created by [llm-instancer](https://github.co
 - **Semantics** (`es.uma.Semantics`): embedding distance on selected attributes per domain.
 - **LLM as a judge** (`es.uma.LlmAsAJudge`).
 - **Judge analysis** (`es.uma.JudgeAnalysis`): compares the judge with the formal checks (against `models-with-ocl`) and the human evaluation. Its input files and reports are in `src/main/resources/judge-analysis`.
+- **Judge robustness** (`es.uma.JudgeAnalysis.JudgeRobustnessRunner` and `JudgeRobustnessAnalysis`): re-runs the judge of the paper on the 100 audited instances (same model, prompt and parameters, OpenRouter provider pinned to Google AI Studio) and measures how stable its verdicts are. See [Judge robustness](#judge-robustness).
 
 `es.uma.Export.CreatePdfs` renders every `.soil` instance as a PDF object diagram next to it.
 
@@ -39,6 +40,21 @@ Set the dataset in `src/main/java/es/uma/Main.java`, then run:
 
 ```bash
 mvn -q compile org.codehaus.mojo:exec-maven-plugin:3.5.0:java -Dexec.mainClass=es.uma.Main
+```
+
+### Judge robustness
+The runner saves one file per call in `src/main/resources/judge-analysis/robustness/run-<k>/` and skips the ones already there, so it can be resumed after a failure and more runs can be added later with the same command:
+
+```bash
+mvn -q compile org.codehaus.mojo:exec-maven-plugin:3.5.0:java \
+  -Dexec.mainClass=es.uma.JudgeAnalysis.JudgeRobustnessRunner -Dexec.args="--runs 1"
+```
+
+`--runs 3` then adds runs 2 and 3. `--limit K` judges only the first K instances and `--out DIR` changes the output folder, useful for a test. The analysis makes no API calls and writes `src/main/resources/judge-analysis/judge-robustness.md`:
+
+```bash
+mvn -q compile org.codehaus.mojo:exec-maven-plugin:3.5.0:java \
+  -Dexec.mainClass=es.uma.JudgeAnalysis.JudgeRobustnessAnalysis
 ```
 
 ## License and acknowledgements

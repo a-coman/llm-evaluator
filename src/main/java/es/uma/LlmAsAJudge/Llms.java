@@ -2,6 +2,7 @@ package es.uma.LlmAsAJudge;
 
 import java.time.Duration;
 import java.util.List;
+import java.util.Map;
 
 import dev.langchain4j.model.chat.ChatModel;
 import dev.langchain4j.model.googleai.GoogleAiGeminiChatModel;
@@ -16,6 +17,14 @@ public class Llms {
     public static final int MAX_TOKENS = 400000;
 
     public static ChatModel getModel(Model model) {
+        return getModel(model, null);
+    }
+
+    /**
+     * @param openRouterProvider OpenRouter provider slug to pin (e.g. "google-ai-studio"), without fallbacks to
+     *                           other providers. Null keeps OpenRouter's default routing.
+     */
+    public static ChatModel getModel(Model model, String openRouterProvider) {
         Dotenv dotenv = Dotenv.load();
 
         if (model == Model.TEST) {
@@ -43,17 +52,25 @@ public class Llms {
                 .timeout(Duration.ofSeconds(180))
                 .temperature(model.getTemperature())
                 .maxTokens(model.getMaxTokens())
+                .customParameters(openRouterProvider == null ? null
+                        : Map.of("provider", Map.of(
+                                "order", List.of(openRouterProvider),
+                                "allow_fallbacks", false)))
                 .build();
         }
         
     }
 
     public static <T> T getAgent(Class<T> agent, Model model) {
+        return getAgent(agent, model, null);
+    }
+
+    public static <T> T getAgent(Class<T> agent, Model model, String openRouterProvider) {
         Listener.setCurrentAgent(agent.getSimpleName());
         // No need for chatmemory
         // ChatMemory memory = TokenWindowChatMemory.withMaxTokens(MAX_TOKENS, new OpenAiTokenCountEstimator("gpt-5"));
         return AiServices.builder(agent)
-                .chatModel(getModel(model))
+                .chatModel(getModel(model, openRouterProvider))
                 //.chatMemory(memory)
                 .build();
     }
