@@ -39,22 +39,20 @@ Reports are written inside the dataset they were computed from:
 Set the dataset in `src/main/java/es/uma/Main.java`, then run:
 
 ```bash
-mvn -q compile org.codehaus.mojo:exec-maven-plugin:3.5.0:java -Dexec.mainClass=es.uma.Main
+mvn -q compile exec:java
 ```
 
 ### Judge robustness
 The runner saves one file per call in `src/main/resources/judge-analysis/robustness/run-<k>/` and skips the ones already there, so it can be resumed after a failure and more runs can be added later with the same command:
 
 ```bash
-mvn -q compile org.codehaus.mojo:exec-maven-plugin:3.5.0:java \
-  -Dexec.mainClass=es.uma.JudgeAnalysis.JudgeRobustnessRunner -Dexec.args="--runs 1"
+mvn -q compile exec:java -Dexec.mainClass=es.uma.JudgeAnalysis.JudgeRobustnessRunner -Dexec.args="--runs 1"
 ```
 
 `--runs 3` then adds runs 2 and 3. `--limit K` judges only the first K instances and `--out DIR` changes the output folder, useful for a test. The analysis makes no API calls and writes `src/main/resources/judge-analysis/judge-robustness.md`:
 
 ```bash
-mvn -q compile org.codehaus.mojo:exec-maven-plugin:3.5.0:java \
-  -Dexec.mainClass=es.uma.JudgeAnalysis.JudgeRobustnessAnalysis
+mvn -q compile exec:java -Dexec.mainClass=es.uma.JudgeAnalysis.JudgeRobustnessAnalysis
 ```
 
 ## License and acknowledgements
